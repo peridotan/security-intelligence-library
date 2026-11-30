@@ -340,8 +340,14 @@ for required_file in [
         errors.append(f"repository: missing `{required_file}`")
 
 home_text = (DOCS / "index.md").read_text(encoding="utf-8")
-if "<!-- AUTO:HOME_QUARTERLY:START -->" not in home_text:
-    errors.append("docs/index.md: quarterly Home block missing")
+for marker in ("HOME_LATEST", "HOME_MONTHLY", "HOME_QUARTERLY"):
+    if f"<!-- AUTO:{marker}:START -->" in home_text:
+        errors.append(f"docs/index.md: duplicated portal block {marker}")
+for link in ("https://peridotan.github.io/security-intelligence-portal/", 'href="monthly/index.md"', 'href="quarterly/index.md"'):
+    if link not in home_text:
+        errors.append(f"docs/index.md: missing discovery link {link}")
+if "<!-- AUTO:HOME_TOPICS:START -->" not in home_text:
+    errors.append("docs/index.md: featured topics block missing")
 quarterly_index_text = (DOCS / "quarterly/index.md").read_text(encoding="utf-8")
 if "<!-- AUTO:QUARTERLY_INDEX:START -->" not in quarterly_index_text:
     errors.append("docs/quarterly/index.md: quarterly index block missing")

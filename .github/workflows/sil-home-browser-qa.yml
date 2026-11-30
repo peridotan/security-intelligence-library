@@ -5,6 +5,8 @@ on:
     paths:
       - docs/stylesheets/extra.css
       - docs/index.md
+      - scripts/check_library_home_browser.py
+      - scripts/build_indexes.py
       - .github/workflows/sil-home-browser-qa.yml
 permissions:
   contents: read
@@ -22,122 +24,8 @@ jobs:
           python -m pip install -r requirements.txt playwright
           zensical build --clean --strict
           python -m playwright install --with-deps chromium
-      - name: Verify actual homepage in Chromium
-        run: |
-          mkdir -p qa-home
-          python - <<'PY'
-          import functools, http.server, threading, json, pathlib
-          from playwright.sync_api import sync_playwright
-          handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory="site")
-          server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
-          threading.Thread(target=server.serve_forever, daemon=True).start()
-          url = f"http://127.0.0.1:{server.server_port}/"
-          results, errors = [], []
-          sizes = [(1920,940),(1686,764),(1600,760),(1366,630),(1280,580),(1024,700),(768,800),(390,844),(320,640)]
-          with sync_playwright() as p:
-              browser = p.chromium.launch()
-              for w,h in sizes:
-                  for size in ["standard","large","xlarge"]:
-                      page = browser.new_page(viewport={"width":w,"height":h}, device_scale_factor=1)
-                      page.add_init_script(f"localStorage.setItem('peridotan-security-suite-font-size-v1', '{size}')")
-                      page.goto(url, wait_until="networkidle")
-                      page.locator("#security-intelligence-suite-font-size").wait_for()
-                      page.evaluate("document.fonts.ready")
-                      grid = page.locator("#current-intelligence + .sil-section-lead + .sil-cards-2")
-                      grid.wait_for()
-                      info = grid.evaluate("""g => {
-                        const cards=[...g.querySelectorAll(':scope > .sil-card')];
-                        return {count:cards.length, columns:getComputedStyle(g).gridTemplateColumns.split(' ').length,
-                        bottom:Math.max(...cards.map(c=>c.getBoundingClientRect().bottom)),
-                        cardOverflow:cards.some(c=>c.scrollWidth>c.clientWidth+2 || c.scrollHeight>c.clientHeight+2),
-                        horizontalOverflow:document.documentElement.scrollWidth>innerWidth+2,
-                        font:document.documentElement.dataset.fontSize,
-                        titles:cards.every(c=>{const a=c.querySelector('.sil-card-title');return a && a.getAttribute('href') && a.getBoundingClientRect().height>0;}),
-                        duplicateHidden:cards.every(c=>getComputedStyle(c.querySelector('.sil-card-more')).display==='none')};
-                      }""")
-                      lower = page.evaluate("""() => {
-                        const current=document.querySelector('#current-intelligence + .sil-section-lead + .sil-cards-2');
-                        const baseline=current.querySelector('.sil-card');
-                        const baselineTitle=getComputedStyle(baseline.querySelector('.sil-card-title')).fontSize;
-                        const baselineBody=getComputedStyle(baseline.querySelector('p')).fontSize;
-                        const baselinePad=getComputedStyle(baseline).padding;
-                        const groups=[
-                          ['quarterly','.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards'],
-                          ['monthly','.sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards'],
-                          ['category','#explore-by-category + .sil-cards']
-                        ];
-                        const report=groups.map(([name, selector])=>{
-                          const grid=document.querySelector(selector);
-                          if(!grid) return {name,count:0,overflow:true,consistent:false,links:false};
-                          const cards=[...grid.querySelectorAll(':scope > .sil-card')];
-                          return {
-                            name,count:cards.length,
-                            columns:getComputedStyle(grid).gridTemplateColumns.split(' ').length,
-                            overflow:cards.some(c=>c.scrollWidth>c.clientWidth+2 || c.scrollHeight>c.clientHeight+2),
-                            consistent:cards.every(c=>getComputedStyle(c).padding===baselinePad &&
-                              getComputedStyle(c.querySelector('.sil-card-title')).fontSize===baselineTitle &&
-                              getComputedStyle(c.querySelector('p')).fontSize===baselineBody),
-                            links:cards.every(c=>{
-                              const a=c.querySelector('.sil-card-title'), more=c.querySelector('.sil-card-more');
-                              return a && a.getAttribute('href') && a.getBoundingClientRect().height>0 &&
-                                (name==='category' ? !more : more && a.href===more.href && getComputedStyle(more).display==='none');
-                            })
-                          };
-                        });
-                        const topics=document.querySelector('#featured-topics + .sil-topics');
-                        const help=document.querySelector('#how-to-use-this-library + ul');
-                        const visible=e=>e && e.getBoundingClientRect().height>0;
-                        return {groups:report,topics:!!(visible(topics) && topics.querySelectorAll('.sil-topic[href]').length>=1 &&
-                          topics.scrollWidth<=topics.clientWidth+2),help:!!(visible(help) && help.querySelectorAll('li').length===5 &&
-                          help.scrollWidth<=help.clientWidth+2 && visible(help.nextElementSibling) && help.nextElementSibling.querySelector('a[href]'))};
-                      }""")
-                      archives = page.evaluate("""() => {
-                        return ['quarterly','monthly'].map(folder=>{
-                          const id=folder==='quarterly'?'quarterly-review':'monthly-intelligence';
-                          const heading=document.getElementById(id);
-                          const wrapper=heading?.parentElement;
-                          const link=wrapper?.querySelector('.sil-home-archive-link');
-                          if(!link) return {folder,valid:false};
-                          const r=link.getBoundingClientRect(), h=heading.getBoundingClientRect();
-                          const path=new URL(link.href).pathname;
-                          const separated=r.left>=h.right-1 || r.top>=h.bottom-1;
-                          return {folder,href:link.href,valid:wrapper.classList.contains('sil-home-review-heading') &&
-                            (path.endsWith('/'+folder+'/') || path.endsWith('/'+folder+'/index.html')) &&
-                            r.width>0 && r.height>0 && r.left>=-1 && r.right<=innerWidth+1 &&
-                            separated && link.scrollWidth<=link.clientWidth+2};
-                        });
-                      }""")
-                      for archive in archives:
-                          if not archive["valid"]:
-                              errors.append({"archive":archive,"viewport":[w,h,size]})
-                          elif size=="standard" and w in (1686,390):
-                              response=page.request.get(archive["href"])
-                              if not response.ok:
-                                  errors.append({"archive_http":archive,"status":response.status})
-                      row={"width":w,"height":h,"size":size,**info,"fits":info["bottom"]<=h+1,"lower":lower,"archives":archives}
-                      expected_counts={"quarterly":2,"monthly":3,"category":5}
-                      for group in lower["groups"]:
-                          if group["count"]!=expected_counts[group["name"]] or group["overflow"] or not group["consistent"] or not group["links"]:
-                              errors.append({"lower_section":group,"viewport":[w,h,size]})
-                      if not lower["topics"] or not lower["help"]:
-                          errors.append({"topics_or_help":lower,"viewport":[w,h,size]})
-                      results.append(row)
-                      print(json.dumps(row), flush=True)
-                      if info["count"]!=6 or info["cardOverflow"] or info["horizontalOverflow"] or not info["titles"] or not info["duplicateHidden"] or info["font"]!=size:
-                          errors.append(row)
-                      if size=="standard" and w>=1600 and (info["columns"]!=3 or not row["fits"]):
-                          errors.append({"desktop_fit":row})
-                      if size=="standard" and w in (1686,1366,390):
-                          page.screenshot(path=f"qa-home/home-{w}-{h}.png", full_page=False)
-                      if size=="standard" and w in (1686,390):
-                          page.screenshot(path=f"qa-home/home-full-{w}-{h}.png", full_page=True)
-                      page.close()
-              browser.close()
-          pathlib.Path("qa-home/results.json").write_text(json.dumps(results,indent=2))
-          if errors:
-              print("FAILURES:", json.dumps(errors,indent=2))
-              raise SystemExit(1)
-          PY
+      - name: Verify discovery homepage in Chromium
+        run: python scripts/check_library_home_browser.py
       - name: Upload QA evidence
         if: always()
         uses: actions/upload-artifact@v7

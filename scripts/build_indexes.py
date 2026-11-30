@@ -162,13 +162,10 @@ def replace_block(path: Path, name: str, content: str):
 
 articles = iter_articles()
 
-# Home: latest six, prioritizing the current source period and urgency.
+# Portal: latest six, prioritizing source period and urgency.
+# Selection is independent of the discovery-oriented Library homepage.
 home = DOCS / "index.md"
 latest = articles[:6]
-latest_html = '<div class="sil-cards sil-cards-2">\n' + "\n".join(
-    card(a, home, mode="home", more=True) for a in latest
-) + "\n</div>"
-replace_block(home, "HOME_LATEST", latest_html)
 
 # Monthly metadata and monthly-page article blocks.
 monthly_pages = []
@@ -227,10 +224,6 @@ monthly_html = '<div class="sil-cards sil-monthly-grid">\n' + "\n".join(
 ) + "\n</div>"
 replace_block(monthly_index, "MONTHLY_INDEX", monthly_html)
 
-home_monthly = '<div class="sil-cards">\n' + "\n".join(
-    month_card(m, home) for m in monthly_pages[:3]
-) + "\n</div>"
-replace_block(home, "HOME_MONTHLY", home_monthly)
 
 
 # Quarterly reviews: higher-level synthesis pages are not counted as articles.
@@ -283,10 +276,6 @@ quarterly_html = '<div class="sil-cards sil-cards-2 sil-quarter-cards">\n' + "\n
 ) + "\n</div>"
 replace_block(quarterly_index, "QUARTERLY_INDEX", quarterly_html)
 
-home_quarterly = '<div class="sil-cards sil-cards-2 sil-quarter-cards">\n' + "\n".join(
-    quarter_card(q, home, compact=True) for q in quarterly_pages[:2]
-) + "\n</div>"
-replace_block(home, "HOME_QUARTERLY", home_quarterly)
 
 # Category indexes from article collections.
 for collection, (_, rel_index) in CATEGORY_INFO.items():
@@ -470,7 +459,7 @@ print(
     f"{used_topic_count} curated topics, {len(tag_articles)} tags."
 )
 
-# Export from the same selected records as the home cards, not from rendered HTML.
+# Export from canonical selected records, independent of the Library homepage.
 # The optional build artifact is not an editorial source and is never hand-edited.
 if args.portal_summary:
     def public_path(row):

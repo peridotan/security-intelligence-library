@@ -762,207 +762,48 @@ a.sil-topic:hover {
   line-height: 1.45;
 }
 
-.md-typeset:has(.sil-hero) #current-intelligence {
-  margin: 0.35rem 0 0.18rem;
-  font-size: 1.1rem;
-  line-height: 1.3;
+/* Library discovery home: portal pointer, category/topic exploration and archives. */
+.md-typeset:has(.sil-hero) .sil-portal-entry {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:0.25rem 0.85rem;
+  padding:0.5rem 0.75rem;
+  margin:0.45rem 0 0.8rem;
+  border:1px solid var(--md-default-fg-color--lightest);
+  border-radius:0.4rem;
+  overflow-wrap:anywhere;
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead {
-  margin: 0;
-  max-width: none;
-  font-size: 0.75rem;
-  line-height: 1.45;
+.md-typeset:has(.sil-hero) .sil-portal-entry p {margin:0.12rem 0 0;font-size:0.75rem;line-height:1.5}
+.md-typeset:has(.sil-hero) .sil-portal-entry a {font-size:0.82rem;font-weight:650;max-width:100%}
+.md-typeset:has(.sil-hero) :is(#explore-by-category,#featured-topics,#intelligence-archive,#how-to-use-this-library) {
+  margin:0.7rem 0 0.2rem;
+  font-size:1.1rem;
+  line-height:1.3;
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.35rem;
-  margin: 0.28rem 0 1.25rem;
+.md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards) {
+  gap:0.45rem;
+  margin:0.3rem 0 0.7rem;
+  grid-template-columns:repeat(2,minmax(0,1fr));
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 .sil-card {
-  display: flex;
-  flex-direction: column;
-  padding: 0.25rem 0.6rem;
-  overflow-wrap: anywhere;
+.md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards) .sil-card {
+  padding:0.5rem 0.7rem;
+  min-width:0;
+  overflow-wrap:anywhere;
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 .sil-card-title {
-  font-size: 0.84rem;
-  line-height: 1.35;
+.md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards) .sil-card-title {font-size:0.9rem;line-height:1.35}
+.md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards) .sil-card p {margin:0.2rem 0 0;font-size:0.78rem;line-height:1.5}
+.md-typeset:has(.sil-hero) #featured-topics + .sil-topics {margin:0.3rem 0 0.7rem}
+.md-typeset:has(.sil-hero) #how-to-use-this-library + ul {margin:0.25rem 0;font-size:0.75rem;line-height:1.5}
+.md-typeset:has(.sil-hero) #how-to-use-this-library + ul + p {font-size:0.75rem;line-height:1.5}
+@media screen and (min-width:76.25em) {
+  .md-main__inner:has(.sil-hero) > .md-sidebar--primary {display:none}
+  .md-main__inner:has(.sil-hero) > .md-content {min-width:0;flex:1 1 auto}
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 .sil-card-meta {
-  margin: 0.2rem 0 0;
-  font-size: 0.66rem;
-  line-height: 1.3;
+@media screen and (min-width:64em) {
+  .md-typeset:has(.sil-hero) .sil-category-cards {grid-template-columns:repeat(5,minmax(0,1fr))}
 }
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 .sil-card p {
-  margin: 0.25rem 0 0;
-  font-size: 0.75rem;
-  line-height: 1.45;
-}
-
-.md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 .sil-card-more {
-  /* The linked title already leads to the same article. */
-  display: none;
-}
-
-/* Desktop tabs provide primary navigation; reclaim the unused Home sidebar.
- * Do not hide the mobile navigation drawer.
- */
-@media screen and (min-width: 76.25em) {
-  .md-main__inner:has(.sil-hero) > .md-sidebar--primary {
-    display: none;
-  }
-
-  .md-main__inner:has(.sil-hero) > .md-content {
-    min-width: 0;
-    flex: 1 1 auto;
-  }
-}
-
-@media screen and (min-width: 64em) {
-  .md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-/* Larger type and narrow screens may scroll instead of truncating content. */
-@media screen and (max-width: 44.984375em) {
-  .md-typeset:has(.sil-hero) #current-intelligence + .sil-section-lead + .sil-cards-2 {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Home: extend the compact Current Intelligence visual rhythm to the
- * remaining landing-page sections. Keep article and archive pages unchanged.
- */
-.md-typeset:has(.sil-hero) :is(#quarterly-review, #monthly-intelligence, #explore-by-category, #featured-topics, #how-to-use-this-library) {
-  margin: 0.8rem 0 0.18rem;
-  font-size: 1.1rem;
-  line-height: 1.3;
-}
-
-.md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead {
-  margin: 0;
-  max-width: none;
-  font-size: 0.75rem;
-  line-height: 1.45;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards, #explore-by-category + .sil-cards) {
-  gap: 0.35rem;
-  margin: 0.28rem 0 0.8rem;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards, #explore-by-category + .sil-cards) .sil-card {
-  display: flex;
-  flex-direction: column;
-  padding: 0.25rem 0.6rem;
-  overflow-wrap: anywhere;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards, #explore-by-category + .sil-cards) .sil-card-title {
-  font-size: 0.84rem;
-  line-height: 1.35;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards) .sil-card-meta {
-  margin: 0.2rem 0 0;
-  font-size: 0.66rem;
-  line-height: 1.3;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards, #explore-by-category + .sil-cards) .sil-card p {
-  margin: 0.25rem 0 0;
-  font-size: 0.75rem;
-  line-height: 1.45;
-}
-
-.md-typeset:has(.sil-hero) :is(.sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards, .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards) .sil-card-more {
-  /* The card title already links to the identical review. */
-  display: none;
-}
-
-.md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #quarterly-review) + .sil-section-lead + .sil-cards .sil-quarter-reviewed,
-.md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards .sil-month-reviewed {
-  white-space: normal;
-}
-
-.md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.md-typeset:has(.sil-hero) #explore-by-category + .sil-cards {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.md-typeset:has(.sil-hero) #featured-topics + .sil-topics {
-  margin: 0.28rem 0 0.8rem;
-}
-
-.md-typeset:has(.sil-hero) #how-to-use-this-library + ul {
-  margin-block: 0.3rem 0.5rem;
-  font-size: 0.75rem;
-  line-height: 1.5;
-}
-
-.md-typeset:has(.sil-hero) #how-to-use-this-library + ul > li {
-  margin-block: 0.18rem;
-}
-
-.md-typeset:has(.sil-hero) #how-to-use-this-library + ul + p {
-  margin-block: 0.4rem 0.8rem;
-  font-size: 0.75rem;
-  line-height: 1.45;
-}
-
-@media screen and (min-width: 64em) {
-  .md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards,
-  .md-typeset:has(.sil-hero) #explore-by-category + .sil-cards {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media screen and (min-width: 76.25em) {
-  .md-typeset:has(.sil-hero) #explore-by-category + .sil-cards {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-}
-
-@media screen and (max-width: 44.984375em) {
-  .md-typeset:has(.sil-hero) .sil-home-review-heading:has(> #monthly-intelligence) + .sil-cards,
-  .md-typeset:has(.sil-hero) #explore-by-category + .sil-cards {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Home review headings: archive access without an extra desktop row. */
-.md-typeset:has(.sil-hero) .sil-home-review-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.15rem 0.6rem;
-  margin: 0.8rem 0 0.18rem;
-}
-.md-typeset:has(.sil-hero) .sil-home-review-heading > :is(#quarterly-review, #monthly-intelligence) {
-  margin: 0;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.md-typeset:has(.sil-hero) .sil-home-archive-link {
-  font-size: 0.75rem;
-  font-weight: 650;
-  line-height: 1.45;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-@media screen and (max-width: 44.984375em) {
-  .md-typeset:has(.sil-hero) .sil-home-review-heading {
-    justify-content: flex-start;
-  }
+@media screen and (max-width:44.984375em) {
+  .md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards) {grid-template-columns:1fr}
 }

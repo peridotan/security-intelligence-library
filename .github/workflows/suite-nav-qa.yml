@@ -1,0 +1,25 @@
+name: Suite four-site navigation QA
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'docs/javascripts/suite-nav.js'
+      - 'docs/stylesheets/suite-nav.css'
+      - 'scripts/check_suite_nav_browser.py'
+      - '.github/workflows/suite-nav-qa.yml'
+permissions:
+  contents: read
+jobs:
+  navigation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - run: |
+          pip install -r requirements.txt playwright
+          zensical build --clean --strict
+          python -m playwright install --with-deps chromium
+      - run: python scripts/check_suite_nav_browser.py

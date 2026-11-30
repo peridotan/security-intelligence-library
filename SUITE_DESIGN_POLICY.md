@@ -44,3 +44,6 @@ Validation: schema/allowed paths, six unique themes, review paths and built targ
 
 ## Stage 3: Library discovery home
 The current intelligence overview is on SIP. SIL home retains a compact pointer with the existing current-intelligence anchor, all five categories, generated Featured Topics, links to the monthly and quarterly archives (existing anchors preserved), and search/help navigation. All existing articles, review pages, URLs and review archive metadata are retained. Home-specific duplicate card generation is removed; public summary selection and archive generation are unchanged. The PR gate verifies the export, committed generated content, HTML links and browser viewports. No change to TID or VID in this stage.
+
+## Four-site navigation
+Order SIP / SIL / TID / VID. Compact labels identify each tool; use aria-current to mark the active site. Maintain contextual links separately and preserve SIL-to-TID article metadata. SIP will replace its large route cards rather than add a redundant navigation row. The shared navigation is not evidence.

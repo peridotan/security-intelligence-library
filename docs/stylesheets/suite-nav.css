@@ -286,3 +286,8 @@
 .sil-suite-bar a{
   font-family:Inter,"Noto Sans JP","Yu Gothic UI","Yu Gothic",system-ui,-apple-system,sans-serif;
 }
+
+/* Compact four-site navigation. */
+.sil-suite-bar__links{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sil-suite-link strong,.sil-suite-link small{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:760px){.sil-suite-bar__links{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -2,24 +2,34 @@
   const NAV_ID = "security-intelligence-suite-nav";
   const SUITE_ITEMS = [
     {
-      key: "library",
-      label: "Security Intelligence Library",
-      path: "/security-intelligence-library/",
-      phase: "Observe / Interpret"
+        "key": "portal",
+        "label": "SIP · Portal",
+        "path": "/security-intelligence-portal/",
+        "phase": "Overview",
+        "name": "Security Intelligence Portal"
     },
     {
-      key: "investigate",
-      label: "Threat Investigation",
-      path: "/threat-investigation-dashboard/",
-      phase: "Investigate / Relate"
+        "key": "library",
+        "label": "SIL · Library",
+        "path": "/security-intelligence-library/",
+        "phase": "Observe / Interpret",
+        "name": "Security Intelligence Library"
     },
     {
-      key: "vulnerability",
-      label: "Vulnerability Intelligence",
-      path: "/vulnerability-intelligence-dashboard/",
-      phase: "Prioritize"
+        "key": "investigate",
+        "label": "TID · Investigation",
+        "path": "/threat-investigation-dashboard/",
+        "phase": "Investigate / Relate",
+        "name": "Threat Investigation"
+    },
+    {
+        "key": "vulnerability",
+        "label": "VID · Vulnerability",
+        "path": "/vulnerability-intelligence-dashboard/",
+        "phase": "Prioritize",
+        "name": "Vulnerability Intelligence"
     }
-  ];
+];
 
   function activeKey() {
     const path = window.location.pathname;
@@ -76,6 +86,7 @@
       link.className = "sil-suite-link";
       link.href = suiteUrl(item);
       link.dataset.suiteKey = item.key;
+      link.setAttribute('aria-label', item.name);
       link.innerHTML = `<strong>${item.label}</strong><small>${item.phase}</small>`;
       if (item.key === current) {
         link.classList.add("is-active");

@@ -19,7 +19,9 @@ def targets(site: Path) -> list[Path]:
     context = Path("assets/context-index.json")
     if Path("index.html") not in result or not (site / context).is_file():
         raise ValueError("built site lacks home or context index")
-    return result + [context]
+    summary = Path("assets/portal-summary.json")
+    # Historical builds lack the summary; current publish CI requires it before deploy.
+    return result + [context] + ([summary] if (site / summary).is_file() else [])
 
 
 def fetch(path: Path, revision: str) -> bytes:

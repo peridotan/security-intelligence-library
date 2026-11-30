@@ -3,16 +3,22 @@ from __future__ import annotations
 
 from pathlib import Path
 from datetime import date, datetime
+import argparse
 import calendar
 import html
 import os
 import re
 from collections import Counter, defaultdict
 import yaml
+from portal_summary import write_summary
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 TOPIC_CONFIG = ROOT / "config" / "topics.yml"
+
+parser = argparse.ArgumentParser(description="Generate SIL derived indexes")
+parser.add_argument("--portal-summary", type=Path, help="Write public portal summary to a build artifact path")
+args = parser.parse_args()
 
 
 def load_topic_taxonomy():
@@ -105,6 +111,12 @@ def primary_collection(meta):
         return str(collections[0])
     return ""
 
+def home_meta(meta):
+    period = fmt_period(meta.get("source_period", ""))
+    category = CATEGORY_INFO.get(primary_collection(meta), (str(meta.get("category", "")), ""))[0]
+    return f"{period} · {category} · Urgency: {meta.get('urgency', '')}"
+
+
 def card(article, page, mode="category", more=False):
     meta, path = article["meta"], article["path"]
     title = esc(meta.get("title", ""))
@@ -118,7 +130,7 @@ def card(article, page, mode="category", more=False):
     areas = " / ".join(str(x) for x in (meta.get("impact_types") or [])[:2])
 
     if mode == "home":
-        meta_line = f"{period} · {category} · Urgency: {urgency}"
+        meta_line = home_meta(meta)
     elif mode == "monthly":
         meta_line = f"{category} · {urgency} · {evidence}"
     else:
@@ -185,20 +197,21 @@ for page in sorted((DOCS / "monthly").glob("20??-??.md")):
 
 monthly_pages.sort(key=lambda m: period_key(m["period"]), reverse=True)
 
+def month_status(meta):
+    for key, label in (("finalized", "Finalized"), ("as_of", "As of"), ("reviewed", "Reviewed")):
+        value = meta.get(key) or (meta.get("updated") if key == "reviewed" else None)
+        if value:
+            return f"{label} {fmt_date(value)}"
+    return ""
+
+
 def month_card(m, page):
     meta = m["meta"]
     href = esc(rel_link(page, m["path"]))
     title = esc(meta.get("title") or f"{fmt_period(m['period'])} Intelligence")
     summary = esc(shorten(meta.get("summary") or meta.get("description") or "", 145))
-    finalized = fmt_date(meta.get("finalized") or "")
-    as_of = fmt_date(meta.get("as_of") or "")
-    reviewed = fmt_date(meta.get("reviewed") or meta.get("updated") or "")
-    status_part = (
-        f' · <span class="sil-month-reviewed">Finalized {esc(finalized)}</span>'
-        if finalized else
-        (f' · <span class="sil-month-reviewed">As of {esc(as_of)}</span>' if as_of else
-         (f' · <span class="sil-month-reviewed">Reviewed {esc(reviewed)}</span>' if reviewed else ""))
-    )
+    status = month_status(meta)
+    status_part = f' · <span class="sil-month-reviewed">{esc(status)}</span>' if status else ""
     return "\n".join([
         '  <article class="sil-card">',
         f'    <a class="sil-card-title" href="{href}">{title}</a>',
@@ -241,14 +254,17 @@ def quarter_key(v):
 
 quarterly_pages.sort(key=lambda q: quarter_key(q["period"]), reverse=True)
 
+def quarter_meta(meta):
+    return " · ".join(fmt_period(str(x)) for x in (meta.get("months") or []))
+
+
 def quarter_card(q, page, compact=False):
     meta = q["meta"]
     href = esc(rel_link(page, q["path"]))
     title = esc(meta.get("title") or f"{q['period']} Security Intelligence Review")
     summary = esc(shorten(meta.get("summary") or meta.get("description") or "", 175))
-    months = [str(x) for x in (meta.get("months") or [])]
     reviewed = fmt_date(meta.get("reviewed") or "")
-    month_label = " · ".join(fmt_period(x) for x in months)
+    month_label = quarter_meta(meta)
     meta_html = esc(month_label)
     if reviewed:
         meta_html += f' · <span class="sil-quarter-reviewed">Reviewed {esc(reviewed)}</span>'
@@ -453,3 +469,35 @@ print(
     f"{len(quarterly_pages)} quarterly reviews, "
     f"{used_topic_count} curated topics, {len(tag_articles)} tags."
 )
+
+# Export from the same selected records as the home cards, not from rendered HTML.
+# The optional build artifact is not an editorial source and is never hand-edited.
+if args.portal_summary:
+    def public_path(row):
+        return row["path"].relative_to(DOCS).with_suffix("").as_posix() + "/"
+
+    def article_summary(row):
+        meta = row["meta"]
+        if meta.get("status") != "published":
+            raise ValueError("Portal summary requires published articles")
+        return dict(path=public_path(row), title=str(meta.get("title", "")),
+                    meta=home_meta(meta), summary=shorten(meta.get("description", "")))
+
+    def monthly_summary(row):
+        meta = row["meta"]
+        status = month_status(meta)
+        return dict(path=public_path(row),
+                    title=str(meta.get("title") or f"{fmt_period(row['period'])} Intelligence"),
+                    meta=f"{row['count']} Core Themes" + (f" · {status}" if status else ""),
+                    summary=shorten(meta.get("summary") or meta.get("description") or "", 145))
+
+    def quarterly_summary(row):
+        meta = row["meta"]
+        reviewed = fmt_date(meta.get("reviewed") or "")
+        return dict(path=public_path(row),
+                    title=str(meta.get("title") or f"{row['period']} Security Intelligence Review"),
+                    meta=quarter_meta(meta) + (f" · Reviewed {reviewed}" if reviewed else ""),
+                    summary=shorten(meta.get("summary") or meta.get("description") or "", 175))
+
+    write_summary(args.portal_summary, [article_summary(row) for row in latest],
+                  monthly_summary(monthly_pages[0]), quarterly_summary(quarterly_pages[0]))

@@ -47,3 +47,6 @@ The current intelligence overview is on SIP. SIL home retains a compact pointer 
 
 ## Four-site navigation
 Order SIP / SIL / TID / VID. Compact labels identify each tool; use aria-current to mark the active site. Maintain contextual links separately and preserve SIL-to-TID article metadata. SIP will replace its large route cards rather than add a redundant navigation row. The shared navigation is not evidence.
+
+## UI rollout
+The owner approved the four-site design prototype. Adopt [SUITE_UI_DESIGN_GUIDE.md](SUITE_UI_DESIGN_GUIDE.md) as the visual specification and implement SIP, TID, VID, SIL in that order with independent QA gates. The theme and font preferences are presentation-only; shared Environment Profile remains a separate project.

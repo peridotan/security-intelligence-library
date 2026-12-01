@@ -47,14 +47,17 @@ def inspect(page,key,size,theme,w,h):
       const c=getComputedStyle(body), nav=[...document.querySelectorAll('.suite-topbar-links a')];
       const controls=[...document.querySelectorAll('.suite-topbar-tools button,.suite-topbar-tools a')];
       const bad=[...nav,...controls].filter(e=>{const r=e.getBoundingClientRect();return r.left< -1||r.right>innerWidth+1||e.scrollWidth>e.clientWidth+2}).map(e=>e.textContent);
-      return {scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth,headerWidth:bar.getBoundingClientRect().width,headerHeight:bar.getBoundingClientRect().height,background:c.backgroundColor,token:c.getPropertyValue('--suite-bg').trim().toLowerCase(),navFont:parseFloat(getComputedStyle(nav[0].querySelector('strong')).fontSize),bad,links:nav.map(a=>a.dataset.suiteKey),title:document.title};
+      return {scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth,outerWidth:bar.closest(".suite-topbar").getBoundingClientRect().width,headerWidth:bar.getBoundingClientRect().width,headerHeight:bar.getBoundingClientRect().height,background:c.backgroundColor,token:c.getPropertyValue('--suite-bg').trim().toLowerCase(),navFont:parseFloat(getComputedStyle(nav[0].querySelector('strong')).fontSize),bad,links:nav.map(a=>a.dataset.suiteKey),title:document.title};
     }""")
     assert m["scrollWidth"]<=m["clientWidth"]+2,("page overflow",m)
     assert not m["bad"],("clipped nav/control",m)
     assert m["links"]==list(SITES),m
     assert m["token"]==("#111b28" if theme=="dark" else "#f4f6f9"),m
     assert m["background"]==("rgb(17, 27, 40)" if theme=="dark" else "rgb(244, 246, 249)"),m
-    expected=min(1500,m["clientWidth"]-(20 if w<=760 else 40))
+    # Zensical reserves a scrollbar gutter outside its document flow. Measure
+    # the actual full-width chrome container, not a viewport API that includes it.
+    assert 0<=m["clientWidth"]-m["outerWidth"]<=20,("unexpected outer chrome width",m)
+    expected=min(1500,m["outerWidth"]-(20 if w<=760 else 40))
     assert abs(m["headerWidth"]-expected)<=2,("header width",m,expected)
     assert abs(m["navFont"]-12*SIZES[size])<=0.3,("nav font",m)
     if key=="portal" and size=="standard" and w>=1280:

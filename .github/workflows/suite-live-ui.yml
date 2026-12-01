@@ -1,0 +1,29 @@
+name: Suite live UI acceptance
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'scripts/run_suite_live_ui.py'
+      - '.github/workflows/suite-live-ui.yml'
+permissions:
+  contents: read
+jobs:
+  live-ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - run: |
+          pip install -r requirements-e2e.txt
+          python -m playwright install --with-deps chromium
+      - name: Verify all four published sites
+        run: python scripts/run_suite_live_ui.py
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: suite-live-ui-evidence
+          path: qa-suite-live/

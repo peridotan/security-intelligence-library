@@ -2,6 +2,7 @@
 """Public four-site presentation regression, independent of consumer PR checks."""
 from pathlib import Path
 import json
+import re
 from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright, expect
 
@@ -46,14 +47,14 @@ def inspect(page,key,size,theme,w,h):
       const c=getComputedStyle(body), nav=[...document.querySelectorAll('.suite-topbar-links a')];
       const controls=[...document.querySelectorAll('.suite-topbar-tools button,.suite-topbar-tools a')];
       const bad=[...nav,...controls].filter(e=>{const r=e.getBoundingClientRect();return r.left< -1||r.right>innerWidth+1||e.scrollWidth>e.clientWidth+2}).map(e=>e.textContent);
-      return {scrollWidth:document.documentElement.scrollWidth,headerWidth:bar.getBoundingClientRect().width,headerHeight:bar.getBoundingClientRect().height,background:c.backgroundColor,token:c.getPropertyValue('--suite-bg').trim().toLowerCase(),navFont:parseFloat(getComputedStyle(nav[0].querySelector('strong')).fontSize),bad,links:nav.map(a=>a.dataset.suiteKey),title:document.title};
+      return {scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth,headerWidth:bar.getBoundingClientRect().width,headerHeight:bar.getBoundingClientRect().height,background:c.backgroundColor,token:c.getPropertyValue('--suite-bg').trim().toLowerCase(),navFont:parseFloat(getComputedStyle(nav[0].querySelector('strong')).fontSize),bad,links:nav.map(a=>a.dataset.suiteKey),title:document.title};
     }""")
-    assert m["scrollWidth"]<=w+2,("page overflow",m)
+    assert m["scrollWidth"]<=m["clientWidth"]+2,("page overflow",m)
     assert not m["bad"],("clipped nav/control",m)
     assert m["links"]==list(SITES),m
     assert m["token"]==("#111b28" if theme=="dark" else "#f4f6f9"),m
     assert m["background"]==("rgb(17, 27, 40)" if theme=="dark" else "rgb(244, 246, 249)"),m
-    expected=min(1500,w-(20 if w<=760 else 40))
+    expected=min(1500,m["clientWidth"]-(20 if w<=760 else 40))
     assert abs(m["headerWidth"]-expected)<=2,("header width",m,expected)
     assert abs(m["navFont"]-12*SIZES[size])<=0.3,("nav font",m)
     if key=="portal" and size=="standard" and w>=1280:
@@ -115,12 +116,26 @@ with sync_playwright() as p:
     # Real native Library search remains available (interaction, not content claim).
     page.goto(url("library"),wait_until="networkidle")
     wait_ready(page,"library")
-    search=page.locator(".md-search__input")
-    if search.count():
+    try:
+        # Zensical uses a dialog-based search, not Material's legacy selector.
+        # Capture real DOM metadata to make any version-specific failure diagnosable.
+        page.set_viewport_size({"width":1366,"height":768})
+        print("Search controls",page.evaluate("""() => [...document.querySelectorAll('button,input,label,[role=button],dialog')].filter(e=>/search|検索/i.test([e.getAttribute('aria-label'),e.getAttribute('title'),e.getAttribute('placeholder'),e.className,e.id,e.textContent.slice(0,80)].join(' '))).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),label:e.getAttribute('aria-label'),placeholder:e.getAttribute('placeholder'),title:e.getAttribute('title'),text:e.textContent.slice(0,80),visible:!!e.getClientRects().length})).slice(0,35)"""),flush=True)
+        search=page.locator('input[type=search]:visible,input[role=searchbox]:visible,input[placeholder*="search" i]:visible,input[aria-label*="search" i]:visible,input.md-search__input:visible')
+        if not search.count():
+            trigger=page.get_by_role("button",name=re.compile("search|検索",re.I))
+            if not trigger.count():
+                trigger=page.locator('button[aria-label*="search" i]:visible,button[title*="search" i]:visible,label[for*="search" i]:visible,[data-md-component="search"] button:visible')
+            assert trigger.count()>0,"Search trigger not found"
+            trigger.first.click()
+            search=page.locator('input[type=search]:visible,input[role=searchbox]:visible,input[placeholder*="search" i]:visible,input[aria-label*="search" i]:visible,input.md-search__input:visible,dialog[open] input:visible,[role=dialog] input:visible')
+        expect(search.first).to_be_visible(timeout=10000)
         search.first.fill("Passkey")
         expect(search.first).to_have_value("Passkey")
-    else:
-        failures.append(["library","native search input not found"])
+        page.screenshot(path=str(OUT/"library-search.png"))
+        print("PASS native search interaction",flush=True)
+    except Exception as exc:
+        failures.append(["library","native search interaction",str(exc)])
     if errors:failures.append(["javascript",errors])
     browser.close()
 (OUT/"results.json").write_text(json.dumps({"passed":results,"failures":failures},ensure_ascii=False,indent=2))

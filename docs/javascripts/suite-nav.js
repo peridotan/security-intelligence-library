@@ -65,20 +65,20 @@
 
     const bar = document.createElement("div");
     bar.id = NAV_ID;
-    bar.className = "sil-suite-bar";
+    bar.className = "sil-suite-bar suite-topbar";
     bar.setAttribute("role", "navigation");
     bar.setAttribute("aria-label", "Security Intelligence Suite");
 
     const inner = document.createElement("div");
-    inner.className = "sil-suite-bar__inner md-grid";
+    inner.className = "sil-suite-bar__inner suite-topbar-inner md-grid";
 
     const brand = document.createElement("span");
-    brand.className = "sil-suite-bar__brand";
+    brand.className = "sil-suite-bar__brand suite-topbar-brand";
     brand.textContent = "SECURITY INTELLIGENCE SUITE";
     inner.appendChild(brand);
 
     const links = document.createElement("div");
-    links.className = "sil-suite-bar__links";
+    links.className = "sil-suite-bar__links suite-topbar-links";
     const current = activeKey();
 
     SUITE_ITEMS.forEach((item) => {
@@ -108,6 +108,7 @@
 
   function initialize() {
     if (!document.body) return;
+    document.body.classList.add("suite-ui");
     buildSuiteNav();
   }
 

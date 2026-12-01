@@ -1,6 +1,6 @@
 # Security Intelligence Suite UI Design Guide v1.0
 
-Status: approved design direction, 2026-12-01 JST. Implementation is incremental, not yet a completed four-site rollout.
+Status: approved design direction, 2026-12-01 JST. Four consumer implementations merged on 2026-12-01 JST; public acceptance remains pending until independent live QA passes.
 
 Basis: owner-reviewed `security-intelligence-suite-ui-preview.html` (four-site interactive design prototype). The prototype uses sample data; production implementations preserve real content and existing behavior.
 
@@ -49,3 +49,6 @@ Reuse existing Suite font storage key `peridotan-security-suite-font-size-v1` wi
 ## 6. Non-goals
 
 Do not redesign or migrate Environment Profile/Watchlist, change article selection, modify datasets or update schedules, change analytic scoring or source attribution, or issue new release tags without separate approval. Keep existing deep-link parameters and public/private boundaries.
+
+## 7. Independent live acceptance
+`python scripts/run_suite_live_ui.py` checks 144 site/viewport/font/theme combinations on the public GitHub Pages origin, with real navigation and local presentation preference persistence. It records measured geometry, token colors, computed navigation font, screenshots and failures. The existing Suite E2E checks remain independent. Trigger `Suite live UI acceptance` manually or on relevant PRs; do not mark acceptance complete until the live check and human visual review have both passed.

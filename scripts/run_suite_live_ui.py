@@ -25,7 +25,9 @@ def url(key):return f"{ORIGIN}/{SITES[key]}/"
 def wait_ready(page,key):
     expect(page.locator(".suite-topbar-links [aria-current=page]")).to_have_attribute("data-suite-key",key,timeout=30000)
     expect(page.locator(".suite-topbar-tools button[data-font-size=standard]")).to_be_visible()
-    if key=="portal":expect(page.locator(".prototype")).to_have_text("v1.0.3")
+    if key=="portal":
+        expect(page.locator(".prototype")).to_have_text(re.compile(r"^v\d+\.\d+\.\d+$"))
+        expect(page.locator("#environment-settings-link")).to_be_visible()
     elif key=="investigate":expect(page.locator("#load-status")).to_contain_text("MITRE ATT&CK Enterprise data loaded",timeout=60000)
     elif key=="vulnerability":
         expect(page.locator("#load-status")).to_contain_text("Emerging loaded",timeout=60000)

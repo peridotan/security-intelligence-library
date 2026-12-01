@@ -36,13 +36,13 @@
     let utilities = inner.querySelector('.suite-topbar-utilities');
     if (!utilities) {
       utilities = document.createElement('div');
-      utilities.className = 'suite-topbar-utilities';
+      utilities.className = 'suite-topbar-utilities suite-topbar-tools';
       inner.appendChild(utilities);
     }
 
     let repoLink = utilities.querySelector('.suite-repository-link');
     if (!repoLink) {
-      const url = repositoryUrl();
+      const url = repositoryUrl() || "https://github.com/peridotan/security-intelligence-library";
       if (url) {
         repoLink = document.createElement('a');
         repoLink.className = 'suite-repository-link';

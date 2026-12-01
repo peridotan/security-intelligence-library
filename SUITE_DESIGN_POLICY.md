@@ -50,3 +50,6 @@ Order SIP / SIL / TID / VID. Compact labels identify each tool; use aria-current
 
 ## UI rollout
 The owner approved the four-site design prototype. Adopt [SUITE_UI_DESIGN_GUIDE.md](SUITE_UI_DESIGN_GUIDE.md) as the visual specification and implement SIP, TID, VID, SIL in that order with independent QA gates. The theme and font preferences are presentation-only; shared Environment Profile remains a separate project.
+
+## SIL UI consumer
+SIL adopts the canonical Suite UI CSS plus a local Zensical adapter. Native default/slate scheme is synchronized with the common presentation key. Preserve native search, article reading typography, article navigation, all article content, context handoff and generated portal summary. Home alone uses compact discovery cards. PR browser QA validates six viewport sizes, all three sizes and both schemes; final four-site QA remains independent.

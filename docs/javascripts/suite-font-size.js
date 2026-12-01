@@ -71,9 +71,9 @@
 
     const control = document.createElement('div');
     control.id = CONTROL_ID;
-    control.className = 'sil-font-size-control';
+    control.className = 'sil-font-size-control suite-size-control';
     control.innerHTML = `
-      <span class="sil-font-size-label"><b aria-hidden="true">Aa</b><span>文字サイズ</span></span>
+      <span class="sil-font-size-label"><b aria-hidden="true">Aa</b></span>
       <div class="sil-font-size-buttons" role="group" aria-label="文字サイズ">
         <button type="button" data-font-size="standard" aria-pressed="true" title="標準 (100%)">標準</button>
         <button type="button" data-font-size="large" aria-pressed="false" title="大 (115%)">大</button>
@@ -95,6 +95,8 @@
     buildControl();
     applyPreference(readPreference(), false);
   }
+
+  window.addEventListener('storage', e => { if (e.key === STORAGE_KEY || e.key === null) applyPreference(readPreference(), false); });
 
   if (typeof document$ !== 'undefined' && document$?.subscribe) {
     document$.subscribe(initialize);

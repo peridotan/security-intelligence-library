@@ -5,6 +5,7 @@ on:
     types: [opened, synchronize, reopened]
     paths:
       - 'scripts/run_suite_live_ui.py'
+      - 'scripts/run_suite_live_environment.py'
       - '.github/workflows/suite-live-ui.yml'
 permissions:
   contents: read
@@ -22,6 +23,9 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Verify all four published sites
         run: python scripts/run_suite_live_ui.py
+      - name: Verify live shared Environment Profile
+        if: always()
+        run: python scripts/run_suite_live_environment.py
       - if: always()
         uses: actions/upload-artifact@v7
         with:

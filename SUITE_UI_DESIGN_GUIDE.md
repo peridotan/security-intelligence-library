@@ -1,6 +1,6 @@
 # Security Intelligence Suite UI Design Guide v1.0
 
-Status: approved design direction, 2026-12-01 JST. Four consumer implementations merged on 2026-12-01 JST; public acceptance remains pending until independent live QA passes.
+Status: approved design direction, 2026-12-01 JST. Four consumer implementations merged on 2026-12-01 JST; independent live UI QA passed 144/144 on 2026-12-01 (run 46590212001). Existing all-article and target E2E passed 102/102 and 16/16 (run 46589046636). Representative screenshot review identified small contrast improvements; full detail-page visual review is not exhaustive.
 
 Basis: owner-reviewed `security-intelligence-suite-ui-preview.html` (four-site interactive design prototype). The prototype uses sample data; production implementations preserve real content and existing behavior.
 

@@ -121,3 +121,8 @@ body.suite-ui {
 @media(min-width:1051px){.suite-ui .sil-suite-bar__inner.md-grid{grid-template-columns:auto minmax(0,1fr) auto}.suite-ui .sil-suite-bar__links{grid-column:auto;grid-row:auto}.suite-ui .suite-topbar-tools a,.suite-ui .suite-topbar-tools button{padding-inline:6px}}
 @media(max-width:1050px){.suite-ui .sil-suite-bar__inner.md-grid{grid-template-columns:minmax(0,1fr) auto}.suite-ui .sil-suite-bar__links{grid-column:1/-1;grid-row:2}}
 @media(max-width:760px){.suite-ui .sil-suite-bar__inner.md-grid,.suite-ui .suite-footer-inner{width:calc(100% - 20px)}.suite-ui .sil-suite-bar__inner.md-grid{grid-template-columns:minmax(0,1fr)}.suite-ui .sil-suite-bar__links{grid-row:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.suite-ui .suite-topbar-utilities{justify-content:flex-start}.suite-ui .md-typeset:has(.sil-hero) .sil-hero h1{font-size:calc(21px * var(--suite-font-scale))}.suite-ui .md-typeset:has(.sil-hero) :is(.sil-category-cards,.sil-archive-cards){grid-template-columns:minmax(0,1fr)}}
+
+/* Explicit link contrast overrides for Topics in Zensical's dark scheme. */
+.suite-ui.dark .md-typeset a.sil-topic,.suite-ui.dark .md-typeset a.sil-topic:visited{color:var(--suite-link);background:var(--suite-card);border-color:var(--suite-line)}
+.suite-ui.dark .md-typeset a.sil-topic:hover,.suite-ui.dark .md-typeset a.sil-topic:focus-visible{color:var(--suite-ink);background:var(--suite-soft)}
+.suite-ui.dark .md-typeset .sil-topic-count{color:var(--suite-muted)}

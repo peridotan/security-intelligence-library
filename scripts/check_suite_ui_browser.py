@@ -24,6 +24,11 @@ with sync_playwright() as p:
             expect(page.locator(".sil-category-cards .sil-card")).to_have_count(5)
             expect(page.locator(".sil-archive-cards .sil-card")).to_have_count(2)
             expect(page.locator("#featured-topics + .sil-topics .sil-topic")).to_have_count(8)
+            if theme=="dark":
+                topic=page.locator(".sil-topic").first
+                assert topic.evaluate("e=>getComputedStyle(e).color")=="rgb(168, 209, 245)"
+                assert topic.evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(27, 42, 57)"
+                assert topic.locator(".sil-topic-count").evaluate("e=>getComputedStyle(e).color")=="rgb(180, 195, 212)"
             for w,h in [(1920,1080),(1366,768),(1280,720),(390,844),(360,780),(320,640)]:
                 page.set_viewport_size({"width":w,"height":h})
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"),(theme,size,w,"overflow")

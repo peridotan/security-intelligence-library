@@ -1,7 +1,8 @@
-# Security Intelligence Suite Integration Contract v1.0
+# Security Intelligence Suite Integration Contract v1.1
 
 This document defines the stable context handoff contract between:
 
+- Security Intelligence Portal
 - Security Intelligence Library
 - Threat Investigation
 - Vulnerability Intelligence
@@ -38,7 +39,7 @@ Navigation Context or Investigation Context must never be promoted into Source-r
 
 ## 4. Contract version
 
-- Security Intelligence Suite Integration Contract: `1.0`
+- Security Intelligence Suite Integration Contract: `1.1` (backward-compatible; context index unchanged)
 - Context Index schema: `1.1`
 
 ## 5. Parameter semantics
@@ -49,6 +50,7 @@ Identifies the source tool or source context.
 
 Examples:
 
+- `security-intelligence-portal`
 - `security-intelligence-library`
 - `threat-investigation`
 - `threat-actor`
@@ -300,3 +302,19 @@ Current versions:
 
 - Security Intelligence Suite Integration Contract: `1.0`
 - Context Index schema: `1.1`
+
+## Suite v1.1 additions — Portal handoff and metric definitions
+
+Portal CVE lookup passes `from=security-intelligence-portal`, `scope=all`, and a validated `cve`. This is a user-selected lookup, not an article reference or evidence of exploitation. TID lookup passes `from=security-intelligence-portal` and one explicit `entity` (Actor, Technique or Software). A preselected entity does not automatically start investigation. Existing article contexts and multi-value handoffs remain unchanged. The source label distinguishes Portal, Library and other external context; never infer Actor-CVE relationships.
+
+| Metric | Definition / authority | Display rule |
+| --- | --- | --- |
+| ATT&CK Actors | TID dashboard.json `actors` array length (ATT&CK Groups) | SIP and TID; not active-attacker count |
+| ATT&CK Techniques | TID dashboard.json `techniques` array length (loaded catalog including sub-techniques where present) | SIP and TID primary count |
+| Actor-linked Techniques | Distinct technique IDs in TID `actors[].techniques` | TID supplementary count; not the catalog total |
+| Actor-linked Software | Distinct software IDs in TID `actors[].software` | TID; not full Software catalog |
+| Exploited / KEV | VID exploited.json `vulnerabilities` length, unfiltered | SIP and VID All scope; not newly exploited count |
+| Emerging / Loaded sample | VID emerging.json `vulnerabilities` length, unfiltered | SIP and VID All scope; not Eligible population |
+| Emerging / Eligible population | VID emerging.json `metadata.eligibleCount` | VID; never add to KEV or substitute for Loaded sample |
+
+All counts refer to the source snapshot and its freshness; retained snapshots or updates at different times can differ. Scope, Watchlist and selected CVEs filter VID views; no aggregate KEV + Emerging count. Do not change priority rules or infer threat relationships from navigation metadata. TID full-catalog metric and VID source-label implementation are staged in their own PRs and must pass QA before declaring rollout complete.

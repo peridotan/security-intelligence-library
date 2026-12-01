@@ -1,6 +1,6 @@
 # Shared Environment Profile — Design v2.0 (proposal)
 
-Status: proposed for owner review; no storage mutation or consumer implementation in this PR. 2026-12-01 JST.
+Status: owner approved staged design on 2026-12-01 JST. Canonical storage module implementation in progress; no consumer activation. 2026-12-01 JST.
 
 ## 1. Goal and boundaries
 
@@ -67,4 +67,8 @@ All remains the unfiltered view. My Environment is not proof of exposure; no mat
 
 ## 8. Decision requested
 
-Approve one authoritative editor in TID, VID read-only product projection after migration, version 2 separate storage and explicit conflict-aware migration. No change to production profile data before owner approval and implementation QA.
+Owner approved one authoritative editor in TID, VID read-only product projection after migration, version 2 separate storage and explicit conflict-aware migration. No production profile mutation before consumer implementation and migration QA.
+
+## 9. Canonical module (stage 1)
+
+`design/shared-environment-v2.js` exports the local storage contract and read-only preview, explicit migration choice, exact raw backup/export, revision-checked save/clear, exact VID match comparator and storage/visibility subscription. Uses exact trim/case comparisons only; aliases remain a consumer review decision. Module does not automatically write on load and does not fetch network resources. In browsers lacking Web Locks, revision/raw comparisons detect stale state but cannot guarantee cross-tab atomicity. The Node fixture tests are only module acceptance, not production integration or a real migration. A failed activation with a conflicting backup requires explicit export/repair; it is never silently overwritten.

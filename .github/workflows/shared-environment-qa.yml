@@ -1,0 +1,21 @@
+name: Shared Environment Profile module QA
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'design/shared-environment-v2.js'
+      - 'tests/shared-environment-v2.test.cjs'
+      - '.github/workflows/shared-environment-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  storage-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: node --test tests/shared-environment-v2.test.cjs

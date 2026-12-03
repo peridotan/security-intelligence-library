@@ -12,7 +12,7 @@ hide:
 <div class="sil-cards sil-monthly-grid">
   <article class="sil-card">
     <a class="sil-card-title" href="2026-11.md">November 2026 Intelligence</a>
-    <div class="sil-card-meta">4 Core Themes · <span class="sil-month-reviewed">As of 2026-11-30</span></div>
+    <div class="sil-card-meta">4 Core Themes · <span class="sil-month-reviewed">Finalized 2026-12-03</span></div>
     <p>AI攻撃の高速化、信頼境界の拡大、Identity統制、OTリスク、防御能力の実証。</p>
     <a class="sil-card-more" href="2026-11.md">月次サマリーを見る →</a>
   </article>

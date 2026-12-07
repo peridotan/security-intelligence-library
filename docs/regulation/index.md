@@ -15,6 +15,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>米国政府・NISTの移行加速と英国・豪州の対応を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="eu-cra-reporting-obligations-live.md">EU CRA Reporting Goes Live ― 脆弱性・重大Incident報告が24h / 72h運用へ</a>
     <div class="sil-card-meta">September 2026 · Immediate · Confirmed · Regulatory / Product Security</div>
     <p>EU Cyber Resilience ActのReporting Obligationが2026年9月11日に適用開始され、Actively Exploited VulnerabilityとSevere Incidentについて24時間Ea…</p>

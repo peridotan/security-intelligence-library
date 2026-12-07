@@ -11,9 +11,9 @@ hide:
 <!-- AUTO:TOPICS:START -->
 <div class="sil-topic-summary">
   <div class="sil-topic-stats">
-    <span><strong>102</strong> Articles</span>
+    <span><strong>105</strong> Articles</span>
     <span><strong>18</strong> Curated Topics</span>
-    <span><strong>438</strong> Detailed Tags</span>
+    <span><strong>449</strong> Detailed Tags</span>
   </div>
   <a class="sil-topic-cta" href="../tags/index.md">Browse Detailed Tags →</a>
 </div>
@@ -27,7 +27,7 @@ hide:
 <a class="sil-topic" href="#ai-agent-security">AI Agent Security <span class="sil-topic-count">17</span></a>
 <a class="sil-topic" href="#mcp-security">MCP Security <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ai-governance">AI Governance <span class="sil-topic-count">19</span></a>
-<a class="sil-topic" href="#ai-cyber-capability">AI Cyber Capability <span class="sil-topic-count">13</span></a>
+<a class="sil-topic" href="#ai-cyber-capability">AI Cyber Capability <span class="sil-topic-count">14</span></a>
 <a class="sil-topic" href="#ai-enabled-threats">AI-Enabled Threats <span class="sil-topic-count">10</span></a>
 <a class="sil-topic" href="#ai-infrastructure">AI Infrastructure <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#ai-for-security">AI for Security <span class="sil-topic-count">4</span></a>
@@ -36,10 +36,10 @@ hide:
 <section class="sil-topic-group">
 <div class="sil-topic-group-title">Identity</div>
 <div class="sil-topic-directory">
-<a class="sil-topic" href="#identity-security">Identity Security <span class="sil-topic-count">29</span></a>
+<a class="sil-topic" href="#identity-security">Identity Security <span class="sil-topic-count">30</span></a>
 <a class="sil-topic" href="#passkey-phishing-resistant-mfa">Passkey &amp; Phishing-resistant MFA <span class="sil-topic-count">7</span></a>
 <a class="sil-topic" href="#credential-attacks">Credential Attacks <span class="sil-topic-count">16</span></a>
-<a class="sil-topic" href="#pqc-crypto-agility">PQC / Crypto Agility <span class="sil-topic-count">4</span></a>
+<a class="sil-topic" href="#pqc-crypto-agility">PQC / Crypto Agility <span class="sil-topic-count">7</span></a>
 </div>
 </section>
 <section class="sil-topic-group">
@@ -55,8 +55,8 @@ hide:
 <div class="sil-topic-group-title">Governance &amp; Risk</div>
 <div class="sil-topic-directory">
 <a class="sil-topic" href="#third-party-risk-c-scrm">Third-party Risk / C-SCRM <span class="sil-topic-count">21</span></a>
-<a class="sil-topic" href="#regulation-policy">Regulation &amp; Policy <span class="sil-topic-count">18</span></a>
-<a class="sil-topic" href="#security-governance-risk">Security Governance &amp; Risk Management <span class="sil-topic-count">47</span></a>
+<a class="sil-topic" href="#regulation-policy">Regulation &amp; Policy <span class="sil-topic-count">19</span></a>
+<a class="sil-topic" href="#security-governance-risk">Security Governance &amp; Risk Management <span class="sil-topic-count">48</span></a>
 </div>
 </section>
 </div>
@@ -120,6 +120,7 @@ MCP Server / Tool / Metadata / Local Control Planeに関するSecurity。
 
 Frontier / Open-weight Modelの攻撃・脆弱性探索能力とCapability Evaluation。
 
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term · Mixed
 - [Cairnによる自律攻撃 ― 実際の侵入活動で観測されたZero-day探索](../ai-security/cairn-autonomous-zero-day.md) — November 2026 · Immediate · Observed
 - [GPT-6 AstraがCyber Capability「Critical」へ ― Capability Riskが運用課題になった](../ai-security/gpt6-astra-critical-cyber-capability.md) — September 2026 · Immediate · Confirmed
 - [Frontier AIのサイバー能力が「Critical」に近づく意味](../ai-security/frontier-ai-cyber-capabilities.md) — August 2026 · Strategic · Confirmed
@@ -177,9 +178,10 @@ GPU、AI Data Center、Model / Dataset / RuntimeなどAI基盤の保護。
 
 人・Workload・NHI・AI Agentを含むIdentityの認証・認可・監視。
 
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term · Mixed
 - [LiteLLM 1.107.0 Supply Chain Compromise ― Python起動だけでCredential Theftが走る](../ai-security/litellm-1-107-0-supply-chain-compromise.md) — October 2026 · Immediate · Mixed
 - [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate · Mixed
-- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Strategic · Confirmed
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term · Mixed
 - [Passkey-themed Social Engineering ― 強い認証の「周辺」がCloud侵害へつながる](../identity-security/passkey-social-engineering-cloud-compromise.md) — September 2026 · Immediate · Observed
 - [IT Support Impersonation ― Teamsの「信頼」がRemote SessionからDomain侵入へつながる](../identity-security/teams-it-support-remote-session-intrusion.md) — September 2026 · Immediate · Observed
 - [Token Security Becomes Identity Control Plane ― NIST IR 8587 Final](../identity-security/nist-ir8587-token-protection.md) — September 2026 · Near-term · Confirmed
@@ -244,7 +246,10 @@ Password Spraying、MFA Fatigue、漏えい資格情報、Recovery悪用。
 
 Post-Quantum CryptographyとIdentity / Credentialの移行設計。
 
-- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Strategic · Confirmed
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term · Mixed
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term · Mixed
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term · Mixed
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term · Mixed
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic · Confirmed
 - [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic · Confirmed
 - [NIST SP 1800-39 Draft ― Zero Trust・PQC・Secure AIの前に「Dataを見つけて分類する」](../risk-management/nist-data-classification-sp1800-39.md) — February 2026 · Near-term · Confirmed
@@ -345,6 +350,7 @@ Supplier、委託先、Cloud / Software依存を含むCyber Supply Chain Risk。
 
 AI・Cybersecurity・重要インフラに関する法規制・政策・公的Guidance。
 
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term · Mixed
 - [EU CRA Reporting Goes Live ― 脆弱性・重大Incident報告が24h / 72h運用へ](../regulation/eu-cra-reporting-obligations-live.md) — September 2026 · Immediate · Confirmed
 - [EU AI Actが執行フェーズへ ― 2026年8月2日から何が変わったか](../regulation/eu-ai-act-enforcement-2026.md) — August 2026 · Immediate · Confirmed
 - [重要インフラのサイバーセキュリティが「統一基準」へ ― 日本企業が確認すべきこと](../regulation/japan-critical-infrastructure-unified-standard.md) — August 2026 · Near-term · Confirmed
@@ -368,6 +374,7 @@ AI・Cybersecurity・重要インフラに関する法規制・政策・公的Gu
 
 技術対策を経営Risk、計画、優先順位、残余Riskへ接続する。
 
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term · Mixed
 - [OPTIMJACK ― 第三者JavaScriptを「本番コード」として管理する](../cybersecurity/optimjack-third-party-script.md) — November 2026 · Immediate · Mixed
 - [インシデント調査報告書チェックリスト ― 「不明」を経営判断へつなぐ](../risk-management/incident-report-checklist.md) — November 2026 · Near-term · Confirmed
 - [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate · Mixed

@@ -21,9 +21,11 @@ hide:
 <a class="sil-topic" href="#agentic-ai">Agentic AI <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#credential-theft">Credential Theft <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#meti">METI <span class="sil-topic-count">6</span></a>
+<a class="sil-topic" href="#pqc">PQC <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#risk-management">Risk Management <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#vulnerability-management">Vulnerability Management <span class="sil-topic-count">6</span></a>
 <a class="sil-topic" href="#critical-infrastructure">Critical Infrastructure <span class="sil-topic-count">5</span></a>
+<a class="sil-topic" href="#crypto-agility">Crypto Agility <span class="sil-topic-count">5</span></a>
 <a class="sil-topic" href="#generative-ai">Generative AI <span class="sil-topic-count">5</span></a>
 <a class="sil-topic" href="#passkey">Passkey <span class="sil-topic-count">5</span></a>
 <a class="sil-topic" href="#ransomware">Ransomware <span class="sil-topic-count">5</span></a>
@@ -39,18 +41,18 @@ hide:
 <a class="sil-topic" href="#anthropic">Anthropic <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#caisi">CAISI <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#ci-cd">CI/CD <span class="sil-topic-count">3</span></a>
-<a class="sil-topic" href="#crypto-agility">Crypto Agility <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#digital-identity">Digital Identity <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#mfa">MFA <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#microsoft-entra">Microsoft Entra <span class="sil-topic-count">3</span></a>
+<a class="sil-topic" href="#ml-kem">ML-KEM <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#ot-security">OT Security <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#phishing">Phishing <span class="sil-topic-count">3</span></a>
-<a class="sil-topic" href="#pqc">PQC <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#product-security">Product Security <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#prompt-injection">Prompt Injection <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#sandbox">Sandbox <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#software-supply-chain">Software Supply Chain <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#third-party-risk">Third-party Risk <span class="sil-topic-count">3</span></a>
+<a class="sil-topic" href="#tls">TLS <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#tycoon2fa">Tycoon2FA <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#account-recovery">Account Recovery <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ai-evaluation">AI Evaluation <span class="sil-topic-count">2</span></a>
@@ -72,6 +74,7 @@ hide:
 <a class="sil-topic" href="#european-union">European Union <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#github-actions">GitHub Actions <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#gtig">GTIG <span class="sil-topic-count">2</span></a>
+<a class="sil-topic" href="#hndl">HNDL <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#human-in-the-loop">Human-in-the-loop <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ics">ICS <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ict-supply-chain">ICT Supply Chain <span class="sil-topic-count">2</span></a>
@@ -86,12 +89,14 @@ hide:
 <a class="sil-topic" href="#manufacturing">Manufacturing <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#mcp">MCP <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#mfa-enrollment">MFA Enrollment <span class="sil-topic-count">2</span></a>
+<a class="sil-topic" href="#ml-dsa">ML-DSA <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#nict">NICT <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#npm">npm <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#operational-resilience">Operational Resilience <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#palo-alto-networks">Palo Alto Networks <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#phishing-as-a-service">Phishing-as-a-Service <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#phishing-resistant-mfa">Phishing-resistant MFA <span class="sil-topic-count">2</span></a>
+<a class="sil-topic" href="#pki">PKI <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#privacy">Privacy <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#recovery">Recovery <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#regulation">Regulation <span class="sil-topic-count">2</span></a>
@@ -102,7 +107,6 @@ hide:
 <a class="sil-topic" href="#session-token">Session Token <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#sso">SSO <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#threat-actor">Threat Actor <span class="sil-topic-count">2</span></a>
-<a class="sil-topic" href="#tls">TLS <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#trusted-access-for-cyber">Trusted Access for Cyber <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#unit-42">Unit 42 <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#vishing">Vishing <span class="sil-topic-count">2</span></a>
@@ -219,6 +223,15 @@ hide:
 - [IT製品調達セキュリティ要件リスト第2.1版 ― ProcurementをSecurity Controlとして使う](../regulation/japan-it-product-procurement-security-v21.md) — February 2026 · Near-term
 - [経済安全保障経営ガイドライン ― Cyber / Supply Chain Riskを「企業価値」の問題として扱う](../risk-management/japan-economic-security-management-guidelines.md) — January 2026 · Strategic
 
+## PQC {#pqc}
+
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
+- [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
+- [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
+
 ## Risk Management {#risk-management}
 
 - [脆弱性悪用の猶予は48時間以下へ ― 「残存時間」でパッチ管理を考える](../cybersecurity/exploitation-window-48-hours.md) — August 2026 · Immediate
@@ -244,6 +257,14 @@ hide:
 - [NIST SP 1800-45 ― OT Remote Accessを「例外VPN」からReference Architectureへ](../cybersecurity/water-ot-secure-remote-access-sp1800-45.md) — June 2026 · Near-term
 - [Project YATA-Shield ― 日本政府がFrontier AI時代のサイバー対策を具体化](../regulation/japan-project-yata-shield.md) — May 2026 · Immediate
 - [重要インフラ統一基準（案）― 自主的取組から「共通Baseline＋PDCA」へ](../regulation/japan-critical-infrastructure-unified-standard-draft.md) — April 2026 · Strategic
+
+## Crypto Agility {#crypto-agility}
+
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
+- [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
+- [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
 
 ## Generative AI {#generative-ai}
 
@@ -349,12 +370,6 @@ hide:
 - [AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ](../cybersecurity/ai-assisted-intrusion-10-hours.md) — September 2026 · Immediate
 - [Mini Shai-Hulud ― npm Supply ChainがCI/CD Credential Theftへ直結する](../cybersecurity/mini-shai-hulud-antv.md) — May 2026 · Immediate
 
-## Crypto Agility {#crypto-agility}
-
-- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Strategic
-- [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
-- [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
-
 ## Digital Identity {#digital-identity}
 
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
@@ -373,6 +388,12 @@ hide:
 - [AiTM Token Compromise ― 「MFA済み」のSessionを盗まれるPhishing](../identity-security/aitm-token-compromise-code-of-conduct.md) — May 2026 · Immediate
 - [AI-enabled Device Code Phishing ― Passwordを盗まずTokenを取る攻撃がScaleする](../identity-security/ai-enabled-device-code-phishing.md) — April 2026 · Immediate
 
+## ML-KEM {#ml-kem}
+
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
+- [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
+
 ## OT Security {#ot-security}
 
 - [AI生成スクリプトがPLC標的活動に登場 ― OT/ICSセキュリティの転換点](../cybersecurity/ai-generated-plc-attacks.md) — August 2026 · Immediate
@@ -384,12 +405,6 @@ hide:
 - [ASCII Smuggling ― AI Prompt Injectionの技法がPhishing Evasionへ逆流した](../cybersecurity/ascii-smuggling-phishing-evasion.md) — September 2026 · Near-term
 - [AiTM Token Compromise ― 「MFA済み」のSessionを盗まれるPhishing](../identity-security/aitm-token-compromise-code-of-conduct.md) — May 2026 · Immediate
 - [AIは「自律攻撃」以前に攻撃工程へ埋め込まれている ― Microsoftの4月観測](../cybersecurity/ai-embedded-threat-operations.md) — April 2026 · Near-term
-
-## PQC {#pqc}
-
-- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Strategic
-- [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
-- [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
 
 ## Product Security {#product-security}
 
@@ -420,6 +435,12 @@ hide:
 - [Incident Trend Brief 2026年10月前半 ― APIリスク・委託先波及・クラウド復旧](../cybersecurity/incident-trend-brief-2026-10-h1.md) — October 2026 · Near-term
 - [Cyber Dependencies Weaken Digital Resilience ― ENISA Threat Landscape 2026](../cybersecurity/enisa-threat-landscape-2026-dependencies.md) — September 2026 · Strategic
 - [NIST SP 1326 ― Supply Chain Securityを「契約後の監査」から「契約前のDue Diligence」へ](../risk-management/c-scrm-due-diligence-sp1326.md) — July 2026 · Near-term
+
+## TLS {#tls}
+
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term
+- [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
 
 ## Tycoon2FA {#tycoon2fa}
 
@@ -527,6 +548,11 @@ hide:
 - [GTIG AI Threat Tracker ― AIは攻撃Toolであると同時に「盗まれるAsset」になった](../cybersecurity/gtig-ai-threat-tracker-february.md) — February 2026 · Near-term
 - [ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む](../identity-security/shinyhunters-saas-data-theft.md) — January 2026 · Immediate
 
+## HNDL {#hndl}
+
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term
+- [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term
+
 ## Human-in-the-loop {#human-in-the-loop}
 
 - [AIは「自律攻撃」以前に攻撃工程へ埋め込まれている ― Microsoftの4月観測](../cybersecurity/ai-embedded-threat-operations.md) — April 2026 · Near-term
@@ -597,6 +623,11 @@ hide:
 - [Passkey-themed Social Engineering ― 強い認証の「周辺」がCloud侵害へつながる](../identity-security/passkey-social-engineering-cloud-compromise.md) — September 2026 · Immediate
 - [Passkey時代の次の攻撃面 ― 登録・回復フローを狙うSocial Engineering](../identity-security/passkey-enrollment-recovery-attacks.md) — July 2026 · Immediate
 
+## ML-DSA {#ml-dsa}
+
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
+
 ## NICT {#nict}
 
 - [Incident Trend Brief 2026年10月前半 ― APIリスク・委託先波及・クラウド復旧](../cybersecurity/incident-trend-brief-2026-10-h1.md) — October 2026 · Near-term
@@ -626,6 +657,11 @@ hide:
 
 - [Microsoft Entra IDがPasskeyを既定へ ― SMS / Voice MFA終了に向けた移行設計](../identity-security/entra-passkeys-default.md) — July 2026 · Near-term
 - [Cyber能力へのAccess Control ― OpenAI Trusted Accessが示す「能力 × Identity」の統制](../ai-security/openai-trusted-access-cyber.md) — May 2026 · Strategic
+
+## PKI {#pki}
+
+- [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term
+- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
 
 ## Privacy {#privacy}
 
@@ -677,11 +713,6 @@ hide:
 - [AIは「自律攻撃」以前に攻撃工程へ埋め込まれている ― Microsoftの4月観測](../cybersecurity/ai-embedded-threat-operations.md) — April 2026 · Near-term
 - [AI as Tradecraft ― 攻撃者は「自律攻撃」より先にAIを日常の攻撃運用へ組み込んだ](../cybersecurity/ai-as-tradecraft-march-2026.md) — March 2026 · Near-term
 
-## TLS {#tls}
-
-- [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate
-- [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Strategic
-
 ## Trusted Access for Cyber {#trusted-access-for-cyber}
 
 - [Advanced Account Security ― 高Risk AI Accountでは「認証」と「回復」を同じ強度で守る](../identity-security/openai-advanced-account-security.md) — April 2026 · Near-term
@@ -721,6 +752,7 @@ hide:
 <a class="sil-topic" href="../identity-security/ai-enabled-device-code-phishing.md">Access Token <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/redvds-cybercrime-infrastructure.md">Account Takeover <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/teams-it-support-remote-session-intrusion.md">Active Directory <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/pqc-tls-certificate-ecosystem.md">AD CS <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/july-2026-trust-infrastructure-zero-days.md">AD FS <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/openai-advanced-account-security.md">Advanced Account Security <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/nist-ai-agent-security-rfi-analysis.md">Agent Hijacking <span class="sil-topic-count">1</span></a>
@@ -759,6 +791,7 @@ hide:
 <a class="sil-topic" href="../cybersecurity/openai-axios-signing-supply-chain.md">Build Pipeline <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/cairn-autonomous-zero-day.md">Cairn <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/openai-trusted-access-cyber-february.md">Capability-aware Access <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../regulation/pqc-migration-acceleration-government.md">CBOM <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/pqc-tls-certificate-ecosystem.md">Certificate <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/emudhra-intermediate-ca-weak-keys.md">Certificate Authority <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/emudhra-intermediate-ca-weak-keys.md">Certificate Lifecycle <span class="sil-topic-count">1</span></a>
@@ -771,6 +804,8 @@ hide:
 <a class="sil-topic" href="../cybersecurity/ai-assisted-intrusion-10-hours.md">Cloud AI <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/passkey-social-engineering-cloud-compromise.md">Cloud Identity <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/incident-trend-brief-2026-10-h1.md">Cloud Resilience <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/cloudflare-pqc-authentication-migration.md">Cloudflare <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../regulation/pqc-migration-acceleration-government.md">CNSA 2.0 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/openai-axios-signing-supply-chain.md">Code Signing <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/openai-running-codex-safely.md">Codex <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/openai-running-codex-safely.md">Coding Agent <span class="sil-topic-count">1</span></a>
@@ -784,6 +819,7 @@ hide:
 <a class="sil-topic" href="../ai-security/openai-running-codex-safely.md">Credentials <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/gpt6-astra-critical-cyber-capability.md">Critical Cyber Capability <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/eu-ict-supply-chain-security-toolbox.md">Critical Supplier <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../ai-security/ai-accelerated-cryptanalysis-pqc.md">Cryptanalysis <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/enterprise-frontier-safeguards-zdr.md">Customer-controlled Cloud <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/edge-ai-trust-attestation-provenance.md">Customer-owned Environment <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/langgrinch-ai-application-supply-chain.md">CVE-2025-68664 <span class="sil-topic-count">1</span></a>
@@ -888,6 +924,7 @@ hide:
 <a class="sil-topic" href="../regulation/japan-critical-infrastructure-unified-standard.md">Japan <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/ai-as-tradecraft-march-2026.md">Jasper Sleet <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-it-product-procurement-security-v21.md">JISEC <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/cloudflare-pqc-authentication-migration.md">JWT <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/ai-infrastructure-control-plane-attacks.md">Kestra <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/exploitation-window-48-hours.md">KEV <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-key-generation-pqc-sp800-133r3.md">Key Generation <span class="sil-topic-count">1</span></a>
@@ -914,14 +951,13 @@ hide:
 <a class="sil-topic" href="../identity-security/teams-vishing-quick-assist.md">Microsoft Teams <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/mini-shai-hulud-antv.md">Mini Shai-Hulud <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/enterprise-frontier-safeguards-zdr.md">Misuse Detection <span class="sil-topic-count">1</span></a>
-<a class="sil-topic" href="../identity-security/pqc-tls-certificate-ecosystem.md">ML-DSA <span class="sil-topic-count">1</span></a>
-<a class="sil-topic" href="../identity-security/nist-key-generation-pqc-sp800-133r3.md">ML-KEM <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/nict-a2b-backend-api-security.md">Mobile Application <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-mdl-financial-institutions.md">Mobile Driver License <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/lora-model-supply-chain.md">Model Backdoor <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/gtig-ai-threat-tracker-february.md">Model Extraction <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/lora-model-supply-chain.md">Model Supply Chain <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/agentic-ai-security-controls.md">Monitoring <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/cloudflare-pqc-authentication-migration.md">MTC <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/singapore-agentic-ai-governance-v15.md">Multi-agent <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/eu-ict-supply-chain-security-toolbox.md">Multi-vendor <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-agent-identity-standards-february.md">NCCoE <span class="sil-topic-count">1</span></a>
@@ -932,6 +968,7 @@ hide:
 <a class="sil-topic" href="../regulation/eu-ict-supply-chain-security-toolbox.md">NIS2 Cooperation Group <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/nist-ai800-3-evaluation-uncertainty.md">NIST AI 800-3 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/nist-deployed-ai-monitoring.md">NIST AI 800-4 <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../regulation/pqc-migration-acceleration-government.md">NIST IR 8547 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-ir8587-token-protection.md">NIST IR 8587 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/teams-it-support-remote-session-intrusion.md">Node.js <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-agent-identity-standards-february.md">Non-repudiation <span class="sil-topic-count">1</span></a>
@@ -951,7 +988,6 @@ hide:
 <a class="sil-topic" href="../regulation/fsa-frontier-ai-short-term-response.md">Patch Management <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-critical-infrastructure-unified-standard-draft.md">PDCA <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/pqc-piv-dual-stack.md">PIV <span class="sil-topic-count">1</span></a>
-<a class="sil-topic" href="../identity-security/pqc-tls-certificate-ecosystem.md">PKI <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/ai-generated-plc-attacks.md">PLC <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/nist-deployed-ai-monitoring.md">Post-deployment Monitoring <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/gpt6-astra-critical-cyber-capability.md">Preparedness Framework <span class="sil-topic-count">1</span></a>
@@ -1009,6 +1045,7 @@ hide:
 <a class="sil-topic" href="../identity-security/nist-key-generation-pqc-sp800-133r3.md">SP 800-133r3 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/complex-routing-domain-spoofing.md">SPF <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/enterprise-frontier-safeguards-zdr.md">Split Custody <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/cloudflare-pqc-authentication-migration.md">SSH <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/tycoon2fa-aitm-phaas.md">Storm-1747 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/japan-economic-security-management-guidelines.md">Strategic Autonomy <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/japan-economic-security-management-guidelines.md">Strategic Indispensability <span class="sil-topic-count">1</span></a>
@@ -1048,6 +1085,7 @@ hide:
 <a class="sil-topic" href="../cybersecurity/optimjack-third-party-script.md">Web Supply Chain <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/pass-the-passkey.md">WebAuthn <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/emudhra-intermediate-ca-weak-keys.md">WebPKI <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/pqc-tls-certificate-ecosystem.md">Windows <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/teams-it-support-remote-session-intrusion.md">WinRM <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/nist-csf2-erm-workforce-sp1308.md">Workforce Management <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-ir8587-token-protection.md">Workload Identity <span class="sil-topic-count">1</span></a>

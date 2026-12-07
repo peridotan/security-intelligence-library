@@ -15,14 +15,19 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../cybersecurity/emudhra-intermediate-ca-weak-keys.md">eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新</a>
     <div class="sil-card-meta">October 2026 · Immediate · Mixed · Trust Infrastructure / Operational Security</div>
     <p>eMudhraの中間CA秘密鍵が弱いEntropyから復元可能だった問題を基に、Browser、OS、Runtime、Container、Custom Trust Storeを横断するTrust更新を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="pqc-tls-certificate-ecosystem.md">PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題</a>
-    <div class="sil-card-meta">October 2026 · Strategic · Confirmed · Identity / Cryptography</div>
-    <p>MicrosoftのPQC TLS Pilot Programを基に、企業PKI、証明書チェーン、HSM、アプリケーションの非本番検証で確認すべき論点を整理する。</p>
+    <div class="sil-card-meta">October 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>MicrosoftのPQC TLS PilotとWindows TLS機能の拡張から証明書基盤の移行論点を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="passkey-social-engineering-cloud-compromise.md">Passkey-themed Social Engineering ― 強い認証の「周辺」がCloud侵害へつながる</a>

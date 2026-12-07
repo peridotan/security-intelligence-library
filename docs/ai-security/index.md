@@ -15,6 +15,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="cairn-autonomous-zero-day.md">Cairnによる自律攻撃 ― 実際の侵入活動で観測されたZero-day探索</a>
     <div class="sil-card-meta">November 2026 · Immediate · Observed · Threat Landscape / Operational Security</div>
     <p>Amazon Threat Intelligenceが観測したCairnによる自律的な侵入活動を基に、脆弱性発見から悪用までの時間短縮と防御側の設計課題を整理する。</p>

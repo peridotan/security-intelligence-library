@@ -1,11 +1,11 @@
 ---
 title: PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題
 date: 2026-10-09
-updated: 2026-10-09
-reviewed: 2026-10-09
+updated: 2026-12-07
+reviewed: 2026-12-07
 review_status: Current
 source_period: 2026-10
-description: MicrosoftのPQC TLS Pilot Programを基に、企業PKI、証明書チェーン、HSM、アプリケーションの非本番検証で確認すべき論点を整理する。
+description: MicrosoftのPQC TLS PilotとWindows TLS機能の拡張から証明書基盤の移行論点を整理する。
 category: Identity Security
 collections:
 - identity-security
@@ -18,8 +18,11 @@ tags:
 - TLS
 - PKI
 - ML-DSA
+- ML-KEM
 - Certificate
 - Crypto Agility
+- Windows
+- AD CS
 audience:
 - Executive
 - CISO
@@ -27,11 +30,11 @@ audience:
 - PKI
 management_impact: High
 impact_types:
-- Identity
 - Cryptography
 - Technology Lifecycle
-urgency: Strategic
-evidence: Confirmed
+- Identity
+urgency: Near-term
+evidence: Mixed
 status: published
 pptx: ''
 media_rights: none
@@ -42,16 +45,16 @@ media_rights: none
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-10-09</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">October 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-10-09</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-10-09</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-12-07</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-12-07</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Identity Security</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">PQC / Crypto Agility / Identity Security</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Audience</span><span class="sil-meta-value">Executive / CISO / IAM / PKI</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Impact Areas</span><span class="sil-meta-value">Identity / Cryptography / Technology Lifecycle</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Impact Areas</span><span class="sil-meta-value">Cryptography / Technology Lifecycle / Identity</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Management Impact</span><span class="sil-impact-high">High</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Urgency</span><span class="sil-meta-value">Strategic</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Evidence</span><span class="sil-meta-value">Confirmed</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Urgency</span><span class="sil-meta-value">Near-term</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Evidence</span><span class="sil-meta-value">Mixed</span></div>
 </div>
 
 <div class="sil-executive-summary" markdown>
@@ -79,6 +82,23 @@ Microsoftが公表した確認済み事項は次のとおりです。
 
 これらはMicrosoftのPilot仕様と見解です。ML-DSAの本番利用可能性、他OS・ブラウザー・TLSライブラリ・HSMとの相互運用性を一般化するものではありません。
 
+### 2026年11月の公式説明：Windows TLSの機能拡張
+
+Microsoftによると、2026年10月の更新では既存のハイブリッド鍵共有に加えて、純粋なPQC鍵共有と認証がWindows 11 24H2以降・Windows Server 2025に追加されました。同社はML-KEMによる鍵共有、ML-DSAによる証明書認証を説明しています。[^win]
+
+AD CSのML-DSA対応に加え、Windows Hello、Kerberos、スマートカード、コード署名、Secure Bootなどの移行に向けた取り組みにも言及しています。これらの個別機能がすべてPQC対応済みという意味ではありません。[^win]
+
+| 項目 | 状況 |
+|---|---|
+| Microsoft TLS Pilot証明書 | 非本番・公開信頼なし |
+| Windows TLS | 対応OS・更新でPQC機能拡張（Microsoft説明） |
+| AD CS | ML-DSA対応（Microsoft説明） |
+| Windows Hello / Kerberos等 | 取り組みの対象。個別実装状況は別途確認 |
+
+### X.509 PKIの標準化
+
+2026年11月公表のRFC 10073は、ML-DSAと従来型署名を組み合わせるComposite ML-DSAのX.509 PKI向け仕様です。標準化段階はProposed Standardであり、公開WebPKIや全製品での実装・受容を意味しません。[^rfc]
+
 ## 経営インパクト
 
 | 観点 | 影響 |
@@ -93,7 +113,7 @@ Microsoftが公表した確認済み事項は次のとおりです。
 
 PQC対応を「暗号ライブラリ更新」の一案件に閉じると、証明書を利用する周辺システムが抜け落ちます。企業PKI、Web／API、VPN、Wi-Fi、端末管理、コード署名、文書署名、Workload Identity、OT／IoTを横断する暗号資産台帳が必要です。
 
-Libraryの評価では、直ちに本番へML-DSAを導入する段階ではなく、非本番環境で互換性と運用手順を可視化する段階です。Pilot結果を製品ロードマップの代替とせず、自社構成で再現確認する必要があります。
+Libraryの評価では、Pilot証明書を本番に導入せず、非本番環境で互換性と運用手順を可視化する段階です。Pilot結果を製品ロードマップの代替とせず、自社構成で再現確認する必要があります。
 
 <div class="sil-action-box" markdown>
 
@@ -126,6 +146,12 @@ CA、証明書、トラストストア、アプリケーション、端末、HSM
 
 ## 参考情報
 
+- [IETF RFC 10073, Composite ML-DSA for X.509 PKI](https://datatracker.ietf.org/doc/html/rfc10073)（2026-11、確認日 2026-12-07）
+
+- [Microsoft, Preparing for a Post-Quantum Future with TLS in Windows](https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619)（2026-11（表示日と公開メタデータに差異）、確認日 2026-12-07）
+
 - [Microsoft Security Blog, Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/)
 
 [^microsoft]: [Microsoft Security Blog, Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/)
+[^win]: [Microsoft, Preparing for a Post-Quantum Future with TLS in Windows](https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619)
+[^rfc]: [IETF RFC 10073, Composite ML-DSA for X.509 PKI](https://datatracker.ietf.org/doc/html/rfc10073)

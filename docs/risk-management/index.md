@@ -17,6 +17,21 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="../ai-security/ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>米国政府・NISTの移行加速と英国・豪州の対応を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../cybersecurity/optimjack-third-party-script.md">OPTIMJACK ― 第三者JavaScriptを「本番コード」として管理する</a>
     <div class="sil-card-meta">November 2026 · Immediate · Mixed · Supply Chain / Customer Data</div>
     <p>Optimizely Web Experimentationへの不正コード挿入事案を基に、第三者JavaScript、CSP、決済画面分離、委託先監督の実務を整理する。</p>
@@ -28,8 +43,8 @@ hide:
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/pqc-tls-certificate-ecosystem.md">PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題</a>
-    <div class="sil-card-meta">October 2026 · Strategic · Confirmed · Identity / Cryptography</div>
-    <p>MicrosoftのPQC TLS Pilot Programを基に、企業PKI、証明書チェーン、HSM、アプリケーションの非本番検証で確認すべき論点を整理する。</p>
+    <div class="sil-card-meta">October 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>MicrosoftのPQC TLS PilotとWindows TLS機能の拡張から証明書基盤の移行論点を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../regulation/eu-cra-reporting-obligations-live.md">EU CRA Reporting Goes Live ― 脆弱性・重大Incident報告が24h / 72h運用へ</a>

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/identity-security/pqc-tls-certificate-ecosystem.md",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "peridotan",
+    "reviewed_at": "2026-12-07",
+    "notes": "Human approval recorded from the explicit batch manifest. See publication audit.",
+    "pre_approval_notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "Microsoftは8月27日に適格CA向けML-DSA-87 Pilotを開始した。",
+      "section": "## Executive Summary",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/",
+        "locator": "Testing the future certificate ecosystem",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-10-08"
+      }
+    },
+    {
+      "id": "C02",
+      "statement": "Pilot証明書は公開信頼されず本番用途には使用できない。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/",
+        "locator": "Testing the future certificate ecosystem",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-10-08"
+      }
+    },
+    {
+      "id": "C03",
+      "statement": "指定の7月28日更新以降に対応Windows 11の非本番環境で評価できる。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/",
+        "locator": "Expanding end-to-end testing",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-10-08"
+      }
+    },
+    {
+      "id": "C04",
+      "statement": "Microsoftは10月更新でWindows 11 24H2以降・Windows Server 2025に純粋PQC鍵共有と認証を追加したと説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619",
+        "locator": "冒頭 / The two parts of the TLS transition",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C05",
+      "statement": "MicrosoftはAD CSがML-DSA対応済みで、Windows Hello等の移行を進めていると説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619",
+        "locator": "TLS is one step in a broader Windows transition",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C06",
+      "statement": "対応OSであっても実構成で検証しPilot証明書の用途制限を守る。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "OS機能とエコシステム全体の信頼確立は別で、Pilotには用途制限がある。"
+    },
+    {
+      "id": "C07",
+      "statement": "RFC 10073は2026年11月のProposed Standardで、X.509 PKI向けML-DSAと従来型署名の複合方式を規定する。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://datatracker.ietf.org/doc/html/rfc10073",
+        "locator": "Abstract / Status of This Memo",
+        "accessed_at": "2026-12-07"
+      }
+    }
+  ]
+}

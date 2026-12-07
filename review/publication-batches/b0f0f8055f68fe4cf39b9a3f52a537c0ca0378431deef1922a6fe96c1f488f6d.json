@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "base_commit": "fc045020fe91403f6bcc1131b2188691ee27fe73",
+  "articles": [
+    {
+      "draft": "drafts/ai-security/ai-accelerated-cryptanalysis-pqc.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "article_sha256": "f137a072de5191c6562f6075a84806751d783dacdc7832a4f138d2a2700386d6",
+      "evidence_sha256": "6aa9475455dfe22380ad7d930b1b2e7a5b014037e9e47cd6d557c85898e721c8",
+      "review_sha256": "a79f7372087ad4e017ef413355bc2ef954e4941c134788d3ccf921bdaea06f88",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "target": "docs/ai-security/ai-accelerated-cryptanalysis-pqc.md",
+      "prepared_article_sha256": "6c1d0fa163c25fd1c0d342bd22cbc14d1f5115f4d798119b5739d25e654eebc5",
+      "prepared_evidence_sha256": "02a99c08ca9f13423e4251ea6b09eb3267d3cabb31130375c04d7a4ae3df0d56"
+    },
+    {
+      "draft": "drafts/identity-security/cloudflare-pqc-authentication-migration.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "article_sha256": "15077b7a3ce51bf0e0e9760e12870f303e5e496274ba16e324cb53d1b6f7ca68",
+      "evidence_sha256": "cc0a74277c78ab1acef0322686915bb4a91615b28763d7dbe7d59630c1b47858",
+      "review_sha256": "34ab0f10d0927059842e18ed4867fd55a0ac89f359ad8a166b5c34c8b4a5887a",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "target": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+      "prepared_article_sha256": "21601b5e5d97101ee89c871229761cf0efbc04eb11e9fcf3debab1acfcdf637f",
+      "prepared_evidence_sha256": "d2673786ea09753d788082d8cbf441566ab56b37efcbef94c3839c968abd1184"
+    },
+    {
+      "draft": "drafts/identity-security/pqc-tls-certificate-ecosystem-update.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "article_sha256": "af5ad3fb4e0783ee74e5986823c635a7e545e8e0a416c446e18df09102b3c2a0",
+      "evidence_sha256": "df7b21e369d84ab342fe2e41663e66c073177f193eb6611e68520b741a5a098a",
+      "review_sha256": "6b26487caf22b8e4bba4a1070ac25e2f2dc666b0bfa44def35662c3a4aacf124",
+      "original_sha256": "571d268fa1be357b2f4b2092bd81196027a4198b8e319554837853fd69b52084",
+      "original_evidence_sha256": null,
+      "target": "docs/identity-security/pqc-tls-certificate-ecosystem.md",
+      "prepared_article_sha256": "e9c3be86a6c52e50293ca2187d0604db588f6e1c207370288a62747ee533ae3a",
+      "prepared_evidence_sha256": "f273827a405daa6cf05086d10254d75bed0d3a6d72e5a1d15f456e664466d364"
+    },
+    {
+      "draft": "drafts/regulation/pqc-migration-acceleration-government.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "article_sha256": "589a6cdf42c173e453d273abe3138926db71e0870622171b4e8af0b34800051e",
+      "evidence_sha256": "695e7eec00d397684259e75d384cea831404123175fd35dfcdbe14507c186d1b",
+      "review_sha256": "746180fc8fed314f238bfa906cc9bd05fead08f882d6c7b499b18526a6783c1e",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "target": "docs/regulation/pqc-migration-acceleration-government.md",
+      "prepared_article_sha256": "7bc8ed54baf73acc89db28977ff067dda973f0e09aef71c43529300488539ffd",
+      "prepared_evidence_sha256": "d73d13d8a6b4579ec8e571102865f223571b8f7ca16c2a353e0099eb3be1f6c1"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/regulation/pqc-migration-acceleration-government.md",
+  "review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "NSAは12月2日、NSS所有者・運用者・ベンダーへ移行加速を求めた。",
+      "section": "## Executive Summary",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "locator": "冒頭・What should organizations do now?",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C02",
+      "statement": "NSAは更新困難なファームウェア署名・ハードウェアの信頼起点と暗号依存関係の把握を重視する。",
+      "section": "## なぜ今なのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "locator": "What should organizations do now?",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C03",
+      "statement": "NISTは改訂した廃止スケジュールの公表を予告したが、声明に具体的な新期限はない。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+        "locator": "声明最終段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C04",
+      "statement": "米政府は政府・産業界の迅速な基盤更新を求めた。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "locator": "Government-Industry Collaboration",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C05",
+      "statement": "英国NCSCは最優先措置の2031年1月1日までの完了を強調した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+        "locator": "CEO声明・Further resources",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C06",
+      "statement": "豪州ASDは2026年末までの計画具体化を推奨した。ページ最終レビュー日は12月3日。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography",
+        "locator": "Last reviewed / Key takeaway",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C07",
+      "statement": "IR 8547は10月27日に正式版となった。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+        "locator": "Document History",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-10-27"
+      }
+    },
+    {
+      "id": "C08",
+      "statement": "OpenAI掲載版の12月2日共同声明では主要9社（Metaを含む）を列挙する。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "locator": "日付・共同声明本文",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C09",
+      "statement": "日本企業は適用義務を個別確認しつつ移行計画の前倒しを検討する。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "海外勧告は適用範囲が異なる一方、供給網の共通性から対応への影響があり得る。"
+    },
+    {
+      "id": "C10",
+      "statement": "両社は自社移行目標を2027年上半期に前倒しし重要システムをさらに早期に移行する計画を発表した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "locator": "本文第4段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-05"
+      }
+    },
+    {
+      "id": "C11",
+      "statement": "NCSCは12月1日に現行移行勧告を変更しないと表明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "locator": "CTO声明",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "C12",
+      "statement": "NCSCは暗号アジリティを運用を妨げず新方式の採用と弱い方式の廃止を可能にする能力と説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+        "locator": "The cryptographic world is changing",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C13",
+      "statement": "AWSは大多数のAPIエンドポイントがPQCをサポートし移行完了を加速すると説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+        "locator": "本文第2段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C14",
+      "statement": "Googleは既存2029年目標に言及し、同社掲載の参加企業一覧にはMetaを含めていない。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+        "locator": "本文第1〜2段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    }
+  ]
+}

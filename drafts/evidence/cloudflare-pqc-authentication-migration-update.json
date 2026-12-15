@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+  "review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "Cloudflareが12月3日に全面移行目標を2029年から2027年に変更すると発表した。",
+      "section": "## Executive Summary",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "冒頭・This is our new timeline",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C02",
+      "statement": "2026年末、2027年Q1末・Q2末・年末のマイルストーンを発表した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "This is our new timeline",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C03",
+      "statement": "ブラウザー由来接続の73%はPQC暗号化だが従来型証明書による認証を使うとCloudflareは報告した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "In 2019, we began the migration of TLS",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C04",
+      "statement": "オリジン接続、Tunnel、Cloudflare One、SSHは対応範囲が異なると説明している。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "How you can use Cloudflare to make the post-quantum transition",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C05",
+      "statement": "通信区間と鍵共有・認証の対応を分けて管理する。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "ネットワークの一部が対応しても他区間と署名検証側に依存するため。"
+    },
+    {
+      "id": "C06",
+      "statement": "Cloudflareは対応オリジン接続にX25519MLKEM768とAOP/COTS経由ML-DSA認証をサポートすると説明している。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "冒頭／Post-quantum signatures",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C07",
+      "statement": "Cloudflare Tunnelの当該経路はPQC鍵共有を使用するがPQC署名認証は未対応と説明されている。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "冒頭第2段落（Cloudflare Tunnel）",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C08",
+      "statement": "検証側が従来型証明書を受け入れる場合はダウングレードのリスクがあると説明されている。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "Avoid downgrades",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C09",
+      "importance": "material",
+      "statement": "1月15日は管理分の目標。リーフも自主更新。自前は2月23日より前。P-384は暫定策。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/pq-your-domain/",
+        "locator": "visitor-to-Cloudflare / reissued early",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C10",
+      "importance": "material",
+      "statement": "GTSのR3・R4と中間CAの鍵種は異なり、3月15日までにP-256中間CAを失効予定。発行停止の可能性。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults",
+        "locator": "Page summary / ECDSA issuing CAs and keys",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C11",
+      "importance": "material",
+      "statement": "WindowsのP-256ルート信頼解除は2月23日の計画。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md",
+        "locator": "December 4, 2026 / removal implementation timeline",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C12",
+      "importance": "material",
+      "statement": "EdgeとWebView2は3月15日までにP-256 CA経路を拒否予定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+        "locator": "冒頭とsite certificateの説明",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C13",
+      "importance": "material",
+      "statement": "Chromeは3月15日UTCからRoot Store対象のTLSサーバー経路の全CAを検査予定。164以降を想定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+        "locator": "冒頭 Due to the increasing urgency",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C14",
+      "importance": "material",
+      "statement": "Appleは1月15日から署名制限、3月15日に全信頼用途で該当CAを遮断。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://github.com/apple/apple-root-program/blob/main/policy.md",
+        "locator": "v2.1 §1.7.1",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C15",
+      "importance": "material",
+      "statement": "取引先経路も試験する。",
+      "rationale": "中間CAの変更で期限前に検証が失敗し得るため。",
+      "section": "## 何が起きているのか",
+      "classification": "library_assessment",
+      "verification": "not_applicable"
+    }
+  ]
+}

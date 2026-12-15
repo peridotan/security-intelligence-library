@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/identity-security/aws-kms-ml-kem.md",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "peridotan",
+    "reviewed_at": "2026-12-15",
+    "notes": "Human approval recorded from the explicit batch manifest. See publication audit.",
+    "pre_approval_notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "importance": "material",
+      "statement": "FIPS 203のML-KEMは共有秘密を確立。送信はKMSまたはローカル、受信はDecapsulate。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+        "locator": "ML-KEMの説明・AliceとBobの例、表1",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C02",
+      "importance": "material",
+      "statement": "encの改変時にも解除が成功し得る。例は鍵導出とAES-GCMの認証を併用。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+        "locator": "Implicit rejection / HPKE seal and open",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C03",
+      "importance": "material",
+      "statement": "HPKEの耐量子拡張第05版はInternet-Draft。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://datatracker.ietf.org/doc/draft-ietf-hpke-pq/",
+        "locator": "表題・Status of This Memo",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C04",
+      "importance": "material",
+      "statement": "3仕様と専用用途を提供、中国リージョンは対象外。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://docs.aws.amazon.com/kms/latest/developerguide/pqkeys.html",
+        "locator": "ML-KEM keys / Step 1",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C05",
+      "importance": "material",
+      "statement": "KMS生成のみ。インポート・カスタムストア・自動更新非対応。リージョン間複製可。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+        "locator": "Considerations for using ML-KEM keys / Origin, Rotation, Multi-Region",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C06",
+      "importance": "material",
+      "statement": "AWS例は草案05。RSA保護データは復号後再暗号化。収集済み暗号文には遡及しない。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+        "locator": "Considerations / Standards status, Migrating existing data",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C07",
+      "importance": "material",
+      "statement": "HPKE基本仕様はRFC 9180。KEM・KDF・AEADの組み合わせ。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+        "locator": "Hybrid Public Key Encryptionの説明",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C08",
+      "importance": "material",
+      "statement": "旧鍵の廃止前に復元を試験する。",
+      "rationale": "保存形式と鍵の世代が復元の可否を左右するため。",
+      "section": "## 推奨アクション",
+      "classification": "library_assessment",
+      "verification": "not_applicable"
+    }
+  ]
+}

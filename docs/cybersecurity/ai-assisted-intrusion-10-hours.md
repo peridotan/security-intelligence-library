@@ -1,8 +1,8 @@
 ---
 title: AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ
 date: 2026-09-08
-updated: 2026-09-08
-reviewed: 2026-09-08
+updated: 2026-12-15
+reviewed: 2026-12-15
 review_status: Current
 source_period: 2026-09
 description: Unit 42が2026年9月2日に公開した実侵害対応を基に、Frontier AI Agentが50超のATT&CK Techniqueを10時間未満で横断し、Identity・Source
@@ -49,8 +49,8 @@ media_rights: none
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-09-08</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">September 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-09-08</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-09-08</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-12-15</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-12-15</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Cybersecurity / AI-Enabled Threats</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">AI-Enabled Threats / AI Agent Security / Security Governance &amp; Risk Management</span></div>
@@ -71,13 +71,17 @@ Unit 42は2026年9月2日、Human AttackerがFrontier AI Modelと攻撃特化型
 
 また、AI利用については攻撃者自身がNegotiation時にFrontier Model / Agentic Frameworkの利用を述べており、Unit 42はそれと整合するAgentic Operationを調査しています。したがって「完全無人Attack」と断定するのではなく、**Humanが目的・重要判断を担い、AI AgentがTactical Executionを高速並列化した事例**として整理します。
 
+12月のJPCERT/CCとMicrosoftの別調査は、初動での証拠保全と修正後の侵害確認の重要性を示します。以下では9月の事例と分けて扱います。[^jpc][^ms]
+
 </div>
 
 ## なぜ今なのか
 
 これまでAI-enabled Attackの議論には、Lab EvaluationやPoCが多く含まれていました。この事例はIncident Responderが実環境で調査したCase Studyであり、AI AgentがAttack SpeedとParallelismをどう変えるかを見る材料になります。
 
-## 観測された攻撃工程
+## 何が起きているのか
+
+### Unit 42が観測した攻撃工程
 
 - Internal Architecture / MicroserviceのMapping
 - Source Repositoryの探索
@@ -89,6 +93,18 @@ Unit 42は2026年9月2日、Human AttackerがFrontier AI Modelと攻撃特化型
 - 被害組織のAI ServiceをPost-compromise Infrastructureとして利用
 
 Unit 42は、Novel Zero-dayや特別に高度なTradecraftではなく、**Operational Efficiency**がこの事例の特徴だったとしています。
+
+### 12月の別調査で見えた初動の時間差
+
+**JPCERT/CCの観測**　12月14日の中間報告では、AIを使って判断と操作を繰り返す攻撃用フレームワーク（AOF）の悪用を受け、民間のセキュリティ組織や分析者と攻撃基盤を追跡しています。あるサーバーではARTEXの稼働を確認しました。別の中継サーバーとみられる例では同種のツールを直接確認していません。基盤ごとの観測と推定を分ける必要があります。[^jpc]
+
+同報告によると、攻撃サーバーが2～3日で活動を停止する例があり、被害組織が1～2日で気づいても当局への報告時には追跡が難しくなる場合があります。JPCERT/CCは標的候補への連絡と情報提供の呼びかけも行っています。これは全事案に共通する所要時間ではありません。[^jpc]
+
+**Microsoftの観測**　同社はASP.NETの脆弱性を悪用した多数の攻撃でARTEXを確認し、秘密情報が持ち出された場合は修正後も再侵入され得ると指摘しています。別途言及したIISの事案全体にこの観測を広げることはできません。[^ms]
+
+**Libraryの評価**　9月のUnit 42の「10時間未満」は一つの侵害における活動時間です。12月の基盤の稼働期間とは測定対象が異なり、三者が同一の攻撃者や事件を扱った根拠もありません。
+
+官民連携では、当局への報告と専門機関への技術情報の共有を並行できるようにします。SOCは初報時点の時刻・認証履歴・アプリの記録を保全し、CSIRTは個人情報や秘密を除いた共有範囲を決め、JPCERT/CCや委託先との窓口を一本化します。復旧判定には修正の適用に加え、漏えいの疑いがある鍵の交換、セッションの失効、再侵入の有無の確認を含めます。
 
 ## 経営インパクト
 
@@ -130,11 +146,18 @@ AI Agentが状況を観測し、次のActionを判断・実行し、結果を再
 
 ## 関連記事
 
-- [AI as Tradecraft](ai-as-tradecraft-march-2026.md)
-- [AI Infrastructureが攻撃対象へ](../ai-security/ai-infrastructure-control-plane-attacks.md)
+- [AI as Tradecraft ― 攻撃者は「自律攻撃」より先にAIを日常の攻撃運用へ組み込んだ](ai-as-tradecraft-march-2026.md)
+- [AI Infrastructureが攻撃対象へ ― LiteLLM・RAGFlow・Kestraが示すControl Plane Risk](../ai-security/ai-infrastructure-control-plane-attacks.md)
 
 ## 参考情報
+
+- [JPCERT/CC — Lessons from Tracking Attack Infrastructure](https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html)
+- [Microsoft — Beyond patching](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
 
 - [Unit 42, An AI-Assisted Cyber Attack: Inside a Unit 42 Investigation (2026-09-02, updated 2026-09-04)](https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/)
 
 [^source]: [Unit 42, An AI-Assisted Cyber Attack (2026-09-02)](https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/)
+
+
+[^jpc]: [JPCERT/CC — Lessons from Tracking Attack Infrastructure](https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html)
+[^ms]: [Microsoft — Beyond patching](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)

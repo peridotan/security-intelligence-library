@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "base_commit": "63dcac9e70ceaf835f93359404f23c955f9e45d1",
+  "articles": [
+    {
+      "draft": "drafts/identity-security/cloudflare-pqc-authentication-migration-update.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "article_sha256": "11c701d02b03332e67f7672c76cb17b3f16f01225763a2801c144179b367527e",
+      "evidence_sha256": "46a2327070005864d7a9db7809f6eb7a80959e9cd29b375bc5e35db7877199dd",
+      "review_sha256": "7731c3effc156cd70769a086430819968c5983509b4af064a16374b955b4a4f1",
+      "original_sha256": "f8fad7e33fda8f03a2a4b5b30bed16d76561a44f7862ee55bbaf9df5c02fa5ae",
+      "original_evidence_sha256": "d2673786ea09753d788082d8cbf441566ab56b37efcbef94c3839c968abd1184",
+      "target": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+      "prepared_article_sha256": "32f52cbfef4f2e916a577278e765bad063a260a8576e8242c64263855de1220e",
+      "prepared_evidence_sha256": "8339f5f74af2aebad83c110b9c6eb0102ae60cbae370e00f391d631c11f66dc4"
+    },
+    {
+      "draft": "drafts/identity-security/aws-kms-ml-kem.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "article_sha256": "6c6ddc03f234904a6db25877b7f680181d7cf134cff67c6ed9404a1564de8843",
+      "evidence_sha256": "ebbfa75736099460e2c3fbdfd5d38e98661be3555cf6c25365841419211df5a3",
+      "review_sha256": "c9161ecffef15fc8659dae8d7c7a04d7df60a05d07ec13226a8d47bba946bc95",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "target": "docs/identity-security/aws-kms-ml-kem.md",
+      "prepared_article_sha256": "cc78e88a3c460a5350eda15fae813d09c0db5480f08f19896cc2768313edddcf",
+      "prepared_evidence_sha256": "b2a15cf043cd53cf94596abe3ac9a1dff2b0ed25c0e6487fb2379bdfed62aeaa"
+    },
+    {
+      "draft": "drafts/cybersecurity/ai-assisted-intrusion-10-hours-update.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "article_sha256": "f21adc79d8537ecccd2c4047ad7c73d6ee5c789922960f334004d995de344b1b",
+      "evidence_sha256": "40204698e52fedc6c4c2290ad0c1f0c839c349bba79ce6c62beb7b173182de31",
+      "review_sha256": "c254ecfd2d095c8ac115cb28486bbd1323656baba5af96f0cc3530ac05ad825b",
+      "original_sha256": "cb5df3f32ba455091e85284900962cd74339d528d10ad0b1e94265b4f49e173d",
+      "original_evidence_sha256": null,
+      "target": "docs/cybersecurity/ai-assisted-intrusion-10-hours.md",
+      "prepared_article_sha256": "4e26f4c6df22054e74561889a7091d7c062440a9bac05d67ebba78eecfae3312",
+      "prepared_evidence_sha256": "54788774197bde93cae45ede360d533e7db750d0028baaf425e28d700d0ed5e6",
+      "publication_note": "Original composite category retained at publication. Editorial text as approved in #89."
+    }
+  ]
+}

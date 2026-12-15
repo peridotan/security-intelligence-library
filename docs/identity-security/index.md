@@ -15,6 +15,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="aws-kms-ml-kem.md">AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>AWS KMSでの鍵確立とアプリ側の認証付き暗号の役割を分け、既存データの移行と鍵の世代管理を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。</p>

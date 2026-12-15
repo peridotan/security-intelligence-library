@@ -17,14 +17,19 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
-    <a class="sil-card-title" href="../ai-security/ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
+    <a class="sil-card-title" href="../identity-security/aws-kms-ml-kem.md">AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
-    <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>
+    <p>AWS KMSでの鍵確立とアプリ側の認証付き暗号の役割を分け、既存データの移行と鍵の世代管理を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../ai-security/ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
@@ -47,6 +52,11 @@ hide:
     <p>MicrosoftのPQC TLS PilotとWindows TLS機能の拡張から証明書基盤の移行論点を整理する。</p>
   </article>
   <article class="sil-card">
+    <a class="sil-card-title" href="../cybersecurity/ai-assisted-intrusion-10-hours.md">AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ</a>
+    <div class="sil-card-meta">September 2026 · Immediate · Observed · Threat Landscape / Identity</div>
+    <p>Unit 42が2026年9月2日に公開した実侵害対応を基に、Frontier AI Agentが50超のATT&amp;CK Techniqueを10時間未満で横断し、Identity・Source Code・CI/CD・Cloud AIへ波及した…</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../regulation/eu-cra-reporting-obligations-live.md">EU CRA Reporting Goes Live ― 脆弱性・重大Incident報告が24h / 72h運用へ</a>
     <div class="sil-card-meta">September 2026 · Immediate · Confirmed · Regulatory / Product Security</div>
     <p>EU Cyber Resilience ActのReporting Obligationが2026年9月11日に適用開始され、Actively Exploited VulnerabilityとSevere Incidentについて24時間Ea…</p>
@@ -55,11 +65,6 @@ hide:
     <a class="sil-card-title" href="../identity-security/passkey-social-engineering-cloud-compromise.md">Passkey-themed Social Engineering ― 強い認証の「周辺」がCloud侵害へつながる</a>
     <div class="sil-card-meta">September 2026 · Immediate · Observed · Identity / Cloud</div>
     <p>Microsoftが2026年9月9日に報告したPasskey / MFA / SSO更新を口実とするSocial Engineeringから、AiTM・Device Code・認証手段追加・Microsoft Graph Recon・Clo…</p>
-  </article>
-  <article class="sil-card">
-    <a class="sil-card-title" href="../cybersecurity/ai-assisted-intrusion-10-hours.md">AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ</a>
-    <div class="sil-card-meta">September 2026 · Immediate · Observed · Threat Landscape / Identity</div>
-    <p>Unit 42が2026年9月2日に公開した実侵害対応を基に、Frontier AI Agentが50超のATT&amp;CK Techniqueを10時間未満で横断し、Identity・Source Code・CI/CD・Cloud AIへ波及した…</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../ai-security/gpt6-astra-critical-cyber-capability.md">GPT-6 AstraがCyber Capability「Critical」へ ― Capability Riskが運用課題になった</a>

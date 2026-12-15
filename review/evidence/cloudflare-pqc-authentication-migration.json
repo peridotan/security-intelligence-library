@@ -4,9 +4,9 @@
   "review": {
     "status": "approved",
     "reviewed_by": "peridotan",
-    "reviewed_at": "2026-12-07",
+    "reviewed_at": "2026-12-15",
     "notes": "Human approval recorded from the explicit batch manifest. See publication audit.",
-    "pre_approval_notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+    "pre_approval_notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
   },
   "claims": [
     {
@@ -112,6 +112,93 @@
         "locator": "Avoid downgrades",
         "accessed_at": "2026-12-07"
       }
+    },
+    {
+      "id": "C09",
+      "importance": "material",
+      "statement": "1月15日は管理分の目標。リーフも自主更新。自前は2月23日より前。P-384は暫定策。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/pq-your-domain/",
+        "locator": "visitor-to-Cloudflare / reissued early",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C10",
+      "importance": "material",
+      "statement": "GTSのR3・R4と中間CAの鍵種は異なり、3月15日までにP-256中間CAを失効予定。発行停止の可能性。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults",
+        "locator": "Page summary / ECDSA issuing CAs and keys",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C11",
+      "importance": "material",
+      "statement": "WindowsのP-256ルート信頼解除は2月23日の計画。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md",
+        "locator": "December 4, 2026 / removal implementation timeline",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C12",
+      "importance": "material",
+      "statement": "EdgeとWebView2は3月15日までにP-256 CA経路を拒否予定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+        "locator": "冒頭とsite certificateの説明",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C13",
+      "importance": "material",
+      "statement": "Chromeは3月15日UTCからRoot Store対象のTLSサーバー経路の全CAを検査予定。164以降を想定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+        "locator": "冒頭 Due to the increasing urgency",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C14",
+      "importance": "material",
+      "statement": "Appleは1月15日から署名制限、3月15日に全信頼用途で該当CAを遮断。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://github.com/apple/apple-root-program/blob/main/policy.md",
+        "locator": "v2.1 §1.7.1",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C15",
+      "importance": "material",
+      "statement": "取引先経路も試験する。",
+      "rationale": "中間CAの変更で期限前に検証が失敗し得るため。",
+      "section": "## 何が起きているのか",
+      "classification": "library_assessment",
+      "verification": "not_applicable"
     }
   ]
 }

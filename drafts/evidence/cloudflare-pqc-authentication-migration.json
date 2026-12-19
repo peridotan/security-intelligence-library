@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+  "review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "Cloudflareが12月3日に全面移行目標を2029年から2027年に変更すると発表した。",
+      "section": "## Executive Summary",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "冒頭・This is our new timeline",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C02",
+      "statement": "2026年末、2027年Q1末・Q2末・年末のマイルストーンを発表した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "This is our new timeline",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C03",
+      "statement": "ブラウザー由来接続の73%はPQC暗号化だが従来型証明書による認証を使うとCloudflareは報告した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "In 2019, we began the migration of TLS",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C04",
+      "statement": "オリジン接続、Tunnel、Cloudflare One、SSHは対応範囲が異なると説明している。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "locator": "How you can use Cloudflare to make the post-quantum transition",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C05",
+      "statement": "通信区間と鍵共有・認証の対応を分けて管理する。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "ネットワークの一部が対応しても他区間と署名検証側に依存するため。"
+    },
+    {
+      "id": "C06",
+      "statement": "Cloudflareは対応オリジン接続にX25519MLKEM768とAOP/COTS経由ML-DSA認証をサポートすると説明している。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "冒頭／Post-quantum signatures",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C07",
+      "statement": "Cloudflare Tunnelの当該経路はPQC鍵共有を使用するがPQC署名認証は未対応と説明されている。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "冒頭第2段落（Cloudflare Tunnel）",
+        "accessed_at": "2026-12-07"
+      }
+    },
+    {
+      "id": "C08",
+      "statement": "検証側が従来型証明書を受け入れる場合はダウングレードのリスクがあると説明されている。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/",
+        "locator": "Avoid downgrades",
+        "accessed_at": "2026-12-07"
+      }
+    }
+  ]
+}

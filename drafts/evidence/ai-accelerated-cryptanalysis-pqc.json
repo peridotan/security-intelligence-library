@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/ai-security/ai-accelerated-cryptanalysis-pqc.md",
+  "review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "CIRGが11月30日にAnthropicの格子暗号研究の初期評価を公開した。",
+      "section": "## Executive Summary",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://cirg.org/statements/1/",
+        "locator": "冒頭・日付",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "C02",
+      "statement": "CIRGは現行ML-KEM・ML-DSAへの計算コストが従来攻撃より大きいと評価した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://cirg.org/statements/1/",
+        "locator": "NIST structured-lattice PQC standards",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "C03",
+      "statement": "OpenAIのETH関連結果を利用した古典計算の研究は別系統であるとCIRGは説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://cirg.org/statements/1/",
+        "locator": "脚注1",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-11-30"
+      }
+    },
+    {
+      "id": "C04",
+      "statement": "NISTは現行PQC標準への信頼を維持するとの見解を示した。",
+      "section": "## Executive Summary",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+        "locator": "声明本文第2段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C05",
+      "statement": "米政府は企業による発見の共有と、広範かつ差し迫った脅威ではないとの評価を記載した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "locator": "Government-Industry Collaboration on Emerging Technologies and Cybersecurity",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "C06",
+      "statement": "7月のAnthropic研究はHAWKとラウンド削減AESを対象とし、現行本番システムへの実用的影響はないと説明した。",
+      "section": "## なぜ今なのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+        "locator": "Summary / Introduction",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-07-28"
+      }
+    },
+    {
+      "id": "C07",
+      "statement": "移行を中断せず暗号の交換可能性を強化する。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "現行標準への実用攻撃を示す根拠がない一方、安全性評価の変化への対応に時間がかかるため。"
+    },
+    {
+      "id": "C08",
+      "statement": "両社は未公開AIモデルの検証で数学的弱点を別々に発見し政府へ報告したと説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "locator": "本文第1〜2段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-05"
+      }
+    },
+    {
+      "id": "C09",
+      "statement": "両社はNIST PQC標準への影響と差し迫った公衆への脅威を否定し、公開格子暗号研究とは別と説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "locator": "本文第1・3段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-05"
+      }
+    },
+    {
+      "id": "C10",
+      "statement": "攻撃手法と正確な発見時期は非公開で、対象方式・鍵長・計算量・実用性の詳細は声明に示されていない。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "locator": "本文第1〜5段落",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-05"
+      }
+    },
+    {
+      "id": "C11",
+      "statement": "NCSC CTOは公開格子暗号研究を理論的量子攻撃と評価し、現行ML-KEM・ML-DSAへの実用的脅威ではないと説明した。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "locator": "CTO声明",
+        "accessed_at": "2026-12-07",
+        "published_at": "2026-12-01"
+      }
+    }
+  ]
+}

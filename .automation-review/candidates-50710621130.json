@@ -1,0 +1,1454 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-21T01:55:18.714031+00:00",
+  "window_days": 7,
+  "candidate_count": 66,
+  "source_stats": [
+    {
+      "source_id": "nist-cybersecurity",
+      "source_name": "NIST Cybersecurity",
+      "source_type": "rss",
+      "fetched": 0
+    },
+    {
+      "source_id": "cisa-csaf-it",
+      "source_name": "CISA CSAF IT Advisories",
+      "source_type": "json_feed",
+      "fetched": 121
+    },
+    {
+      "source_id": "jpcert-alerts",
+      "source_name": "JPCERT/CC Alerts",
+      "source_type": "rss",
+      "fetched": 6
+    },
+    {
+      "source_id": "jpcert-blog",
+      "source_name": "JPCERT/CC Blog",
+      "source_type": "rss",
+      "fetched": 15
+    },
+    {
+      "source_id": "ncsc-reports",
+      "source_name": "UK NCSC Reports",
+      "source_type": "rss",
+      "fetched": 20
+    },
+    {
+      "source_id": "nict-security-press",
+      "source_name": "NICT Security Press Releases",
+      "source_type": "html_listing",
+      "fetched": 2
+    },
+    {
+      "source_id": "ipa-security-alerts",
+      "source_name": "IPA Security Alerts (Japanese)",
+      "source_type": "rss",
+      "fetched": 269
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_type": "rss",
+      "fetched": 30
+    },
+    {
+      "source_id": "nco-security-news",
+      "source_name": "National Cybersecurity Office (Japan) News",
+      "source_type": "csv_yearly",
+      "fetched": 78
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_type": "rss",
+      "fetched": 10
+    },
+    {
+      "source_id": "google-security-blog",
+      "source_name": "Google Security Blog",
+      "source_type": "rss",
+      "fetched": 25
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_type": "rss",
+      "fetched": 106
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_type": "rss",
+      "fetched": 20
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_type": "rss",
+      "fetched": 20
+    },
+    {
+      "source_id": "unit42",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_type": "rss",
+      "fetched": 15
+    },
+    {
+      "source_id": "crowdstrike-blog",
+      "source_name": "CrowdStrike Blog",
+      "source_type": "rss",
+      "fetched": 10
+    }
+  ],
+  "source_errors": [],
+  "candidates": [
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "summary": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents run offensive tools […]",
+      "published_at": "2026-12-19T00:58:28+00:00",
+      "published_raw": "Sat, 19 Dec 2026 00:58:28 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Managing vulnerabilities across the software lifecycle on AWS",
+      "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+      "summary": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]",
+      "published_at": "2026-12-19T00:55:40+00:00",
+      "published_raw": "Sat, 19 Dec 2026 00:55:40 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cisa-csaf-it",
+      "source_name": "CISA CSAF IT Advisories",
+      "source_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/cisa-csaf-it-feed-tlp-white.json",
+      "title": "LlamaFactory: Arbitrary Code Execution via Unsafe Deserialization in v1 FSDP2 Checkpoint Loading (VU#758452)",
+      "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/IT/white/2026/va-26-352-01.json",
+      "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
+      "published_at": "2026-12-18T17:33:53+00:00",
+      "published_raw": "2026-12-18T17:33:53Z",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {
+        "detail_type": "csaf",
+        "detail_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json",
+        "document_category": "csaf_vex",
+        "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
+        "vulnerability_count": 1,
+        "cves": [
+          "CVE-2026-155266"
+        ],
+        "max_cvss": 7.8,
+        "exploitation": "Unknown"
+      },
+      "triage": {
+        "route": "vulnerability",
+        "draft_eligible": false,
+        "reasons": [
+          "product-specific CSAF advisory; source default route: vulnerability"
+        ]
+      }
+    },
+    {
+      "source_id": "cisa-csaf-it",
+      "source_name": "CISA CSAF IT Advisories",
+      "source_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/cisa-csaf-it-feed-tlp-white.json",
+      "title": "Lexar F35 Pro plaintext storage of a password",
+      "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/IT/white/2026/va-26-351-02.json",
+      "summary": "Lexar F35 Pro exposes a user password in plaintext over USB. An attacker with physical possession of a drive can obtain the password and unlock the drive.",
+      "published_at": "2026-12-18T17:21:24+00:00",
+      "published_raw": "2026-12-18T17:21:24Z",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {
+        "detail_type": "csaf",
+        "detail_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-02.json",
+        "document_category": "csaf_vex",
+        "summary": "Lexar F35 Pro exposes a user password in plaintext over USB. An attacker with physical possession of a drive can obtain the password and unlock the drive.",
+        "vulnerability_count": 1,
+        "cves": [
+          "CVE-2026-155762"
+        ],
+        "max_cvss": 4.6,
+        "exploitation": "PoC"
+      },
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "SSVC exploitation indicates PoC"
+        ]
+      }
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "published_raw": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "published_at": "2026-12-18T16:45:08+00:00",
+      "published_raw": "Fri, 18 Dec 2026 16:45:08 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "unit42",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/feed/",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+      "published_at": "2026-12-18T15:00:21+00:00",
+      "published_raw": "Fri, 18 Dec 2026 15:00:21 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "summary": "",
+      "published_at": "2026-12-18T06:31:00+00:00",
+      "published_raw": "2026-12-18T15:31+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "crowdstrike-blog",
+      "source_name": "CrowdStrike Blog",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/feed/",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "summary": "",
+      "published_at": "2026-12-18T06:00:00+00:00",
+      "published_raw": "Dec 18, 2026 00:00:00-0600",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+      "published_at": "2026-12-17T21:07:16+00:00",
+      "published_raw": "Thu, 17 Dec 2026 21:07:16 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment, subsidy disbursement, and installation data on […]",
+      "published_at": "2026-12-17T20:05:31+00:00",
+      "published_raw": "Thu, 17 Dec 2026 20:05:31 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM roles by hand. CODA is an opt-in service today and is available at no additional charge […]",
+      "published_at": "2026-12-17T19:29:22+00:00",
+      "published_raw": "Thu, 17 Dec 2026 19:29:22 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "summary": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
+      "published_at": "2026-12-17T17:00:02+00:00",
+      "published_raw": "Thu, 17 Dec 2026 17:00:02 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "ipa-security-alerts",
+      "source_name": "IPA Security Alerts (Japanese)",
+      "source_url": "https://www.ipa.go.jp/security/rss/alert.rdf",
+      "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
+      "summary": "",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "published_raw": "2026-12-18T00:00:00+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "ipa-security-alerts",
+      "source_name": "IPA Security Alerts (Japanese)",
+      "source_url": "https://www.ipa.go.jp/security/rss/alert.rdf",
+      "title": "PHPの脆弱性対策について（2026年12月）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+      "summary": "",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "published_raw": "2026-12-18T00:00:00+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "summary": "",
+      "published_at": "2026-12-17T06:50:00+00:00",
+      "published_raw": "2026-12-17T15:50+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "What to do when you suspect a security event in your AWS account",
+      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "summary": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]",
+      "published_at": "2026-12-17T02:31:25+00:00",
+      "published_raw": "Thu, 17 Dec 2026 02:31:25 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Accelerating PQC migration on AWS",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized mechanisms where feasible, while accelerating their adoption of PQC. Amazon […]",
+      "published_at": "2026-12-17T01:58:49+00:00",
+      "published_raw": "Thu, 17 Dec 2026 01:58:49 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "nco-security-news",
+      "source_name": "National Cybersecurity Office (Japan) News",
+      "source_url": "https://www.cyber.go.jp/csv/2026.csv",
+      "title": "2026年度 年末年始におけるセキュリティ対策について （IPAと同時公表）",
+      "url": "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf",
+      "summary": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_raw": "2026-12-17",
+      "category_hint": "regulation",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_url": "https://sec.okta.com/rss.xml",
+      "title": "Node.js 26.x Security Update (CVE-2026-143945)",
+      "url": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
+      "summary": "What happened? On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-se ...",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category_hint": "identity-security",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_url": "https://sec.okta.com/rss.xml",
+      "title": "December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)",
+      "url": "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/",
+      "summary": "On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws. Read on for Okta's response.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category_hint": "identity-security",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_url": "https://sec.okta.com/rss.xml",
+      "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
+      "url": "https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/",
+      "summary": "On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9). Read on for Okta's response.",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category_hint": "identity-security",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "unit42",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/feed/",
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "published_at": "2026-12-16T23:00:45+00:00",
+      "published_raw": "Wed, 16 Dec 2026 23:00:45 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "ipa-security-alerts",
+      "source_name": "IPA Security Alerts (Japanese)",
+      "source_url": "https://www.ipa.go.jp/security/rss/alert.rdf",
+      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+      "summary": "",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "published_raw": "2026-12-17T00:00:00+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "published_at": "2026-12-16T14:01:07+00:00",
+      "published_raw": "Wed, 16 Dec 2026 14:01:07 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+      "summary": "Sambaに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: MongoDBに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+      "summary": "MongoDBに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+      "summary": "PaperCut NG/MFに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+      "summary": "Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+      "summary": "Apache HTTP Serverに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Unboundに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+      "summary": "Unboundに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+      "summary": "複数のFortinet製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+      "summary": "Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+      "summary": "複数のAtlassian製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+      "summary": "PowerCMSにOSコマンドインジェクションの脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+      "summary": "複数のMozilla製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+      "summary": "複数のWatchGuard製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+      "summary": "Google Chromeに複数の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+      "summary": "複数のIvanti製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のSAP製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+      "summary": "複数のSAP製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+      "summary": "ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+      "summary": "Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+      "summary": "F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+      "summary": "JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+      "summary": "JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+      "summary": ".NET Frameworkにリモートコード実行につながる脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+      "summary": "複数のアドビ製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+      "summary": "複数のマイクロソフト製品に脆弱性",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+      "summary": "JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+      "published_at": "2026-12-16T00:09:00+00:00",
+      "published_raw": "2026-12-16T09:09+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_url": "https://sec.okta.com/rss.xml",
+      "title": "Vite JavaScript Development Server RCE (CVE-2026-140097)",
+      "url": "https://sec.okta.com/articles/2026/12/vite-javascript-development-server-rce-cve-2026-140097/",
+      "summary": "On November 10, the Vite team disclosed CVE-2026-140097, an unauthenticated Remote Code Execution (RCE) vulnerability in the Vite JavaScript development server. Read on for Okta's response.",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "category_hint": "identity-security",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
+      "published_at": "2026-12-15T19:15:00+00:00",
+      "published_raw": "Tue, 15 Dec 2026 19:15:00 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+      "summary": "November 20, 2025: Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook (v1.4.0) published to AWS Artifact and to introduce the Controls Acceptance Testing Suite (CATS). We’re pleased to announce the availability of the latest sample security baseline from Landing Zone Accelerator on […]",
+      "published_at": "2026-12-15T18:21:22+00:00",
+      "published_raw": "Tue, 15 Dec 2026 18:21:22 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "unit42",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/feed/",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
+      "published_at": "2026-12-15T15:00:08+00:00",
+      "published_raw": "Tue, 15 Dec 2026 15:00:08 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "crowdstrike-blog",
+      "source_name": "CrowdStrike Blog",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/feed/",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "summary": "",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "published_raw": "Dec 15, 2026 00:00:00-0600",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "jpcert-alerts-jp",
+      "source_name": "JPCERT/CC Alerts (Japanese)",
+      "source_url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "summary": "",
+      "published_at": "2026-12-15T04:43:00+00:00",
+      "published_raw": "2026-12-15T13:43+09:00",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "nco-security-news",
+      "source_name": "National Cybersecurity Office (Japan) News",
+      "source_url": "https://www.cyber.go.jp/csv/2026.csv",
+      "title": "OpenAIとのMoC締結について",
+      "url": "https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf",
+      "summary": "",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_raw": "2026-12-15",
+      "category_hint": "regulation",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "okta-security",
+      "source_name": "Okta Security",
+      "source_url": "https://sec.okta.com/rss.xml",
+      "title": "Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)",
+      "url": "https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/",
+      "summary": "On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Read on for Okta's response.",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "category_hint": "identity-security",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "unit42",
+      "source_name": "Palo Alto Networks Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com/feed/",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+      "published_at": "2026-12-14T23:00:26+00:00",
+      "published_raw": "Mon, 14 Dec 2026 23:00:26 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "aws-security-blog",
+      "source_name": "AWS Security Blog",
+      "source_url": "https://aws.amazon.com/blogs/security/feed/",
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "summary": "You can now stay signed in to the AWS Command Line Interface (AWS CLI) with aws login, or to OAuth-enabled applications such as the AWS Model Context Protocol (MCP) server, for up to 90 days before re-authenticating. Alongside this new capability, you can also manage how long your users stay signed in and control the […]",
+      "published_at": "2026-12-14T20:05:50+00:00",
+      "published_raw": "Mon, 14 Dec 2026 20:05:50 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "microsoft-security-blog",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+      "published_at": "2026-12-14T18:45:07+00:00",
+      "published_raw": "Mon, 14 Dec 2026 18:45:07 +0000",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "published_at": "2026-12-14T17:16:25+00:00",
+      "published_raw": "Mon, 14 Dec 2026 17:16:25 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "cloudflare-blog",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "published_raw": "Mon, 14 Dec 2026 14:00:00 GMT",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    },
+    {
+      "source_id": "crowdstrike-blog",
+      "source_name": "CrowdStrike Blog",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/feed/",
+      "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+      "summary": "",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "published_raw": "Dec 14, 2026 00:00:00-0800",
+      "category_hint": "cybersecurity",
+      "trust": "primary",
+      "enrichment": {},
+      "triage": {
+        "route": "watch",
+        "draft_eligible": false,
+        "reasons": [
+          "source default route: watch"
+        ]
+      }
+    }
+  ],
+  "triage_policy_version": 1,
+  "route_counts": {
+    "watch": 65,
+    "vulnerability": 1
+  }
+}

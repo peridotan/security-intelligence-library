@@ -109,6 +109,12 @@
   function initialize() {
     if (!document.body) return;
     document.body.classList.add("suite-ui");
+    // SIS overlay is limited to category list pages, including instant navigation.
+    const categoryList = /\/(?:cybersecurity|identity-security|ai-security|regulation|risk-management)\/(?:index\.html)?$/.test(window.location.pathname)
+      && !!document.querySelector(".md-content .sil-category-intro")
+      && !!document.querySelector(".md-content .sil-cards");
+    document.body.classList.toggle("sis-review", categoryList);
+    document.body.classList.toggle("sis-sil", categoryList);
     buildSuiteNav();
   }
 

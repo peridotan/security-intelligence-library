@@ -4,9 +4,9 @@
   "review": {
     "status": "approved",
     "reviewed_by": "peridotan",
-    "reviewed_at": "2026-12-15",
-    "notes": "Human approval recorded from the explicit batch manifest. See publication audit.",
-    "pre_approval_notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly accepted the final review candidate and authorized formal publication in the conversation. This records the human decision, not independent attestation that each source was opened by the reviewer. Source verification scope and outstanding source limitations retained.",
+    "pre_approval_notes": "12/15承認済み15 claimsを再利用。新規差分は2027-01-01に一次情報照合。製品動作は未試験。最終人間レビュー・公開承認待ち。 2027-01-01統合候補の受入承認を受領したが、その後の差分を含む主張別の人間レビュー・公開承認は未確認。"
   },
   "claims": [
     {
@@ -199,6 +199,172 @@
       "section": "## 何が起きているのか",
       "classification": "library_assessment",
       "verification": "not_applicable"
+    },
+    {
+      "id": "C16",
+      "statement": "OpenSSH 10.7はML-DSA-87/ECDSA P-384複合署名と証明書を追加し、既定公開鍵署名の選好で既存ML-DSA-44/Ed25519と共に優先。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.openssh.org/releasenotes.html",
+        "locator": "OpenSSH 10.7 / New features",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "C17",
+      "statement": "新規鍵生成の既定はECDSA P-384。ES384のFIDO/U2F対応はPQC FIDO対応までの暫定措置。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.openssh.org/releasenotes.html",
+        "locator": "OpenSSH 10.7 / New features",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "C18",
+      "statement": "リリースが参照する草案は-01。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.openssh.org/releasenotes.html",
+        "locator": "New features / composite signature",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-28"
+      }
+    },
+    {
+      "id": "C19",
+      "statement": "IETF草案-04は両構成署名の検証を要求し、RFCではない。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/",
+        "locator": "版番号・署名検証節",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "C20",
+      "statement": "鍵共有、ホスト認証、ユーザー認証、実際のネゴシエーションを個別に検証する。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "方式の提供や選好だけでは既存鍵と経路の移行を保証しない。"
+    },
+    {
+      "id": "C21",
+      "statement": "Cloudflare Accessはアプリ単位でML-DSA-44署名Beta提供、既定はRS256。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/",
+        "locator": "changelog 本文",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C22",
+      "statement": "cloudflaredのProtect with AccessはML-DSA-44検証非対応。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/",
+        "locator": "Post-quantum JWT signing の注意事項",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C23",
+      "statement": "JWKS keysはRSA/PQC鍵、certsはRS256のみ。kidで照合。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/",
+        "locator": "Post-quantum JWT signing、手順1",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C24",
+      "statement": "PQC鍵作成後は削除不可、アプリのRS256への復帰は可能、設定更新は全体置換。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/",
+        "locator": "Post-quantum JWT signing、手順2・3",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C25",
+      "statement": "任意クレームがCookie制約で省略され得る。groups欠落から所属なしと推定不可。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/",
+        "locator": "Optional claims may be omitted",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C26",
+      "statement": "RFC 9964はStandards TrackでJOSE/COSEのML-DSAを規定し、ML-DSA-44生署名サイズは2420バイト。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://datatracker.ietf.org/doc/rfc9964/",
+        "locator": "文書ヘッダー、§5、§8.1.4",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C27",
+      "statement": "検証側の許容方式、issuer/audience/有効期間を確認。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/",
+        "locator": "手順1、Verify the JWT manually / iss, aud, exp, nbf",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C28",
+      "statement": "非本番でクレーム欠落・サイズ・認可・鍵更新・切り戻しの試験を行い限定導入を検討する。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "署名だけの移行で認可や可用性を損なわないため。"
     }
   ]
 }

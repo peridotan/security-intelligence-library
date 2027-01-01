@@ -198,10 +198,10 @@ hide:
 
 ## PQC {#pqc}
 
-- [AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理](../identity-security/aws-kms-ml-kem.md) — December 2026 · Near-term
 - [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term
-- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
 - [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term
+- [AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理](../identity-security/aws-kms-ml-kem.md) — December 2026 · Near-term
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
 - [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
 - [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
@@ -261,8 +261,8 @@ hide:
 
 ## Crypto Agility {#crypto-agility}
 
-- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
 - [PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響](../regulation/pqc-migration-acceleration-government.md) — December 2026 · Near-term
+- [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
 - [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
 - [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic

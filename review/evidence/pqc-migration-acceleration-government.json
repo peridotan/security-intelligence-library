@@ -4,9 +4,9 @@
   "review": {
     "status": "approved",
     "reviewed_by": "peridotan",
-    "reviewed_at": "2026-12-07",
-    "notes": "Human approval recorded from the explicit batch manifest. See publication audit.",
-    "pre_approval_notes": "2026-12-07 AI補助の出典照合・編集。人間レビューと公開承認待ち。"
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly accepted the final review candidate and authorized formal publication in the conversation. This records the human decision, not independent attestation that each source was opened by the reviewer. Source verification scope and outstanding source limitations retained.",
+    "pre_approval_notes": "旧承認14件、12/29照合7件と評価1件を再利用。新規差分を2027-01-01に一次情報照合。IOSCO原文は未取得、金融庁による説明の範囲に限定。最終人間レビュー・公開承認待ち。 RC差分：NCO公式資料の該当ページ（検索取得本文）とSAMA公式英訳本文を追加照合。IOSCO原文PDF未取得。 2027-01-01統合候補の受入承認を受領したが、その後の差分を含む主張別の人間レビュー・公開承認は未確認。"
   },
   "claims": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "id": "C03",
-      "statement": "NISTは改訂した廃止スケジュールの公表を予告したが、声明に具体的な新期限はない。",
+      "statement": "12月3日のNIST声明は改訂を予告し、その時点で具体的な新期限を示さなかった。12月30日公表前の歴史的記録。",
       "section": "## 何が起きているのか",
       "classification": "source_fact",
       "importance": "material",
@@ -197,6 +197,309 @@
         "locator": "本文第1〜2段落",
         "accessed_at": "2026-12-07",
         "published_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "C15",
+      "statement": "Microsoftは重要製品・サービスのPQCを含むハイブリッド暗号への移行目標を2029年から2027年末に前倒ししたと発表。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+        "locator": "本文冒頭・Adopt stronger cryptography with hybrid implementation（L30–41）",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C16",
+      "statement": "Microsoftは2027年1月下旬に計画とロードマップの詳細を更新予定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+        "locator": "L40–41、L70",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C17",
+      "statement": "Microsoftは2027年初め、Security Exposure ManagementとPerceptionで暗号インベントリを支援する取り組みを導入予定。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+        "locator": "L52–53",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C18",
+      "statement": "USCCは高価値資産、FISMA high-impact systems、PKI等を法成立後24か月以内に移行する立法を議会に提言。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.uscc.gov/sites/default/files/2026-12/The_Threats_To_America%27s_Encrypted_Data_China_AI_and_Quantum_Computing.pdf#page=4",
+        "locator": "印刷p.4 / Recommendation 1",
+        "published_at": "2026-12-21",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C19",
+      "statement": "USCCは専用予算、NIST検証プログラム強化、半年ごとの進捗認証、調達条件化を提言。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.uscc.gov/sites/default/files/2026-12/The_Threats_To_America%27s_Encrypted_Data_China_AI_and_Quantum_Computing.pdf#page=4",
+        "locator": "印刷p.4 / Recommendations 2–5",
+        "published_at": "2026-12-21",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C20",
+      "statement": "デジタル庁が2026年12月25日にデジタル監をトップとするPQC TFを設置・開催。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+        "locator": "本文冒頭（L48）",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C21",
+      "statement": "デジタル庁の所管システム対策、マイナンバーカードの専門家検討、政府ロードマップへの知見反映を扱う。",
+      "section": "## 何が起きているのか",
+      "classification": "source_fact",
+      "importance": "material",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+        "locator": "活動内容（L48–60）",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-29"
+      },
+      "review_note": "発行主体の一次情報に照合。計画・提言・設置の事実を区別。将来実現・法律成立・適用完了は検証していない。"
+    },
+    {
+      "id": "C22",
+      "statement": "政府方針とベンダー計画を別管理し、資産棚卸し・調達・署名基盤・相互接続性の検証を並行する。",
+      "section": "## 日本企業への示唆",
+      "classification": "library_assessment",
+      "importance": "material",
+      "verification": "not_applicable",
+      "rationale": "適用対象、法的性質、製品依存性、既存暗号資産の更改リードタイムが異なる。"
+    },
+    {
+      "id": "C23",
+      "statement": "ODNI・ONCD・NSA・CISA・NISTは12月30日追加声明を公表しDSA・非推奨DH・ペアリングの即時緩和と小さい素体曲線からの迅速な移行を求める。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+        "locator": "本文、対象方式リストと直後の推奨措置",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C24",
+      "statement": "優先順位は高価値資産、長期機密性、信頼基盤、露出、更改時間も考慮。NSSはCNSA 2.0、暫定CNSA 1.0。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+        "locator": "優先順位とNSSの段落",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C25",
+      "statement": "NISTの移行表はSP 800-131A・IR 8547の移行指針に優先する。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "locator": "最終段落、supersede の記載",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C26",
+      "statement": "今はP-256・Ed25519等が非推奨、FIPS186型有限体DH/MQVは禁止。2027年末後は前者の新規保護禁止、既存保護は条件付き。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "locator": "移行時期の箇条書き Now / After December 31, 2027",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C27",
+      "statement": "2028年末後は他の量子脆弱な公開鍵方式が非推奨、2032年末後は原則禁止予定。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "locator": "移行時期の箇条書き After 2028 / 2032",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C28",
+      "statement": "RSA署名2048ビット以上、ECDSA P-384/P-521は2029年非推奨、2033年以降の生成は禁止。所定の既存署名検証・二重署名には条件付き例外。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+        "locator": "Digital signatures / RSA / Elliptic curve, signing・verifyingと脚注",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C29",
+      "statement": "AES 128/192/256ビットは許容。公開鍵の移行期限を共通鍵に適用しない。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+        "locator": "Symmetric-key encryption / AES の各鍵長",
+        "accessed_at": "2027-01-01"
+      }
+    },
+    {
+      "id": "C30",
+      "statement": "NISTは評価した研究成果を踏まえてPQC規格の安全性への信頼を表明。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "locator": "冒頭の研究評価および三規格",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      }
+    },
+    {
+      "id": "C31",
+      "statement": "金融庁は12月24日、IOSCOの23日声明のリスクベースの移行促進・法域横断調整を説明。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
+        "locator": "本文第1・第2段落（IOSCO PDF未取得）",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-24"
+      }
+    },
+    {
+      "id": "C32",
+      "statement": "FMA/OeNBはリスク比例の準備と2027年の調査予定を示した。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.fma.gv.at/en/fma-and-oenb-set-out-their-expectations-for-financial-undertakings-preparing-for-the-transition-to-post-quantum-cryptography/",
+        "locator": "本文、共同書簡・survey段落",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "C33",
+      "statement": "市場参加者と依存インフラの移行順序・互換性試験と代替経路を合意する。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "相互接続性があり単独では段取りを決められない。"
+    },
+    {
+      "id": "C34",
+      "statement": "NCO資料4は政府機関等の2035年目標を前提に、2026年度策定ロードマップで高優先度システムの早期期限設定など加速が必要とする。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.cyber.go.jp/pdf/council/cs/n08/08document4.pdf#page=2",
+        "locator": "PDF 2ページ目・今後の取組の方向性（公式検索取得本文、PDF本体は未取得）",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "C35",
+      "statement": "戦略本部第8回会合では優先度の高い情報システムの移行加速の必要性が報告された。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.cyber.go.jp/pdf/council/cs/n08/08cs_press.pdf#page=1",
+        "locator": "PDF 1ページ目・PQC移行加速部分（公式検索取得本文）",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-25"
+      }
+    },
+    {
+      "id": "C36",
+      "statement": "SAMA通知482021280は暗号資産の識別・分類手続を2026年末まで、全社リスク評価・対応計画を2027年第1四半期末までとする。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://rulebook.sama.gov.sa/en/enhancement-operational-resilience-address-quantum-computing-risks",
+        "locator": "公式英訳 First、Second（通知日とIn-Force表示）",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-08-27"
       }
     }
   ]

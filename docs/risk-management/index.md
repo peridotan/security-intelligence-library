@@ -17,24 +17,24 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
+    <p>米国政府・NISTの移行加速、各国の制度・ベンダー計画と日本企業への影響を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/aws-kms-ml-kem.md">AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>AWS KMSでの鍵確立とアプリ側の認証付き暗号の役割を分け、既存データの移行と鍵の世代管理を整理する。</p>
   </article>
   <article class="sil-card">
-    <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
-    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
-    <p>Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。</p>
-  </article>
-  <article class="sil-card">
     <a class="sil-card-title" href="../ai-security/ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>
-  </article>
-  <article class="sil-card">
-    <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
-    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
-    <p>米国政府・NISTの移行加速と英国・豪州の対応を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../cybersecurity/optimjack-third-party-script.md">OPTIMJACK ― 第三者JavaScriptを「本番コード」として管理する</a>

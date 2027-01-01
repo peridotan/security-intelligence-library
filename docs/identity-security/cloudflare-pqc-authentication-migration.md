@@ -1,11 +1,11 @@
 ---
 title: PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画
 date: 2026-12-07
-updated: 2026-12-15
-reviewed: 2026-12-15
+updated: 2027-01-01
+reviewed: 2027-01-01
 review_status: Current
 source_period: 2026-12
-description: Cloudflareの移行目標変更と鍵共有・認証の違いを分析する。
+description: Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。
 category: Identity Security
 collections:
 - identity-security
@@ -44,8 +44,8 @@ media_rights: none
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-12-07</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">December 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-12-15</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-12-15</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-01</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-01</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Identity Security</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">PQC / Crypto Agility / Identity Security</span></div>
@@ -65,6 +65,8 @@ Cloudflareは2026年12月3日、全面的なPQC移行の目標年を2029年か�
 Libraryの評価では、利用企業は通信経路ごとの対応状況と、IdP、PKI、署名検証側の対応を分けて管理すべきです。
 
 2027年初めには、証明書の有効期限より先にCAへの信頼が失われる場合があります。Cloudflare管理分と自社持ち込み分で再発行の担当と期限が異なります。[^domain]
+
+12月28日のOpenSSH 10.7は複合署名を拡充し、12月30日のCloudflare AccessはML-DSA-44によるアプリケーションJWT署名のBetaを提供しました。署名側の対応だけでなく検証側と既存運用の変更が必要です。[^ssh107][^cfjwt][^cfvalidate]
 
 </div>
 
@@ -107,6 +109,30 @@ Cloudflareは自前でアップロードした該当チェーンを**2月23日�
 
 **Libraryの評価**　国内の取引先向けAPIやSSOでは、証明書の残存期間が十分でも接続が止まり得ます。システム責任者はCDNとオリジンごとに発行元・管理者・実際の検証経路を台帳化し、通常更新で選ばれるチェーンを確認してください。中間CAを固定した取引先や組み込みブラウザーでも再発行後のログインを試験し、障害時には検証済みの代替チェーンへ切り替えられるようにします。
 
+### 12月28日：OpenSSH 10.7による署名の移行
+
+OpenSSH 10.7は、ML-DSA-87とECDSA P-384の複合署名および証明書（`ssh-mldsa87-p384` / `ssh-mldsa87-p384-cert`）を追加しました。既存のML-DSA-44とEd25519の複合方式と併せ、既定の公開鍵署名アルゴリズムの選好順でPQC複合方式を優先します。一方、新規鍵生成の既定値はEd25519からECDSA P-384へ変更されました。P-384単独はPQCではありません。ES384のFIDO/U2F鍵対応もPQC認証器の普及までの暫定策です。[^ssh107]
+
+リリースノートが参照するIETF草案は-01であり、12月23日の-04とは版を分けます。草案-04は両方の構成要素の署名検証を要求します。RFC確定や異なる版・実装間の相互運用性を示すものではありません。[^ssh107][^sshdraft]
+
+Libraryの評価：鍵共有、ホスト認証、ユーザー認証を別々に管理し、利用可能な方式の追加と既存鍵の移行・実際のネゴシエーションを混同しないことが重要です。クライアント、サーバー、CA、踏み台、鍵管理、ログ監視で相互運用性を試験します。
+
+### 12月30日：Cloudflare Access のML-DSA-44 JWT署名（Beta）
+
+Cloudflare Accessはオリジンに渡すアプリケーションJWTについてML-DSA-44署名をBetaとして提供しました。アプリケーション単位で選択し、既定はRS256のままです。Cloudflare TunnelのProtect with Accessで検証するcloudflaredはML-DSA-44に未対応なので、その構成ではRS256を維持します。このBetaは単一のML-DSA署名であり、SSHの複合署名やTLSのハイブリッド鍵共有とは別物です。[^cfjwt][^cfvalidate]
+
+IETF RFC 9964はJOSE/COSEのML-DSAを規定するStandards Track（Proposed Standard）です。規格が存在することと製品のBeta・一般提供・全検証ライブラリ対応は別です。ML-DSA-44の生署名は2,420バイトで、JWTエンコードやクレームを含む実際のサイズはさらに構成に依存します。[^rfc9964]
+
+| 確認対象 | 確認・試験内容 |
+|---|---|
+| 検証実装 | 独立したML-DSA-44対応ライブラリ、許容方式、issuer・audience・期限等の検証を確認 |
+| 公開鍵 | 新しいJWKS `/cdn-cgi/access/keys` でkidを照合。旧 `/cdn-cgi/access/certs` はRS256のみ |
+| 鍵管理・切り戻し | アカウントで一度作成したPQC鍵は削除不可。アプリ単位でRS256へ復帰可能だが、設定更新が全体置換である点に注意 |
+| サイズ・認可 | Cookie・HTTPヘッダー制限、グループ・OIDC/SAMLの任意クレーム欠落を試験。groups欠落を所属なしと判定しない。必要時はユーザー情報エンドポイントで補完 |
+| 運用判断 | 検証側の準備が整うまで既定のRS256を維持し、限定アプリから試験する |
+
+製品仕様は公式検証文書によります。試験項目はLibraryの評価であり、実環境での動作・性能測定済みとはみなしません。[^cfvalidate]
+
 ## 経営インパクト
 
 | 領域 | 確認する依存関係 |
@@ -133,6 +159,7 @@ Cloudflareは自前でアップロードした該当チェーンを**2月23日�
 3. クライアントやオリジンの対応状況を確認する。
 4. 非本番で性能、互換性、失効・更新、切り戻しを試験する。
 5. 発表されたマイルストーンの実績を追跡する。
+6. JWTのクレーム欠落、署名検証、切り戻し、SSH鍵・証明書更新を別々に検証する。
 
 </div>
 
@@ -144,10 +171,18 @@ Cloudflareは自前でアップロードした該当チェーンを**2月23日�
 
 ## 関連記事
 
+- [PQC移行の加速：米国政府・NISTの方針変更](../regulation/pqc-migration-acceleration-government.md)
+
 - [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](pqc-tls-certificate-ecosystem.md)
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](pqc-piv-dual-stack.md)
 
 ## 参考情報
+
+- [OpenSSH 10.7 release notes, 2026-12-28](https://www.openssh.org/releasenotes.html)（確認日 2027-01-01）
+- [IETF draft-ietf-sshm-composite-sigs-04, 2026-12-23](https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/)（確認日 2027-01-01）
+- [Cloudflare Access, Post-quantum JWT signing (beta), 2026-12-30](https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/)（確認日 2027-01-01）
+- [Cloudflare One, Validate JWTs — Post-quantum JWT signing](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)（確認日 2027-01-01）
+- [IETF RFC 9964 — ML-DSA for JOSE and COSE (Proposed Standard, May 2026)](https://datatracker.ietf.org/doc/rfc9964/)（確認日 2027-01-01）
 
 - [Cloudflare — Ahead of the deadline](https://blog.cloudflare.com/pq-your-domain/)
 - [Google Trust Services — Issuing CA Defaults](https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults)
@@ -170,3 +205,9 @@ Cloudflareは自前でアップロードした該当チェーンを**2月23日�
 [^edge]: [Microsoft Edge — Post-quantum certificate changes](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
 [^chrome]: [Chrome Root Program — P-256 CA keys](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o)
 [^apple]: [Apple Root Program Policy §1.7.1](https://github.com/apple/apple-root-program/blob/main/policy.md)
+
+[^ssh107]: [OpenSSH 10.7 release notes, 2026-12-28](https://www.openssh.org/releasenotes.html)
+[^sshdraft]: [IETF draft-ietf-sshm-composite-sigs-04, 2026-12-23](https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/)
+[^cfjwt]: [Cloudflare Access, Post-quantum JWT signing (beta), 2026-12-30](https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/)
+[^cfvalidate]: [Cloudflare One, Validate JWTs — Post-quantum JWT signing](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)
+[^rfc9964]: [IETF RFC 9964 — ML-DSA for JOSE and COSE (Proposed Standard, May 2026)](https://datatracker.ietf.org/doc/rfc9964/)

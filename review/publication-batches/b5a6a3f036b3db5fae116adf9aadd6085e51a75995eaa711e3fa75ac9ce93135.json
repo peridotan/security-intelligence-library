@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "base_commit": "c5e80882aae4945ba73e410cea8f8a55f60e7659",
+  "articles": [
+    {
+      "draft": "drafts/regulation/pqc-migration-acceleration-government-update.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "35c10f5df85d99b986588f0be9bcfa6ec957e6378262fcac900f2258e576d542",
+      "evidence_sha256": "c008188576ae1bf78bb3b12ad5738f73f8f704430baffced141cd1b093beb4f0",
+      "review_sha256": "f52e27e3921df414ed5340dc935e370b92a73ee53858ad118bf8239c14985729",
+      "original_sha256": "8784aa3135649e540a5946681e632901ffbfe703e7772e5c36a734f25868cb0a",
+      "original_evidence_sha256": "d73d13d8a6b4579ec8e571102865f223571b8f7ca16c2a353e0099eb3be1f6c1",
+      "target": "docs/regulation/pqc-migration-acceleration-government.md",
+      "editorial_review_record": "review/pilots/pqc-migration-acceleration-government-update-20270101.md",
+      "prepared_article_sha256": "b354e4188b3710ae7590d67670535d2351132aebcfe2f896a44d7f17f0b538f2",
+      "prepared_evidence_sha256": "ccef284dea08b3770a02f944235cb884944a8f576e414ea834b1b78c227d6a8e",
+      "final_article_sha256": "37361992b2e65d8996103dc388304d436ab14bb671565048ec8373a9f0340849"
+    },
+    {
+      "draft": "drafts/identity-security/cloudflare-pqc-authentication-migration-update.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "c661bbad3259a823fa4ba1a24808b54404d1d1901f6c835b6a7a0b1ca44f8fc2",
+      "evidence_sha256": "3747bac37a01866ed6024cac861aefecd4e0c81f1cb54f743daca20c302a1428",
+      "review_sha256": "45abdf5d3575370920d78134b355c73639f9dd5c5784a1fd2ffc79419c83b34b",
+      "original_sha256": "6ef3b7b0eef55f555e61520c59e9cb8486b039619449b254b920263e5397ef41",
+      "original_evidence_sha256": "8339f5f74af2aebad83c110b9c6eb0102ae60cbae370e00f391d631c11f66dc4",
+      "target": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+      "editorial_review_record": "review/pilots/cloudflare-pqc-authentication-migration-update-20270101.md",
+      "prepared_article_sha256": "00fcf2d198726d7c98949e69fa8dc298e2420c1f300fdc8c0f0273b916b2633f",
+      "prepared_evidence_sha256": "eec133817fe41b29ac7609415f89aca5d4a2714143d5edb0d99e6b2fe71f1101",
+      "final_article_sha256": "cca08e43e2312d05944390f00ec56210f54bda201687e2ba7e03418eafde1d74"
+    }
+  ],
+  "periodic_reviews": [
+    {
+      "draft": "drafts/monthly/2026-12.md",
+      "target": "docs/monthly/2026-12.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "91eb3003913d84b4253fcf523a9c4a1fecf9adeda89122adc70a5db94d75b0e9",
+      "prepared_article_sha256": "47782dc633f97f0054105873ef560d3f66866983beb994e1408c3d3579adcff2",
+      "final_article_sha256": "47782dc633f97f0054105873ef560d3f66866983beb994e1408c3d3579adcff2"
+    },
+    {
+      "draft": "drafts/quarterly/2026-q4.md",
+      "target": "docs/quarterly/2026-q4.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "6bc352ccfe347bb01ad92c52e79a85f51ac4a94a6a47dc3290afbe3de7e9fb50",
+      "prepared_article_sha256": "09df8c8289414b9579b433631afb96377f5b2d2748351dec824696dc8fa17961",
+      "final_article_sha256": "09df8c8289414b9579b433631afb96377f5b2d2748351dec824696dc8fa17961"
+    }
+  ],
+  "approval": {
+    "reviewer": "peridotan",
+    "date_jst": "2027-01-01",
+    "method": "Explicit owner acceptance and publication authorization in the conversation; does not independently establish claim-by-claim human source inspection.",
+    "candidate_archive_sha256": "b727a3a6c3be73c96162734ecac46de97dd0310216350235085390dba532ecb4",
+    "approved_packet_sha256": "9c5101b325335dcbf84e2f4226c5946dfae3884a393d73cfc50b93b0d2b1ebbf",
+    "quality_summary": "review/publication/20270101-monthly-quarterly-quality.md",
+    "preparation": "Manual publication preparation following ARTICLE_WORKFLOW.md, using pinned connector-verified main and exact approved hashes. Date-specific pilot files preserve previous records; monthly/quarterly lifecycle wording finalized without changing analysis."
+  }
+}

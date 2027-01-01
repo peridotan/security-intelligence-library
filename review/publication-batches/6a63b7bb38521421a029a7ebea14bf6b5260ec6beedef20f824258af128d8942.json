@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "base_commit": "7ab3527c2e12fb963995e0ed4684234a49edeb1f",
+  "articles": [
+    {
+      "draft": "drafts/cybersecurity/ai-assisted-intrusion-10-hours-update.md",
+      "target": "docs/cybersecurity/ai-assisted-intrusion-10-hours.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "17c555591f4aced8f02897d638f27bda65cf962977e4b1214bdc7f1ea04c08fe",
+      "evidence_sha256": "155758d6f060f78c23edd94cab75dfbec5bd610dd362fbfa3ccaabfe10e8ff49",
+      "review_sha256": "7e0956270c6cc42a3c29c3cdc3e711fae59aa6a62bbbf5c06bbcd0f6f19eebb5",
+      "original_sha256": "14eda99898e3931ad84b1f447c2c9eccc7bd3aa7166fe28b4e2bce6d8ef89094",
+      "original_evidence_sha256": "54788774197bde93cae45ede360d533e7db750d0028baaf425e28d700d0ed5e6",
+      "editorial_review_record": "review/pilots/ai-assisted-intrusion-10-hours-late-december-20270101.md",
+      "prepared_article_sha256": "36dc5ea982a68a0996646a0716740f90bf97a81593539a00e3b0cdb2cff52c1a",
+      "prepared_evidence_sha256": "156768edb45dc487d5fd173642eb2ef10c9228194f7b83fcbde7b4c8cefb6dc7"
+    },
+    {
+      "draft": "drafts/ai-security/frontier-ai-training-containment-aws-openai.md",
+      "target": "docs/ai-security/frontier-ai-training-containment-aws-openai.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "edaacc9f809d1fbd3678e973bce76b4b11fbc2433f8d54de885f18d0e64ad678",
+      "evidence_sha256": "6c768e42544d7e9703b1f1a2b534b1b639df504faa9623ff9734fff1f62f1405",
+      "review_sha256": "23e9fbf8855bc032f0431e750b310b97aeb3f8732606336514cef5f090e87411",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "editorial_review_record": "review/pilots/frontier-ai-training-containment-aws-openai-late-december-20270101.md",
+      "prepared_article_sha256": "801936dc9d527054ecb679906d423509d305211da7ecd57cbc02bd7ae1002226",
+      "prepared_evidence_sha256": "ee0f6633f57c29ff9a2272ee47f1b0144a52938ade6533bb551698a3b083b16a"
+    },
+    {
+      "draft": "drafts/identity-security/itsm-integration-credential-compromise.md",
+      "target": "docs/identity-security/itsm-integration-credential-compromise.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "e14bfd64d1a842a2c08edeb9187f9f739c891b5f055bafcd2cb03165c6891639",
+      "evidence_sha256": "0d1533680c3c34316b8440dfb5331b87e27aff44793a674fa8140ac9d471b5f6",
+      "review_sha256": "de53a339f847dcf0fb1eaea5532645de4669e3048d7fc21d071e71e975264810",
+      "original_sha256": null,
+      "original_evidence_sha256": null,
+      "editorial_review_record": "review/pilots/itsm-integration-credential-compromise-late-december-20270101.md",
+      "prepared_article_sha256": "b9eb68a3353553354d46cb5f1bf5aec893949af715d655a899d8a15f37ebc929",
+      "prepared_evidence_sha256": "25d1c31a9d26143e01b9a79468157dbcb6ebd0064237ce6981cfe7fd57acfb5b"
+    },
+    {
+      "draft": "drafts/cybersecurity/nist-manufacturing-response-recovery-sp1800-41-update.md",
+      "target": "docs/cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "e1f57d4ffacc87e265e05555d9225cd07f2f4cb16c43fb58eb0eb02334df862d",
+      "evidence_sha256": "c91de7859fb758e34379948a7e030ee107dfa0f256a6312ffa43c62ed825dff5",
+      "review_sha256": "d89dab8ee6b979ea77f9a8a32e3197ba3ac8246ba72b6166b98ab3cad4aaf896",
+      "original_sha256": "f8d91758bef6b7c3de587da731ab603360d1a8ce75d8758b5aa4ba905ddcadf7",
+      "original_evidence_sha256": null,
+      "editorial_review_record": "review/pilots/nist-manufacturing-response-recovery-sp1800-41-late-december-20270101.md",
+      "prepared_article_sha256": "37ba16e44a7327cb40796737b13d6a0c7ef4d51116adeac4f98bfbfb03eb301c",
+      "prepared_evidence_sha256": "f4bb4b746620e1d4d3bee5666d01f3e63463acfeea1d02b8070cc74661e69170"
+    },
+    {
+      "draft": "drafts/identity-security/shinyhunters-saas-data-theft-update.md",
+      "target": "docs/identity-security/shinyhunters-saas-data-theft.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "publication_date": "2027-01-01",
+      "article_sha256": "fa4763fdfb5cef1fa04ebba6ea46c6a3edb2a5461405a78adf6b07080d847dbc",
+      "evidence_sha256": "6b8e17fdeb35b62ac0ab5ff6391d1d7ee67e4c7c8331365872c2bf12a1876925",
+      "review_sha256": "5a1fe7208e04e9968922c82c9e664d7a988d60488beca2774b3da9c05609b83a",
+      "original_sha256": "73e866399f6a1041dbdb71aec5b5651d4518501f4e366431e4ed3ee6436eca6b",
+      "original_evidence_sha256": null,
+      "editorial_review_record": "review/pilots/shinyhunters-saas-data-theft-late-december-20270101.md",
+      "prepared_article_sha256": "fa5e739b164388930a0c1deddd87d349b704ae3ed7647bad5cc1e2fbd348eab2",
+      "prepared_evidence_sha256": "c0f8118159d49f93e006c32575884542cb5ac1b47faf35deec233159e9c284d5"
+    }
+  ],
+  "periodic_reviews": [
+    {
+      "target": "docs/monthly/2026-12.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "article_sha256": "0450f0316a0cea0f6c02144974d58f643491a5f0e2c461644627dab51eac7512",
+      "prepared_article_sha256": "27196321a04a86c8218e05365894eacaa767b2f530f7846daec7823c4b57a61e",
+      "original_sha256": "47782dc633f97f0054105873ef560d3f66866983beb994e1408c3d3579adcff2"
+    },
+    {
+      "target": "docs/quarterly/2026-q4.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-01",
+      "article_sha256": "43746943c1defed78fa142a7dada4c97ff0a9d898f95387ce4e459cf9a742335",
+      "prepared_article_sha256": "6aa2ce726fb5e86558934a9cd5231128f53be2b00c92eebae700ffe65015f69e",
+      "original_sha256": "09df8c8289414b9579b433631afb96377f5b2d2748351dec824696dc8fa17961"
+    }
+  ],
+  "approval": {
+    "reviewer": "peridotan",
+    "date_jst": "2027-01-01",
+    "method": "Explicit owner approval and authorization to publish the previously delivered supplemental review candidate. No independent verification of personal claim-by-claim human inspection.",
+    "candidate_archive_sha256": "925b86efb42f476d1e5198a84289c5a01df6ee6771441a765a8349ef6e4ab15f",
+    "approved_packet_sha256": "0180b831bc9e1f0494742ef11152196991bbf78e36f4f51b21e2de1e72f3b4a4",
+    "quality_summary": "review/publication/20270101-late-december-quality.md",
+    "coverage_gate": "New editorial policy section 8; no CI threshold or source configuration changes."
+  }
+}

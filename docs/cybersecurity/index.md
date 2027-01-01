@@ -195,9 +195,9 @@ hide:
     <p>2026年5月22日に金融庁・日本銀行等が金融機関へ要請したFrontier AIによる脅威変化への短期対応を、脆弱性管理・Vendor・BCP・経営判断の観点から整理する。</p>
   </article>
   <article class="sil-card">
-    <a class="sil-card-title" href="nist-manufacturing-response-recovery-sp1800-41.md">NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する</a>
+    <a class="sil-card-title" href="nist-manufacturing-response-recovery-sp1800-41.md">NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する</a>
     <div class="sil-card-meta">May 2026 · Near-term · Confirmed · Business Continuity / OT / Safety</div>
-    <p>NIST NCCoEが2026年5月21日に公開した製造業向けResponse / Recovery Guide SP 1800-41 Draftを基に、ICS/OTでの復旧設計とOperational Resilienceを整理する。</p>
+    <p>NIST NCCoEが12月29日に公表したSP 1800-41正式版を踏まえ、製造業ICS/OTの安全な対応・復旧設計を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/ai-enabled-device-code-phishing.md">AI-enabled Device Code Phishing ― Passwordを盗まずTokenを取る攻撃がScaleする</a>
@@ -275,6 +275,11 @@ hide:
     <p>NISTが2026年2月12日に公開したSP 1800-39 Draftを基に、Unstructured DataのDiscovery / ClassificationがZero Trust、Quantum-safe Cryptography…</p>
   </article>
   <article class="sil-card">
+    <a class="sil-card-title" href="../identity-security/shinyhunters-saas-data-theft.md">ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む</a>
+    <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / SaaS Security</div>
+    <p>Mandiant / GTIGが2026年1月30日に公開したShinyHunters-branded SaaS Data Theftを基に、Vishing、SSO Credential、MFA Device Enrollment、SaaS…</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/complex-routing-domain-spoofing.md">Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す</a>
     <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / Email Security</div>
     <p>Microsoft Threat Intelligenceが2026年1月6日に公開したComplex RoutingとSpoof Protection Misconfigurationの悪用を基に、DMARC、SPF、Third-party…</p>
@@ -283,11 +288,6 @@ hide:
     <a class="sil-card-title" href="../ai-security/langgrinch-ai-application-supply-chain.md">LangGrinch ― AI Application Supply ChainはPromptだけでなくFrameworkも攻撃面になる</a>
     <div class="sil-card-meta">January 2026 · Immediate · Confirmed · Software Security / AI Security</div>
     <p>Microsoftが2026年1月30日に公開したLangChain Core CVE-2025-68664のCase Studyを基に、AI Framework、Serialization Injection、Secret Exposure…</p>
-  </article>
-  <article class="sil-card">
-    <a class="sil-card-title" href="../identity-security/shinyhunters-saas-data-theft.md">ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む</a>
-    <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / SaaS Security</div>
-    <p>Mandiant / GTIGが2026年1月30日に公開したShinyHunters-branded SaaS Data Theftを基に、Vishing、SSO Credential、MFA Device Enrollment、SaaS…</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../ai-security/microsoft-agent-runtime-defense.md">AI Agent Runtime Defense ― Tool Invocationを「Code Execution」と同じHigh-risk Eventとして守る</a>

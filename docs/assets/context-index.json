@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1",
-  "articles_scanned": 106,
-  "articles_with_context": 16,
-  "articles_with_cves": 3,
+  "articles_scanned": 108,
+  "articles_with_context": 17,
+  "articles_with_cves": 4,
   "articles_with_actors": 1,
   "articles_with_techniques": 13,
-  "unique_cve_count": 3,
+  "unique_cve_count": 4,
   "unique_actor_count": 1,
   "unique_technique_count": 23,
   "articles": {
@@ -56,6 +56,23 @@
         "T1546.018"
       ],
       "technique_count": 2,
+      "detection": {
+        "cves": "auto",
+        "actors": "auto",
+        "techniques": "mitre_attack"
+      }
+    },
+    "cybersecurity/ai-assisted-intrusion-10-hours/": {
+      "title": "AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ",
+      "source": "docs/cybersecurity/ai-assisted-intrusion-10-hours.md",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "cve_count": 1,
+      "actors": [],
+      "actor_count": 0,
+      "techniques": [],
+      "technique_count": 0,
       "detection": {
         "cves": "auto",
         "actors": "auto",

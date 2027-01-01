@@ -1,12 +1,11 @@
 ---
-title: NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する
+title: NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する
 date: 2026-08-26
-updated: 2026-08-26
-reviewed: 2026-08-26
+updated: 2027-01-01
+reviewed: 2027-01-01
 review_status: Current
 source_period: 2026-05
-description: NIST NCCoEが2026年5月21日に公開した製造業向けResponse / Recovery Guide SP 1800-41 Draftを基に、ICS/OTでの復旧設計とOperational
-  Resilienceを整理する。
+description: NIST NCCoEが12月29日に公表したSP 1800-41正式版を踏まえ、製造業ICS/OTの安全な対応・復旧設計を整理する。
 category: Cybersecurity / OT
 collections:
 - cybersecurity
@@ -38,13 +37,13 @@ pptx: ''
 media_rights: none
 ---
 
-# NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する
+# NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する
 
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-08-26</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">May 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-08-26</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-08-26</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-01</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-01</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Cybersecurity / OT</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">OT / Critical Infrastructure / Ransomware &amp; Resilience</span></div>
@@ -79,6 +78,16 @@ OT / ICSではSystem停止がProduction、Safety、Quality、Supply Chainへ直�
 - Restoration順序とDependencyの把握
 - Recovery時のSafety Validation
 - Vendor / Integratorを含むResponse Exercise
+
+## 2026年12月29日更新：SP 1800-41の正式版
+
+NIST NCCoEは12月29日にSP 1800-41の正式版を公開した。公式Publicationページは5月21日のDraftをsupersedeすることを記載している。公表資料は11の産業協力者と模擬製造環境を使い、対応・復旧の3つのシナリオや参照アーキテクチャを示すとしている。[^finalnist]
+
+実践ガイドであり、あらゆる工場で同じ対策がそのまま有効という評価ではない。現場の安全性、復旧順序、操業の制約に合わせ、既存の復旧計画と照合する。
+
+正式版PDFへの直接取得は失敗したため、公式抄録と公表文で確認できた変更（正式版化と検証の範囲）に限定する。DraftとFinal本文の変更点を全件比較したとはしない。既存節はDraftに基づく従来分析として残す。
+
+[^finalnist]: [NIST SP 1800-41 Final](https://csrc.nist.gov/pubs/sp/1800/41/final)、[NCCoE公表文 12/29](https://csrc.nist.gov/News/2026/nccoe-published-the-final-version-of-sp-1800-41)
 
 ## 経営インパクト
 

@@ -12,7 +12,7 @@ hide:
 <div class="sil-cards sil-monthly-grid">
   <article class="sil-card">
     <a class="sil-card-title" href="2026-12.md">December 2026 Intelligence</a>
-    <div class="sil-card-meta">4 Core Themes · <span class="sil-month-reviewed">Finalized 2027-01-01</span></div>
+    <div class="sil-card-meta">6 Core Themes · <span class="sil-month-reviewed">Finalized 2027-01-01</span></div>
     <p>AI支援侵入、非人間ID、PQC移行の期限と実装、AI基盤の保証、金融・サプライチェーンの相互依存。</p>
     <a class="sil-card-more" href="2026-12.md">月次サマリーを見る →</a>
   </article>

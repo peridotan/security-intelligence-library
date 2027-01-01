@@ -17,6 +17,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="../identity-security/itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
+    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。</p>
@@ -25,6 +30,11 @@ hide:
     <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>米国政府・NISTの移行加速、各国の制度・ベンダー計画と日本企業への影響を整理する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../ai-security/frontier-ai-training-containment-aws-openai.md">フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · AI Governance / Operational Security</div>
+    <p>AI訓練環境の隔離、第三者サービス、停止権限と継続検証を共同試験から分析する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/aws-kms-ml-kem.md">AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理</a>
@@ -197,14 +207,14 @@ hide:
     <p>2026年5月22日に金融庁・日本銀行等が金融機関へ要請したFrontier AIによる脅威変化への短期対応を、脆弱性管理・Vendor・BCP・経営判断の観点から整理する。</p>
   </article>
   <article class="sil-card">
+    <a class="sil-card-title" href="../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md">NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する</a>
+    <div class="sil-card-meta">May 2026 · Near-term · Confirmed · Business Continuity / OT / Safety</div>
+    <p>NIST NCCoEが12月29日に公表したSP 1800-41正式版を踏まえ、製造業ICS/OTの安全な対応・復旧設計を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="../ai-security/nist-ai-agent-security-rfi-analysis.md">NIST AI Agent Security分析 ― 従来のCybersecurity原則だけでは足りない理由</a>
     <div class="sil-card-meta">May 2026 · Near-term · Confirmed · AI Governance / Operational Security</div>
     <p>NIST/CAISIが2026年5月18日に公表したAI Agent Security RFI回答分析を基に、Agent固有の脅威と政府・企業に必要な対応を整理する。</p>
-  </article>
-  <article class="sil-card">
-    <a class="sil-card-title" href="../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md">NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する</a>
-    <div class="sil-card-meta">May 2026 · Near-term · Confirmed · Business Continuity / OT / Safety</div>
-    <p>NIST NCCoEが2026年5月21日に公開した製造業向けResponse / Recovery Guide SP 1800-41 Draftを基に、ICS/OTでの復旧設計とOperational Resilienceを整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../regulation/singapore-agentic-ai-governance-v15.md">Singapore Agentic AI Governance v1.5 ― 「自律性をRisk Tierで制限する」実装例</a>

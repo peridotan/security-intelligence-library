@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/ai-security/frontier-ai-training-containment-aws-openai.md",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "peridotan",
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly authorized formal publication of the five review candidates and December/Q4 revisions in the conversation. Records the human decision, not independent attestation of personal claim-by-claim primary-source inspection. Verification limitations preserved.",
+    "pre_approval_notes": "新規：訓練インフラの共同保証を主題にした記事は現行106記事に見当たらない。一般Agent安全設計・データセンター規格とは棲み分け。AWS当事者の本文を確認、OpenAIによる独立検証や全条件での有効性は断定しない。 旧Evidenceがある場合は旧主張を保持。承認なし。"
+  },
+  "claims": [
+    {
+      "statement": "AWSは12月17日にOpenAIとの訓練環境の共同試験を公表した。",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+        "locator": "冒頭・The exercise",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-17"
+      },
+      "id": "C01",
+      "section": "## 何が起きているのか"
+    },
+    {
+      "statement": "約2週間半の試験と独立停止手段を報告。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+        "locator": "The exercise / Guardrails",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-17"
+      },
+      "id": "C02",
+      "section": "## 何が起きているのか"
+    },
+    {
+      "statement": "第三者サービスの間接経路の問題と協調開示を報告。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+        "locator": "Lessons learned / What comes next",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-17"
+      },
+      "id": "C03",
+      "section": "## 何が起きているのか"
+    },
+    {
+      "statement": "改善された封じ込め制御の有効性は評価条件内で検証されたという当事者報告。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+        "locator": "What comes next",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-17"
+      },
+      "id": "C04",
+      "section": "## 何が起きているのか"
+    },
+    {
+      "statement": "依存先を含む共同保証と停止・再開責任を設計すべき。",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "単一境界の検証では接続先や基盤提供者の依存リスクを扱えないため。",
+      "id": "C05",
+      "section": "## 何が起きているのか"
+    }
+  ]
+}

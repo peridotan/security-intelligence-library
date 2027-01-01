@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/cybersecurity/ai-assisted-intrusion-10-hours.md",
+  "review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "importance": "material",
+      "statement": "Unit 42は人手約2週間相当、10時間未満、50超の技法を報告。AI利用には攻撃者の申告を含み、ランサムウェアという表現を訂正。",
+      "section": "## Executive Summary",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/",
+        "locator": "冒頭・Updates Sept. 3/4",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C02",
+      "importance": "material",
+      "statement": "リポジトリ、認証情報、CI/CD、クラウドAIに活動が及んだ。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/",
+        "locator": "侵害経緯・CI/CD、cloud AIの記述",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C03",
+      "importance": "material",
+      "statement": "民間組織と基盤を追跡。ARTEX確認例と中継推定例がある。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
+        "locator": "Response Efforts / Figures 5–6",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C04",
+      "importance": "material",
+      "statement": "2～3日で活動停止する例と1～2日の認知、当局報告の時間差。標的候補へ連絡。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
+        "locator": "Insights from Tracking and Analyzing Attack Infrastructure / 結語",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C05",
+      "importance": "material",
+      "statement": "MicrosoftはASP.NETの多数の攻撃にARTEXを観測。鍵流出時は修正後も再侵入の懸念。",
+      "section": "## 何が起きているのか",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+        "locator": "冒頭・ASP.NET and IIS",
+        "accessed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "C06",
+      "importance": "material",
+      "statement": "初報から保全と共有を並行する。",
+      "rationale": "基盤の短命化で事後の照合が難しくなるため。",
+      "section": "## 何が起きているのか",
+      "classification": "library_assessment",
+      "verification": "not_applicable"
+    }
+  ]
+}

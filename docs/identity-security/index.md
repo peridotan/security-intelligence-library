@@ -15,6 +15,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
+    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。</p>
@@ -165,14 +170,14 @@ hide:
     <p>OpenAIが2026年2月5日に発表したTrusted Access for Cyberを基に、Frontier Cyber CapabilityのAccess Control、Identity Verification、Enterpris…</p>
   </article>
   <article class="sil-card">
-    <a class="sil-card-title" href="complex-routing-domain-spoofing.md">Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す</a>
-    <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / Email Security</div>
-    <p>Microsoft Threat Intelligenceが2026年1月6日に公開したComplex RoutingとSpoof Protection Misconfigurationの悪用を基に、DMARC、SPF、Third-party…</p>
-  </article>
-  <article class="sil-card">
     <a class="sil-card-title" href="shinyhunters-saas-data-theft.md">ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む</a>
     <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / SaaS Security</div>
     <p>Mandiant / GTIGが2026年1月30日に公開したShinyHunters-branded SaaS Data Theftを基に、Vishing、SSO Credential、MFA Device Enrollment、SaaS…</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="complex-routing-domain-spoofing.md">Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す</a>
+    <div class="sil-card-meta">January 2026 · Immediate · Observed · Identity / Email Security</div>
+    <p>Microsoft Threat Intelligenceが2026年1月6日に公開したComplex RoutingとSpoof Protection Misconfigurationの悪用を基に、DMARC、SPF、Third-party…</p>
   </article>
 </div>
 <!-- AUTO:CATEGORY_ARTICLES:END -->

@@ -14,7 +14,7 @@ hide:
 <div class="sil-topic-directory">
 <a class="sil-topic" href="#nist">NIST <span class="sil-topic-count">20</span></a>
 <a class="sil-topic" href="#microsoft">Microsoft <span class="sil-topic-count">12</span></a>
-<a class="sil-topic" href="#supply-chain">Supply Chain <span class="sil-topic-count">9</span></a>
+<a class="sil-topic" href="#supply-chain">Supply Chain <span class="sil-topic-count">10</span></a>
 <a class="sil-topic" href="#ai-agent">AI Agent <span class="sil-topic-count">8</span></a>
 <a class="sil-topic" href="#frontier-ai">Frontier AI <span class="sil-topic-count">7</span></a>
 <a class="sil-topic" href="#openai">OpenAI <span class="sil-topic-count">7</span></a>
@@ -36,7 +36,9 @@ hide:
 <a class="sil-topic" href="#identity-security">Identity Security <span class="sil-topic-count">4</span></a>
 <a class="sil-topic" href="#ml-kem">ML-KEM <span class="sil-topic-count">4</span></a>
 <a class="sil-topic" href="#nco">NCO <span class="sil-topic-count">4</span></a>
+<a class="sil-topic" href="#sandbox">Sandbox <span class="sil-topic-count">4</span></a>
 <a class="sil-topic" href="#social-engineering">Social Engineering <span class="sil-topic-count">4</span></a>
+<a class="sil-topic" href="#third-party-risk">Third-party Risk <span class="sil-topic-count">4</span></a>
 <a class="sil-topic" href="#agent-security">Agent Security <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#aitm">AiTM <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#anthropic">Anthropic <span class="sil-topic-count">3</span></a>
@@ -49,9 +51,7 @@ hide:
 <a class="sil-topic" href="#phishing">Phishing <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#product-security">Product Security <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#prompt-injection">Prompt Injection <span class="sil-topic-count">3</span></a>
-<a class="sil-topic" href="#sandbox">Sandbox <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#software-supply-chain">Software Supply Chain <span class="sil-topic-count">3</span></a>
-<a class="sil-topic" href="#third-party-risk">Third-party Risk <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#tls">TLS <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#tycoon2fa">Tycoon2FA <span class="sil-topic-count">3</span></a>
 <a class="sil-topic" href="#account-recovery">Account Recovery <span class="sil-topic-count">2</span></a>
@@ -90,6 +90,7 @@ hide:
 <a class="sil-topic" href="#mcp">MCP <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#mfa-enrollment">MFA Enrollment <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ml-dsa">ML-DSA <span class="sil-topic-count">2</span></a>
+<a class="sil-topic" href="#nhi">NHI <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#nict">NICT <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#npm">npm <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#operational-resilience">Operational Resilience <span class="sil-topic-count">2</span></a>
@@ -126,8 +127,8 @@ hide:
 - [NIST PIVのPQC対応 ― Identity Credentialも「Crypto Agility」が必要になる](../identity-security/pqc-piv-dual-stack.md) — June 2026 · Strategic
 - [NIST SP 800-18r2 ― Security・Privacy・C-SCRMを別々の計画書にしない](../risk-management/nist-sp800-18r2-integrated-system-plans.md) — June 2026 · Strategic
 - [NISTが示す「AI Securityは一度設定して終わりではない」理由](../ai-security/continuous-ai-security-nist-proof.md) — June 2026 · Strategic
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 - [NIST AI Agent Security分析 ― 従来のCybersecurity原則だけでは足りない理由](../ai-security/nist-ai-agent-security-rfi-analysis.md) — May 2026 · Near-term
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 - [NIST IR 8259r1 ― IoT Securityは「出荷前」ではなくEnd-of-LifeまでのProduct責任](../risk-management/nist-iot-product-lifecycle-ir8259r1.md) — April 2026 · Near-term
 - [NIST SP 800-133r3 Draft ― PQC移行はAlgorithmだけでなくKey Generation / HSMまで変える](../identity-security/nist-key-generation-pqc-sp800-133r3.md) — April 2026 · Strategic
 - [NIST SP 1308 ― Cyber Risk・ERM・Workforceを一つの経営判断へつなぐ](../risk-management/nist-csf2-erm-workforce-sp1308.md) — March 2026 · Near-term
@@ -155,6 +156,7 @@ hide:
 
 ## Supply Chain {#supply-chain}
 
+- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term
 - [LiteLLM 1.107.0 Supply Chain Compromise ― Python起動だけでCredential Theftが走る](../ai-security/litellm-1-107-0-supply-chain-compromise.md) — October 2026 · Immediate
 - [Cyber Dependencies Weaken Digital Resilience ― ENISA Threat Landscape 2026](../cybersecurity/enisa-threat-landscape-2026-dependencies.md) — September 2026 · Strategic
 - [重要インフラのサイバーセキュリティが「統一基準」へ ― 日本企業が確認すべきこと](../regulation/japan-critical-infrastructure-unified-standard.md) — August 2026 · Near-term
@@ -341,12 +343,26 @@ hide:
 - [SCS評価制度「制度構築方針」― Supplier Securityを取引条件として共通言語化する](../regulation/japan-scs-policy-march-2026.md) — March 2026 · Near-term
 - [サイバーインフラ事業者ガイドライン ― Software Securityを「Vendor責任＋Customer責任」で設計する](../regulation/japan-cyber-infrastructure-provider-guideline.md) — March 2026 · Near-term
 
+## Sandbox {#sandbox}
+
+- [フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ](../ai-security/frontier-ai-training-containment-aws-openai.md) — December 2026 · Near-term
+- [Agentic AIの安全設計 ― Sandbox・Identity・監視・Kill Switch](../ai-security/agentic-ai-security-controls.md) — August 2026 · Near-term
+- [OpenAI / Hugging Face評価インシデント ― AI Cyber評価環境をどう隔離するか](../ai-security/openai-huggingface-evaluation-incident.md) — July 2026 · Immediate
+- [Coding Agentをどう守るか ― OpenAIのCodex運用から見るAgent Runtime Security](../ai-security/openai-running-codex-safely.md) — May 2026 · Near-term
+
 ## Social Engineering {#social-engineering}
 
 - [Passkey-themed Social Engineering ― 強い認証の「周辺」がCloud侵害へつながる](../identity-security/passkey-social-engineering-cloud-compromise.md) — September 2026 · Immediate
 - [IT Support Impersonation ― Teamsの「信頼」がRemote SessionからDomain侵入へつながる](../identity-security/teams-it-support-remote-session-intrusion.md) — September 2026 · Immediate
 - [Passkey時代の次の攻撃面 ― 登録・回復フローを狙うSocial Engineering](../identity-security/passkey-enrollment-recovery-attacks.md) — July 2026 · Immediate
 - [Teams Vishing ― 「IT Supportを信じる」ことがInitial Accessになる](../identity-security/teams-vishing-quick-assist.md) — March 2026 · Immediate
+
+## Third-party Risk {#third-party-risk}
+
+- [フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ](../ai-security/frontier-ai-training-containment-aws-openai.md) — December 2026 · Near-term
+- [Incident Trend Brief 2026年10月前半 ― APIリスク・委託先波及・クラウド復旧](../cybersecurity/incident-trend-brief-2026-10-h1.md) — October 2026 · Near-term
+- [Cyber Dependencies Weaken Digital Resilience ― ENISA Threat Landscape 2026](../cybersecurity/enisa-threat-landscape-2026-dependencies.md) — September 2026 · Strategic
+- [NIST SP 1326 ― Supply Chain Securityを「契約後の監査」から「契約前のDue Diligence」へ](../risk-management/c-scrm-due-diligence-sp1326.md) — July 2026 · Near-term
 
 ## Agent Security {#agent-security}
 
@@ -420,23 +436,11 @@ hide:
 - [AI Agent Link Safety ― URLそのものがData Exfiltration Channelになる](../ai-security/openai-agent-link-data-exfiltration.md) — January 2026 · Near-term
 - [AI Agent Runtime Defense ― Tool Invocationを「Code Execution」と同じHigh-risk Eventとして守る](../ai-security/microsoft-agent-runtime-defense.md) — January 2026 · Near-term
 
-## Sandbox {#sandbox}
-
-- [Agentic AIの安全設計 ― Sandbox・Identity・監視・Kill Switch](../ai-security/agentic-ai-security-controls.md) — August 2026 · Near-term
-- [OpenAI / Hugging Face評価インシデント ― AI Cyber評価環境をどう隔離するか](../ai-security/openai-huggingface-evaluation-incident.md) — July 2026 · Immediate
-- [Coding Agentをどう守るか ― OpenAIのCodex運用から見るAgent Runtime Security](../ai-security/openai-running-codex-safely.md) — May 2026 · Near-term
-
 ## Software Supply Chain {#software-supply-chain}
 
 - [Mastra npm Supply Chain Compromise ― AI Frameworkも「開発者のTrust」を狙われる](../cybersecurity/mastra-npm-ai-supply-chain.md) — June 2026 · Immediate
 - [サイバーインフラ事業者ガイドライン ― Software Securityを「Vendor責任＋Customer責任」で設計する](../regulation/japan-cyber-infrastructure-provider-guideline.md) — March 2026 · Near-term
 - [LangGrinch ― AI Application Supply ChainはPromptだけでなくFrameworkも攻撃面になる](../ai-security/langgrinch-ai-application-supply-chain.md) — January 2026 · Immediate
-
-## Third-party Risk {#third-party-risk}
-
-- [Incident Trend Brief 2026年10月前半 ― APIリスク・委託先波及・クラウド復旧](../cybersecurity/incident-trend-brief-2026-10-h1.md) — October 2026 · Near-term
-- [Cyber Dependencies Weaken Digital Resilience ― ENISA Threat Landscape 2026](../cybersecurity/enisa-threat-landscape-2026-dependencies.md) — September 2026 · Strategic
-- [NIST SP 1326 ― Supply Chain Securityを「契約後の監査」から「契約前のDue Diligence」へ](../risk-management/c-scrm-due-diligence-sp1326.md) — July 2026 · Near-term
 
 ## TLS {#tls}
 
@@ -563,7 +567,7 @@ hide:
 ## ICS {#ics}
 
 - [AI生成スクリプトがPLC標的活動に登場 ― OT/ICSセキュリティの転換点](../cybersecurity/ai-generated-plc-attacks.md) — August 2026 · Immediate
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 
 ## ICT Supply Chain {#ict-supply-chain}
 
@@ -583,7 +587,7 @@ hide:
 ## Incident Response {#incident-response}
 
 - [インシデント調査報告書チェックリスト ― 「不明」を経営判断へつなぐ](../risk-management/incident-report-checklist.md) — November 2026 · Near-term
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 
 ## IPA {#ipa}
 
@@ -613,7 +617,7 @@ hide:
 ## Manufacturing {#manufacturing}
 
 - [NIST SP 1339 ― OT Backupは「取得」ではなくChange ManagementとRecovery Exerciseで守る](../cybersecurity/nist-ot-backup-sp1339.md) — June 2026 · Near-term
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 
 ## MCP {#mcp}
 
@@ -630,6 +634,11 @@ hide:
 - [AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか](../ai-security/ai-accelerated-cryptanalysis-pqc.md) — December 2026 · Near-term
 - [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term
 
+## NHI {#nhi}
+
+- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term
+- [AI Agent Identity / NHI ― AI Agentを「操作主体」として統制する](../identity-security/ai-agent-identity-nhi.md) — August 2026 · Near-term
+
 ## NICT {#nict}
 
 - [Incident Trend Brief 2026年10月前半 ― APIリスク・委託先波及・クラウド復旧](../cybersecurity/incident-trend-brief-2026-10-h1.md) — October 2026 · Near-term
@@ -643,7 +652,7 @@ hide:
 ## Operational Resilience {#operational-resilience}
 
 - [DNSルートKSK-2024ロールオーバー ― 2026年10月11日までに検証リゾルバーを確認する](../cybersecurity/dns-root-ksk-2024-rollover.md) — October 2026 · Immediate
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 
 ## Palo Alto Networks {#palo-alto-networks}
 
@@ -673,7 +682,7 @@ hide:
 ## Recovery {#recovery}
 
 - [NIST SP 1339 ― OT Backupは「取得」ではなくChange ManagementとRecovery Exerciseで守る](../cybersecurity/nist-ot-backup-sp1339.md) — June 2026 · Near-term
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term
 
 ## Regulation {#regulation}
 
@@ -768,6 +777,7 @@ hide:
 <a class="sil-topic" href="../ai-security/nist-deployed-ai-monitoring.md">AI Risk <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/openai-huggingface-evaluation-incident.md">AI Safety <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/gtig-ai-threat-tracker-february.md">AI Threat Tracker <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../ai-security/frontier-ai-training-containment-aws-openai.md">AI Training <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/ai-assisted-intrusion-10-hours.md">AI-assisted Intrusion <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/gtig-ai-threat-tracker-february.md">AI-enabled Malware <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/enisa-threat-landscape-2026-dependencies.md">AI-Enabled Threats <span class="sil-topic-count">1</span></a>
@@ -807,6 +817,7 @@ hide:
 <a class="sil-topic" href="../cybersecurity/ai-assisted-intrusion-10-hours.md">Cloud AI <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/passkey-social-engineering-cloud-compromise.md">Cloud Identity <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/incident-trend-brief-2026-10-h1.md">Cloud Resilience <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../ai-security/frontier-ai-training-containment-aws-openai.md">Cloud Security <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/cloudflare-pqc-authentication-migration.md">Cloudflare <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/pqc-migration-acceleration-government.md">CNSA 2.0 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/openai-axios-signing-supply-chain.md">Code Signing <span class="sil-topic-count">1</span></a>
@@ -868,6 +879,7 @@ hide:
 <a class="sil-topic" href="../risk-management/nist-iot-product-lifecycle-ir8259r1.md">End-of-Life <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/enterprise-frontier-safeguards-zdr.md">Enterprise Frontier Safeguards <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/nist-csf2-erm-workforce-sp1308.md">Enterprise Risk Management <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/itsm-integration-credential-compromise.md">Entra ID <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/f5-confluence-edge-to-identity.md">EOL <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/exploitation-window-48-hours.md">EPSS <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/eu-cra-reporting-obligations-live.md">EU <span class="sil-topic-count">1</span></a>
@@ -924,6 +936,7 @@ hide:
 <a class="sil-topic" href="../risk-management/nist-iot-product-lifecycle-ir8259r1.md">IR 8259r1 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-it-product-procurement-security-v21.md">IT Procurement <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/teams-it-support-remote-session-intrusion.md">IT Support Impersonation <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/itsm-integration-credential-compromise.md">ITSM <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-critical-infrastructure-unified-standard.md">Japan <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../cybersecurity/ai-as-tradecraft-march-2026.md">Jasper Sleet <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-it-product-procurement-security-v21.md">JISEC <span class="sil-topic-count">1</span></a>
@@ -965,7 +978,6 @@ hide:
 <a class="sil-topic" href="../regulation/eu-ict-supply-chain-security-toolbox.md">Multi-vendor <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/nist-agent-identity-standards-february.md">NCCoE <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/openai-running-codex-safely.md">Network Egress <span class="sil-topic-count">1</span></a>
-<a class="sil-topic" href="../identity-security/ai-agent-identity-nhi.md">NHI <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/nist-csf2-erm-workforce-sp1308.md">NICE Framework <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/eu-cybersecurity-package-january-2026.md">NIS2 <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/eu-ict-supply-chain-security-toolbox.md">NIS2 Cooperation Group <span class="sil-topic-count">1</span></a>
@@ -1032,6 +1044,7 @@ hide:
 <a class="sil-topic" href="../risk-management/nist-sp800-18r2-integrated-system-plans.md">Security Planning <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../regulation/japan-it-product-procurement-security-v21.md">Security Requirements <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../ai-security/langgrinch-ai-application-supply-chain.md">Serialization Injection <span class="sil-topic-count">1</span></a>
+<a class="sil-topic" href="../identity-security/itsm-integration-credential-compromise.md">Service Principal <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/tycoon2fa-aitm-phaas.md">Session Cookie <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../identity-security/openai-advanced-account-security.md">Session Management <span class="sil-topic-count">1</span></a>
 <a class="sil-topic" href="../risk-management/microsoft-data-security-index-2026.md">Shadow AI <span class="sil-topic-count">1</span></a>

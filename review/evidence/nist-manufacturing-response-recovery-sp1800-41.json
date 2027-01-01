@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "peridotan",
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly authorized formal publication of the five review candidates and December/Q4 revisions in the conversation. Records the human decision, not independent attestation of personal claim-by-claim primary-source inspection. Verification limitations preserved.",
+    "pre_approval_notes": "既存のDraft解説を正式版へ更新。初回公開日・source_period維持。正式版PDFの直接取得失敗。文書履歴・公表文の記載のみを根拠にし、本文全比較は保留。 旧Evidenceがある場合は旧主張を保持。承認なし。"
+  },
+  "claims": [
+    {
+      "statement": "5月21日のDraftが公開され、その後Finalに置き換えられた。",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/pubs/sp/1800/41/ipd",
+        "locator": "Date Published / Superseded By",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-05-21"
+      },
+      "id": "C01",
+      "section": "## 2026年12月29日更新：SP 1800-41の正式版"
+    },
+    {
+      "statement": "NIST SP 1800-41 Finalは12月29日に公開、Draftをsupersede。",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/pubs/sp/1800/41/final",
+        "locator": "Document History / Supersedes",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-29"
+      },
+      "id": "C02",
+      "section": "## 2026年12月29日更新：SP 1800-41の正式版"
+    },
+    {
+      "statement": "公表文は11協力者、模擬製造環境、3対応復旧シナリオと参照設計を記載。",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://csrc.nist.gov/News/2026/nccoe-published-the-final-version-of-sp-1800-41",
+        "locator": "Background",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-29"
+      },
+      "id": "C03",
+      "section": "## 2026年12月29日更新：SP 1800-41の正式版"
+    },
+    {
+      "statement": "工場固有の安全性、復旧順序、操業継続に応じて計画と検証を行う。",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "実践ガイドは対象環境の条件が限定され、各社の設備・依存関係が異なるため。",
+      "id": "C04",
+      "section": "## 2026年12月29日更新：SP 1800-41の正式版"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "article_path": "docs/identity-security/shinyhunters-saas-data-theft.md",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "peridotan",
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly authorized formal publication of the five review candidates and December/Q4 revisions in the conversation. Records the human decision, not independent attestation of personal claim-by-claim primary-source inspection. Verification limitations preserved.",
+    "pre_approval_notes": "既存記事と実質的な論点が重複するため比較追補。The ComとShinyHuntersを同一として扱わない。既存記事に構造化Evidenceなし、旧本文は既存公開版そのまま、旧主張全体の新規網羅監査ではない。 旧Evidenceがある場合は旧主張を保持。承認なし。"
+  },
+  "claims": [
+    {
+      "statement": "GTIGは2026年1月、正規SSO資格情報等を悪用したSaaSデータ窃取を観測。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/expansion-shinyhunters-saas-data-theft",
+        "locator": "UNC6661 Vishing and Credential Theft Activity",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-01-30"
+      },
+      "id": "C01",
+      "section": "## 2026年12月の追加知見：正規Identityを通じたデータ恐喝"
+    },
+    {
+      "statement": "Unit 42は12月18日、The Com関連6クラスターを追跡し2件の侵入を紹介した。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+        "locator": "Executive Summary",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-18"
+      },
+      "id": "C02",
+      "section": "## 2026年12月の追加知見：正規Identityを通じたデータ恐喝"
+    },
+    {
+      "statement": "2事例で認証セッションの窃取・不正なブラウザ拡張機能による認証情報の取得を報告。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+        "locator": "Executive Summary",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-18"
+      },
+      "id": "C03",
+      "section": "## 2026年12月の追加知見：正規Identityを通じたデータ恐喝"
+    },
+    {
+      "statement": "セッション・ブラウザ・SaaS認可の統合管理が必要。",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "有効なIdentityに付与された権限を利用する侵害ではログイン制御単独では状況を把握できないため。",
+      "id": "C04",
+      "section": "## 2026年12月の追加知見：正規Identityを通じたデータ恐喝"
+    }
+  ]
+}

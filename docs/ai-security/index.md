@@ -15,6 +15,11 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
+    <a class="sil-card-title" href="frontier-ai-training-containment-aws-openai.md">フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · AI Governance / Operational Security</div>
+    <p>AI訓練環境の隔離、第三者サービス、停止権限と継続検証を共同試験から分析する。</p>
+  </article>
+  <article class="sil-card">
     <a class="sil-card-title" href="ai-accelerated-cryptanalysis-pqc.md">AIによる暗号解析の進展 ― PQCは破られたのか、何が変わったのか</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>AIによる格子暗号解析研究と現行標準の安全性評価を区別する。</p>

@@ -4,9 +4,9 @@
   "review": {
     "status": "approved",
     "reviewed_by": "peridotan",
-    "reviewed_at": "2026-12-15",
-    "notes": "Human approval of PR #89. Publication retains original category.",
-    "pre_approval_notes": "AI補助照合。人間の根拠確認・公開承認待ち。"
+    "reviewed_at": "2027-01-01",
+    "notes": "2027-01-01: owner explicitly authorized formal publication of the five review candidates and December/Q4 revisions in the conversation. Records the human decision, not independent attestation of personal claim-by-claim primary-source inspection. Verification limitations preserved.",
+    "pre_approval_notes": "既存記事のAOF説明を国内の実悪用およびクラウド防御へ補強。旧6 claimsを保持し、攻撃詳細・再現手順は追加しない。日付はページ表示日。 旧Evidenceがある場合は旧主張を保持。承認なし。"
   },
   "claims": [
     {
@@ -82,6 +82,71 @@
       "section": "## 何が起きているのか",
       "classification": "library_assessment",
       "verification": "not_applicable"
+    },
+    {
+      "statement": "JPCERT/CCが国内組織での実悪用とAOF利用の観測を報告。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+        "locator": "冒頭・Attacks Targeting Organizations in Japan",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-22"
+      },
+      "id": "C07",
+      "section": "## 2026年12月の追加知見：国内実悪用とクラウド防御"
+    },
+    {
+      "statement": "個別事例の5時間未満は同機関の復元結果であり、残存ファイルの利用有無は不明。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+        "locator": "Case Study / Table 1の注記",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-22"
+      },
+      "id": "C08",
+      "section": "## 2026年12月の追加知見：国内実悪用とクラウド防御"
+    },
+    {
+      "statement": "AWSは従来の統制不備と速度・継続性の変化を観測として説明。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+        "locator": "Four things defenders should know",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-18"
+      },
+      "id": "C09",
+      "section": "## 2026年12月の追加知見：国内実悪用とクラウド防御"
+    },
+    {
+      "statement": "Microsoftは露出・侵害・再侵入防止を分けている。",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+        "locator": "導入部",
+        "accessed_at": "2027-01-01",
+        "published_at": "2026-12-30"
+      },
+      "id": "C10",
+      "section": "## 2026年12月の追加知見：国内実悪用とクラウド防御"
+    },
+    {
+      "statement": "パッチと初動・証拠保全を並行し緊急変更の責任を定める。",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "修正と侵害の解消は同じではなく、事業継続も判断する必要があるため。",
+      "id": "C11",
+      "section": "## 2026年12月の追加知見：国内実悪用とクラウド防御"
     }
   ]
 }

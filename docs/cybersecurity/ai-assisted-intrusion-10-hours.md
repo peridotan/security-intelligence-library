@@ -1,8 +1,8 @@
 ---
 title: AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ
 date: 2026-09-08
-updated: 2026-12-15
-reviewed: 2026-12-15
+updated: 2027-01-01
+reviewed: 2027-01-01
 review_status: Current
 source_period: 2026-09
 description: Unit 42が2026年9月2日に公開した実侵害対応を基に、Frontier AI Agentが50超のATT&CK Techniqueを10時間未満で横断し、Identity・Source
@@ -49,8 +49,8 @@ media_rights: none
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-09-08</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">September 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-12-15</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-12-15</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-01</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-01</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Cybersecurity / AI-Enabled Threats</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">AI-Enabled Threats / AI Agent Security / Security Governance &amp; Risk Management</span></div>
@@ -105,6 +105,18 @@ Unit 42は、Novel Zero-dayや特別に高度なTradecraftではなく、**Opera
 **Libraryの評価**　9月のUnit 42の「10時間未満」は一つの侵害における活動時間です。12月の基盤の稼働期間とは測定対象が異なり、三者が同一の攻撃者や事件を扱った根拠もありません。
 
 官民連携では、当局への報告と専門機関への技術情報の共有を並行できるようにします。SOCは初報時点の時刻・認証履歴・アプリの記録を保全し、CSIRTは個人情報や秘密を除いた共有範囲を決め、JPCERT/CCや委託先との窓口を一本化します。復旧判定には修正の適用に加え、漏えいの疑いがある鍵の交換、セッションの失効、再侵入の有無の確認を含めます。
+
+## 2026年12月の追加知見：国内実悪用とクラウド防御
+
+JPCERT/CCは12月22日、.NET Frameworkの脆弱性（CVE-2026-142748）の実悪用を国内組織でも確認し、AIエージェントを使う攻撃を観測したと公表した。ある事例では調査から攻撃終了まで5時間未満だったと報告しているが、復元時系列は攻撃側サーバーに残ったファイルの時刻に基づき、各ファイルが使われたかは未確定である。すべての事案に同じ時間を適用しない。[^jpcdec]
+
+AWSは12月18日の報告で、既知の手口でもAIによる速度・継続性が増し、公開された資格情報、設定不備、未修正のソフトウェア等が問題になったと説明する。攻撃ツール名だけで検知するのではなく、公開面と資格情報の管理、複数の観測シグナルの相関、初動の迅速化を優先する。Microsoftの12月30日報告も、露出の有無、侵害の確認、再侵入防止を別の判断としている。[^awsdec][^msdec]
+
+**Libraryの判断**：パッチ適用には検証時間が必要である一方、侵害の確認・ログ保全・隔離判断は別の工程として並行する。防御の速度と事業継続を両立するため、緊急変更の基準・責任者・切り戻しを平時に定める。
+
+[^jpcdec]: [JPCERT/CC 12/22、Attacks Targeting Organizations in Japan / Case Study](https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html)
+[^awsdec]: [AWS 12/18、Four things defenders should know](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/)
+[^msdec]: [Microsoft 12/30、導入部](https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/)
 
 ## 経営インパクト
 

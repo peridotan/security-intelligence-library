@@ -11,9 +11,9 @@ hide:
 <!-- AUTO:TOPICS:START -->
 <div class="sil-topic-summary">
   <div class="sil-topic-stats">
-    <span><strong>106</strong> Articles</span>
+    <span><strong>108</strong> Articles</span>
     <span><strong>18</strong> Curated Topics</span>
-    <span><strong>452</strong> Detailed Tags</span>
+    <span><strong>457</strong> Detailed Tags</span>
   </div>
   <a class="sil-topic-cta" href="../tags/index.md">Browse Detailed Tags →</a>
 </div>
@@ -24,19 +24,19 @@ hide:
 <section class="sil-topic-group">
 <div class="sil-topic-group-title">AI Security</div>
 <div class="sil-topic-directory">
-<a class="sil-topic" href="#ai-agent-security">AI Agent Security <span class="sil-topic-count">17</span></a>
+<a class="sil-topic" href="#ai-agent-security">AI Agent Security <span class="sil-topic-count">18</span></a>
 <a class="sil-topic" href="#mcp-security">MCP Security <span class="sil-topic-count">2</span></a>
 <a class="sil-topic" href="#ai-governance">AI Governance <span class="sil-topic-count">19</span></a>
 <a class="sil-topic" href="#ai-cyber-capability">AI Cyber Capability <span class="sil-topic-count">14</span></a>
 <a class="sil-topic" href="#ai-enabled-threats">AI-Enabled Threats <span class="sil-topic-count">10</span></a>
-<a class="sil-topic" href="#ai-infrastructure">AI Infrastructure <span class="sil-topic-count">6</span></a>
+<a class="sil-topic" href="#ai-infrastructure">AI Infrastructure <span class="sil-topic-count">7</span></a>
 <a class="sil-topic" href="#ai-for-security">AI for Security <span class="sil-topic-count">4</span></a>
 </div>
 </section>
 <section class="sil-topic-group">
 <div class="sil-topic-group-title">Identity</div>
 <div class="sil-topic-directory">
-<a class="sil-topic" href="#identity-security">Identity Security <span class="sil-topic-count">30</span></a>
+<a class="sil-topic" href="#identity-security">Identity Security <span class="sil-topic-count">31</span></a>
 <a class="sil-topic" href="#passkey-phishing-resistant-mfa">Passkey &amp; Phishing-resistant MFA <span class="sil-topic-count">7</span></a>
 <a class="sil-topic" href="#credential-attacks">Credential Attacks <span class="sil-topic-count">16</span></a>
 <a class="sil-topic" href="#pqc-crypto-agility">PQC / Crypto Agility <span class="sil-topic-count">8</span></a>
@@ -54,7 +54,7 @@ hide:
 <section class="sil-topic-group">
 <div class="sil-topic-group-title">Governance &amp; Risk</div>
 <div class="sil-topic-directory">
-<a class="sil-topic" href="#third-party-risk-c-scrm">Third-party Risk / C-SCRM <span class="sil-topic-count">21</span></a>
+<a class="sil-topic" href="#third-party-risk-c-scrm">Third-party Risk / C-SCRM <span class="sil-topic-count">22</span></a>
 <a class="sil-topic" href="#regulation-policy">Regulation &amp; Policy <span class="sil-topic-count">19</span></a>
 <a class="sil-topic" href="#security-governance-risk">Security Governance &amp; Risk Management <span class="sil-topic-count">48</span></a>
 </div>
@@ -67,6 +67,7 @@ hide:
 
 AI Agentの自律性、Tool利用、Sandbox、Identity、停止・監視を横断する。
 
+- [フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ](../ai-security/frontier-ai-training-containment-aws-openai.md) — December 2026 · Near-term · Mixed
 - [Backdoored LoRA ― モデル重みをSoftware Supply Chainとして検証する](../ai-security/lora-model-supply-chain.md) — November 2026 · Near-term · Assessment
 - [AI-assisted Intrusion ― 2週間相当の攻撃工程が10時間未満へ](../cybersecurity/ai-assisted-intrusion-10-hours.md) — September 2026 · Immediate · Observed
 - [Enterprise Frontier Safeguards ― PrivacyとMisuse Detectionを「分離」して両立する](../ai-security/enterprise-frontier-safeguards-zdr.md) — September 2026 · Near-term · Confirmed
@@ -154,6 +155,7 @@ Frontier / Open-weight Modelの攻撃・脆弱性探索能力とCapability Evalu
 
 GPU、AI Data Center、Model / Dataset / RuntimeなどAI基盤の保護。
 
+- [フロンティアAI訓練環境の封じ込め ― AWSとOpenAIの共同検証から学ぶ](../ai-security/frontier-ai-training-containment-aws-openai.md) — December 2026 · Near-term · Mixed
 - [Backdoored LoRA ― モデル重みをSoftware Supply Chainとして検証する](../ai-security/lora-model-supply-chain.md) — November 2026 · Near-term · Assessment
 - [LiteLLM 1.107.0 Supply Chain Compromise ― Python起動だけでCredential Theftが走る](../ai-security/litellm-1-107-0-supply-chain-compromise.md) — October 2026 · Immediate · Mixed
 - [Edge AI Trust Model ― Attestation・Provenance・Deterministic Mediationで境界を作る](../ai-security/edge-ai-trust-attestation-provenance.md) — September 2026 · Strategic · Assessment
@@ -178,6 +180,7 @@ GPU、AI Data Center、Model / Dataset / RuntimeなどAI基盤の保護。
 
 人・Workload・NHI・AI Agentを含むIdentityの認証・認可・監視。
 
+- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term · Mixed
 - [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term · Mixed
 - [LiteLLM 1.107.0 Supply Chain Compromise ― Python起動だけでCredential Theftが走る](../ai-security/litellm-1-107-0-supply-chain-compromise.md) — October 2026 · Immediate · Mixed
 - [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate · Mixed
@@ -206,8 +209,8 @@ GPU、AI Data Center、Model / Dataset / RuntimeなどAI基盤の保護。
 - [NIST SP 1800-42 Draft ― Digital Identityを金融の実取引へ持ち込むReference Architecture](../identity-security/nist-mdl-financial-institutions.md) — March 2026 · Strategic · Confirmed
 - [NISTがAI Agentを「Identity＋Standards」の問題として定義し始めた](../identity-security/nist-agent-identity-standards-february.md) — February 2026 · Strategic · Confirmed
 - [Trusted Access for Cyber ― 高いCyber Capabilityを「IdentityとTrust」で段階開放する](../ai-security/openai-trusted-access-cyber-february.md) — February 2026 · Strategic · Confirmed
-- [Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す](../identity-security/complex-routing-domain-spoofing.md) — January 2026 · Immediate · Observed
 - [ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む](../identity-security/shinyhunters-saas-data-theft.md) — January 2026 · Immediate · Observed
+- [Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す](../identity-security/complex-routing-domain-spoofing.md) — January 2026 · Immediate · Observed
 
 ### Passkey & Phishing-resistant MFA {#passkey-phishing-resistant-mfa}
 
@@ -238,8 +241,8 @@ Password Spraying、MFA Fatigue、漏えい資格情報、Recovery悪用。
 - [Teams Vishing ― 「IT Supportを信じる」ことがInitial Accessになる](../identity-security/teams-vishing-quick-assist.md) — March 2026 · Immediate · Observed
 - [Tycoon2FA ― MFA突破がPhishing-as-a-Serviceとして「産業化」した](../identity-security/tycoon2fa-aitm-phaas.md) — March 2026 · Immediate · Observed
 - [Unit 42 Global IR 2026 ― 72分・Identity 90%・SaaS 23%が示す「境界防御の限界」](../cybersecurity/unit42-global-ir-2026.md) — February 2026 · Immediate · Observed
-- [Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す](../identity-security/complex-routing-domain-spoofing.md) — January 2026 · Immediate · Observed
 - [ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む](../identity-security/shinyhunters-saas-data-theft.md) — January 2026 · Immediate · Observed
+- [Domain Spoofing via Complex Routing ― 「社内ドメインだから安全」というTrustをMail設計が崩す](../identity-security/complex-routing-domain-spoofing.md) — January 2026 · Immediate · Observed
 - [RedVDS ― CybercrimeのScaleを支える「安価なInfrastructure-as-a-Service」](../cybersecurity/redvds-cybercrime-infrastructure.md) — January 2026 · Near-term · Observed
 
 ### PQC / Crypto Agility {#pqc-crypto-agility}
@@ -288,7 +291,7 @@ Ransomware対策、Backup / Restore、Business Resilience。
 - [JADEPUFFER ― Agentic Ransomwareが「実験」から攻撃オペレーションへ](../cybersecurity/jadepuffer-agentic-ransomware.md) — July 2026 · Immediate · Observed
 - [NIST IR 8374r1 ― Ransomware対策を「製品導入」からCSF 2.0の経営Riskへ](../risk-management/nist-ransomware-csf2-profile.md) — June 2026 · Near-term · Confirmed
 - [NIST SP 1339 ― OT Backupは「取得」ではなくChange ManagementとRecovery Exerciseで守る](../cybersecurity/nist-ot-backup-sp1339.md) — June 2026 · Near-term · Confirmed
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term · Confirmed
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term · Confirmed
 - [M-Trends 2026 ― 攻撃の「22秒化」とRecovery Denialが示す次の防御モデル](../cybersecurity/m-trends-2026-speed-identity-recovery.md) — March 2026 · Immediate · Observed
 - [Dell RecoverPoint Zero-day ― 「Recovery製品」自体が長期Persistenceの足場になる](../cybersecurity/dell-recoverpoint-zero-day-trust-plane.md) — February 2026 · Immediate · Observed
 
@@ -300,7 +303,7 @@ OT / ICS、重要インフラ、Remote Access、Recovery、Safety。
 - [重要インフラのサイバーセキュリティが「統一基準」へ ― 日本企業が確認すべきこと](../regulation/japan-critical-infrastructure-unified-standard.md) — August 2026 · Near-term · Confirmed
 - [NIST SP 1339 ― OT Backupは「取得」ではなくChange ManagementとRecovery Exerciseで守る](../cybersecurity/nist-ot-backup-sp1339.md) — June 2026 · Near-term · Confirmed
 - [NIST SP 1800-45 ― OT Remote Accessを「例外VPN」からReference Architectureへ](../cybersecurity/water-ot-secure-remote-access-sp1800-45.md) — June 2026 · Near-term · Confirmed
-- [NIST SP 1800-41 Draft ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term · Confirmed
+- [NIST SP 1800-41 Final ― OTでは「防ぐ」だけでなくResponse / Recoveryを設計する](../cybersecurity/nist-manufacturing-response-recovery-sp1800-41.md) — May 2026 · Near-term · Confirmed
 - [重要インフラ統一基準（案）― 自主的取組から「共通Baseline＋PDCA」へ](../regulation/japan-critical-infrastructure-unified-standard-draft.md) — April 2026 · Strategic · Confirmed
 
 ### Software Supply Chain {#software-supply-chain}
@@ -325,6 +328,7 @@ npm、Framework、Package、Tool等の開発・Software Supply Chain Risk。
 
 Supplier、委託先、Cloud / Software依存を含むCyber Supply Chain Risk。
 
+- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term · Mixed
 - [OPTIMJACK ― 第三者JavaScriptを「本番コード」として管理する](../cybersecurity/optimjack-third-party-script.md) — November 2026 · Immediate · Mixed
 - [インシデント調査報告書チェックリスト ― 「不明」を経営判断へつなぐ](../risk-management/incident-report-checklist.md) — November 2026 · Near-term · Confirmed
 - [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate · Mixed

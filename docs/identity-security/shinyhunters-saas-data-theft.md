@@ -1,8 +1,8 @@
 ---
 title: ShinyHunters型SaaS Data Theft ― VishingでSSOを奪い、Cloud Dataを直接盗む
 date: 2026-08-27
-updated: 2026-08-27
-reviewed: 2026-08-27
+updated: 2027-01-01
+reviewed: 2027-01-01
 review_status: Current
 source_period: 2026-01
 description: Mandiant / GTIGが2026年1月30日に公開したShinyHunters-branded SaaS Data Theftを基に、Vishing、SSO
@@ -59,8 +59,8 @@ handoff:
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-08-27</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">January 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2026-08-27</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2026-08-27</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-01</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-01</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Identity Security / SaaS Identity</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">Credential Attacks / Identity Security / Third-party Risk / C-SCRM</span></div>
@@ -102,6 +102,16 @@ Compromise後はSaaS Application内のSensitive DataやInternal Communicationを
   <div class="sil-flow-arrow">↓</div>
   <div class="sil-flow-step sil-flow-step-impact"><strong>Extortion</strong></div>
 </div>
+
+## 2026年12月の追加知見：正規Identityを通じたデータ恐喝
+
+Unit 42は12月18日、The Comに関連すると評価する6つの活動クラスターについて、クラウドやSaaSを跨ぐデータ窃取・恐喝を報告した。2件の事例では、正規のIdentityが悪用され、セッションの侵害、または不正なブラウザ拡張機能による認証情報の取得を起点にデータへのアクセスが広がったとする。これらは当事者の調査事例であり、すべてのクラスターが同じ手法を用いたわけではない。[^comdec]
+
+本稿の1月のShinyHunters観測とは別の調査であり、両者を同一攻撃者と断定しない。共通する管理上の論点は、有効な認証状態と認可済みの操作であっても、広い信頼関係が悪用される場合があること。
+
+**追加推奨**：ブラウザ拡張の許可・棚卸し、IdPとSaaSの監査ログの相関、セッション失効の伝播確認、過剰な業務アプリ権限の縮小。暗号化を伴わないデータ窃取・恐喝も想定した事業影響評価を行う。
+
+[^comdec]: [Unit 42 12/18、Executive Summary / From Identity Compromise to Cloud Expansion](https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/)
 
 <!-- AUTO:MITRE:START -->
 ## MITRE ATT&CK® Mapping

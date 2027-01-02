@@ -1,8 +1,8 @@
 ---
 title: PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画
 date: 2026-12-07
-updated: 2027-01-01
-reviewed: 2027-01-01
+updated: 2027-01-02
+reviewed: 2027-01-02
 review_status: Current
 source_period: 2026-12
 description: Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。
@@ -44,8 +44,8 @@ media_rights: none
 <div class="sil-article-meta">
   <div class="sil-meta-item"><span class="sil-meta-label">Published</span><span class="sil-meta-value">2026-12-07</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Source Period</span><span class="sil-meta-value">December 2026</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-01</span></div>
-  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-01</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Updated</span><span class="sil-meta-value">2027-01-02</span></div>
+  <div class="sil-meta-item"><span class="sil-meta-label">Last Reviewed</span><span class="sil-meta-value">2027-01-02</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Review Status</span><span class="sil-review-current">Current</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Category</span><span class="sil-meta-value">Identity Security</span></div>
   <div class="sil-meta-item"><span class="sil-meta-label">Topics</span><span class="sil-meta-value">PQC / Crypto Agility / Identity Security</span></div>
@@ -108,6 +108,23 @@ Cloudflareが示した新しい目標は以下のとおりです。いずれも�
 Cloudflareは自前でアップロードした該当チェーンを**2月23日より前**に再発行するか、同社管理へ移すよう案内しています。P-384は従来方式の強度を高める暫定策です。これで耐量子署名への移行が完了するわけではありません。[^domain]
 
 **Libraryの評価**　国内の取引先向けAPIやSSOでは、証明書の残存期間が十分でも接続が止まり得ます。システム責任者はCDNとオリジンごとに発行元・管理者・実際の検証経路を台帳化し、通常更新で選ばれるチェーンを確認してください。中間CAを固定した取引先や組み込みブラウザーでも再発行後のログインを試験し、障害時には検証済みの代替チェーンへ切り替えられるようにします。
+
+### 2027年1月2日追補：SSL.comのP-256 CA移行と再発行の遅延
+
+Mozilla Bugzilla #2104147は、Chrome Root Programが開始した情報共有スレッドであり、インシデント報告ではありません。SSL.comの説明では、Cloudflareとの提携に使用する4つのP-256中間CAを既存のP-384階層の下にある4つのP-384発行CAに切り替え、2026年12月18日に旧CAからの新規発行を停止しました。[^sslca]
+
+一方、2027年3月15日を超えて有効な対象証明書について、SSL.comは当初の2026年末までの再発行完了目標を2027年1月末へ変更しました。12月28日00:00 UTC時点の報告では、旧CA 4とCA 3にそれぞれ779,135件と238,724件、合計1,017,859件の有効かつ未失効の証明書（3月15日を超えて有効）が残っていました。この数は影響サイト数、未配備件数、障害件数ではありません。集計取得時刻の差も報告されています。[^sslca]
+
+| 確認項目 | SSL.comの報告・予定 |
+|---|---|
+| 新規発行・更新経路の切替 | 2026年12月18日に完了と報告 |
+| 旧CA 1・2の失効 | 2026年末目標。12月28日報告で完了の確証なし |
+| 3月15日を超えて有効な証明書の再発行 | 2027年1月末目標へ延期 |
+| 旧CA 3・4の失効・CCADB更新 | 最後の対象証明書の置換後、2027年2月末〜3月初旬予定 |
+
+SSL.comは新しい中間CAからの発行件数を2026年12月23日14:45 UTC時点で1,343,878件と報告しましたが、実際の配備状況や個々の置換必要性は直接把握していないと説明しています。新規発行数を旧証明書の置換・配備完了数とみなすことはできません。[^sslca]
+
+**Libraryの評価：** これはSSL.comとCloudflareの特定CA階層の進捗であり、Cloudflare全体の1月15日目標変更や3月15日のブラウザー信頼変更の延期を示すものではありません。P-384は従来の楕円曲線暗号でありPQC署名ではありません。利用企業は管理証明書と持込証明書・オリジンを区別し、再発行後に実配備されたチェーン、中間CAの固定依存、各クライアントの検証結果を確認します。1月末までの再発行進捗と旧CA失効・CCADB更新を追跡し、未完了の場合は個別に代替チェーンと切替計画を確保します。実際の信頼失敗・配備完了は未確認です。
 
 ### 12月28日：OpenSSH 10.7による署名の移行
 
@@ -178,6 +195,8 @@ IETF RFC 9964はJOSE/COSEのML-DSAを規定するStandards Track（Proposed Stan
 
 ## 参考情報
 
+- [Mozilla Bugzilla #2104147 — SSL.com P-256 TLS CA移行情報共有](https://bugzilla.mozilla.org/show_bug.cgi?id=2104147)（コメント1〜5、12月28日時点の報告、確認日2027-01-02）
+
 - [OpenSSH 10.7 release notes, 2026-12-28](https://www.openssh.org/releasenotes.html)（確認日 2027-01-01）
 - [IETF draft-ietf-sshm-composite-sigs-04, 2026-12-23](https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/)（確認日 2027-01-01）
 - [Cloudflare Access, Post-quantum JWT signing (beta), 2026-12-30](https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/)（確認日 2027-01-01）
@@ -211,3 +230,5 @@ IETF RFC 9964はJOSE/COSEのML-DSAを規定するStandards Track（Proposed Stan
 [^cfjwt]: [Cloudflare Access, Post-quantum JWT signing (beta), 2026-12-30](https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/)
 [^cfvalidate]: [Cloudflare One, Validate JWTs — Post-quantum JWT signing](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)
 [^rfc9964]: [IETF RFC 9964 — ML-DSA for JOSE and COSE (Proposed Standard, May 2026)](https://datatracker.ietf.org/doc/rfc9964/)
+
+[^sslca]: [Mozilla Bugzilla #2104147 — SSL.com P-256 TLS CA移行情報共有](https://bugzilla.mozilla.org/show_bug.cgi?id=2104147)

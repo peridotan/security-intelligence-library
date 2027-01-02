@@ -15,14 +15,14 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
-    <a class="sil-card-title" href="itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
-    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
-    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
-  </article>
-  <article class="sil-card">
     <a class="sil-card-title" href="cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
+    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="aws-kms-ml-kem.md">AWS KMSのML-KEM対応 ― RSA暗号化からの移行で変わるデータ形式と鍵管理</a>

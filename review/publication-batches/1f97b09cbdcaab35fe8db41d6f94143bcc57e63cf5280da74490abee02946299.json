@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "base_commit": "d9bb2f196fcbdb019021408f094c032159367316",
+  "articles": [
+    {
+      "draft": "drafts/identity-security/cloudflare-pqc-authentication-migration-update.md",
+      "target": "docs/identity-security/cloudflare-pqc-authentication-migration.md",
+      "decision": "approved",
+      "reviewed_by": "peridotan",
+      "reviewed_at": "2027-01-02",
+      "publication_date": "2027-01-02",
+      "article_sha256": "a37accb6bd741b67215a72dd8654dce7e66b09d35213a8c5e3ad47bfa262b76d",
+      "evidence_sha256": "0fbbfc157b649eb9bc45239379390d7b42b17915fa251ccac75f429f95ebecf6",
+      "review_sha256": "41545a3d131bdf22b618caed97bfb3d1c50f4e9f494101af1ad76cd4678a606a",
+      "original_sha256": "cca08e43e2312d05944390f00ec56210f54bda201687e2ba7e03418eafde1d74",
+      "original_evidence_sha256": "eec133817fe41b29ac7609415f89aca5d4a2714143d5edb0d99e6b2fe71f1101",
+      "editorial_review_record": "review/pilots/cloudflare-pqc-authentication-migration-sslcom-update-20270102.md",
+      "prepared_article_sha256": "cb180c37c6a7f9c00aecb516a8a13014b9173e4240254461328268e8a9f5a843",
+      "prepared_evidence_sha256": "4aad2cc207baa9573b37ea6211c5130326be9d262e0ad28d5c3f6a5bd1bc9b03"
+    }
+  ],
+  "approval": {
+    "reviewer": "peridotan",
+    "date_jst": "2027-01-02",
+    "method": "Explicit owner acceptance of delivered SIL-20270102-01 review candidate and formal publication authorization in conversation. No independent evidence of personal claim-level human inspection.",
+    "candidate_manifest_sha256": "66f38a94e237739f0fb12900661ac0e0ef11e43bd36801f4ac5aa7b48f3f73cc"
+  }
+}

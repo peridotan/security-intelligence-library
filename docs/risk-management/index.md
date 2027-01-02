@@ -17,14 +17,14 @@ hide:
 <!-- AUTO:CATEGORY_ARTICLES:START -->
 <div class="sil-cards sil-cards-2">
   <article class="sil-card">
-    <a class="sil-card-title" href="../identity-security/itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
-    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
-    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
-  </article>
-  <article class="sil-card">
     <a class="sil-card-title" href="../identity-security/cloudflare-pqc-authentication-migration.md">PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画</a>
     <div class="sil-card-meta">December 2026 · Near-term · Mixed · Cryptography / Technology Lifecycle</div>
     <p>Cloudflareの移行目標、OpenSSHの複合署名、AccessのJWT Betaを通じ鍵共有と認証の移行を分析する。</p>
+  </article>
+  <article class="sil-card">
+    <a class="sil-card-title" href="../identity-security/itsm-integration-credential-compromise.md">ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク</a>
+    <div class="sil-card-meta">December 2026 · Near-term · Mixed · Identity / Operational Security</div>
+    <p>Ivanti ITSM連携資格情報の侵害について、顧客テナントにおけるアプリの権限・失効・証拠保全を整理する。</p>
   </article>
   <article class="sil-card">
     <a class="sil-card-title" href="../regulation/pqc-migration-acceleration-government.md">PQC移行の加速 ― 米国政府・NISTの方針変更が企業の暗号戦略に与える影響</a>

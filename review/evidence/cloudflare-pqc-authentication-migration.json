@@ -4,9 +4,9 @@
   "review": {
     "status": "approved",
     "reviewed_by": "peridotan",
-    "reviewed_at": "2027-01-01",
-    "notes": "2027-01-01: owner explicitly accepted the final review candidate and authorized formal publication in the conversation. This records the human decision, not independent attestation that each source was opened by the reviewer. Source verification scope and outstanding source limitations retained.",
-    "pre_approval_notes": "12/15承認済み15 claimsを再利用。新規差分は2027-01-01に一次情報照合。製品動作は未試験。最終人間レビュー・公開承認待ち。 2027-01-01統合候補の受入承認を受領したが、その後の差分を含む主張別の人間レビュー・公開承認は未確認。"
+    "reviewed_at": "2027-01-02",
+    "notes": "Owner explicitly authorized publication of the delivered SIL-20270102-01 candidate in the conversation on 2027-01-02. Records the human decision; it does not independently attest personal source inspection. Source limitations retained.",
+    "pre_approval_notes": "2027-01-02: 更新着手承認受領。前回承認済み28主張を変更せず再利用、差分8主張（原典6、Library評価2）。Bugzilla当事者報告を照合。実配備・障害・最終失効は未確認。最終原稿公開承認待ち。"
   },
   "claims": [
     {
@@ -365,6 +365,102 @@
       "classification": "library_assessment",
       "verification": "not_applicable",
       "rationale": "署名だけの移行で認可や可用性を損なわないため。"
+    },
+    {
+      "id": "C29",
+      "statement": "Bugzilla #2104147はSSL.comのP-256 TLS CA移行の情報共有でありインシデント報告ではない。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_fact",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Description",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C30",
+      "statement": "SSL.comは4つのP-384発行CAで旧4つのP-256中間CAを置換し、12月18日に旧CAからの新規発行を停止したと報告。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Comment 1, Comment 2, Comment 5 / Milestone Update",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C31",
+      "statement": "2027年3月15日を超えて有効な対象証明書の再発行完了目標は2026年末から2027年1月末に変更された。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Comment 4 and 5 / Milestone Update",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C32",
+      "statement": "12月28日00:00 UTCの報告でCA4 779,135件、CA3 238,724件、合計1,017,859件の3月15日超有効・未失効証明書。集計時刻差の留保あり。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Comment 5 / status table",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C33",
+      "statement": "旧CA1/2の失効は年末目標で完了確証なし、旧CA3/4の失効・CCADB更新は2月末〜3月初旬予定。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Comment 5 / Milestone Update and status table",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C34",
+      "statement": "12月23日14:45 UTC時点で新CA発行1,343,878件と報告、SSL.comは配備状況・置換必要性を直接把握していない。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "source_claim",
+      "verification": "verified",
+      "source": {
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2104147",
+        "locator": "Comment 4 / reply on replacement and deployment",
+        "accessed_at": "2027-01-02"
+      }
+    },
+    {
+      "id": "C35",
+      "statement": "発行数と配備完了数を区別し、特定CA階層の報告をCloudflare全体の予定延期・障害に一般化しない。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "報告範囲は特定CAで、配備の直接把握はない。"
+    },
+    {
+      "id": "C36",
+      "statement": "実配備チェーン・中間CA固定・検証側の接続を確認し、再発行・失効進捗を追跡する。",
+      "section": "## 何が起きているのか",
+      "importance": "material",
+      "classification": "library_assessment",
+      "verification": "not_applicable",
+      "rationale": "旧証明書の期限と実際の信頼状態は別であり、停止・置換・失効・配備の完了は同義ではない。"
     }
   ]
 }

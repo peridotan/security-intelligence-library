@@ -180,8 +180,8 @@ GPU、AI Data Center、Model / Dataset / RuntimeなどAI基盤の保護。
 
 人・Workload・NHI・AI Agentを含むIdentityの認証・認可・監視。
 
-- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term · Mixed
 - [PQCは通信の暗号化から認証基盤へ ― Cloudflareの2027年全面移行計画](../identity-security/cloudflare-pqc-authentication-migration.md) — December 2026 · Near-term · Mixed
+- [ITSM連携資格情報の侵害 ― Storm-3429から考えるアプリケーションIdentityと供給網リスク](../identity-security/itsm-integration-credential-compromise.md) — December 2026 · Near-term · Mixed
 - [LiteLLM 1.107.0 Supply Chain Compromise ― Python起動だけでCredential Theftが走る](../ai-security/litellm-1-107-0-supply-chain-compromise.md) — October 2026 · Immediate · Mixed
 - [eMudhra中間CAの弱鍵問題 ― Browser修正だけでは終わらないWebPKI Trust更新](../cybersecurity/emudhra-intermediate-ca-weak-keys.md) — October 2026 · Immediate · Mixed
 - [PQC認証の準備は証明書エコシステムから ― Microsoft TLS Pilotが示す相互運用性の課題](../identity-security/pqc-tls-certificate-ecosystem.md) — October 2026 · Near-term · Mixed
